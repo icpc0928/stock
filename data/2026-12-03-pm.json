@@ -3,7 +3,7 @@
   "key": "2026-12-03-pm",
   "session": "pm",
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:51:41+08:00",
+  "generated_at": "2026-12-03T17:16:05+08:00",
   "is_sample": false,
   "errors": [],
   "watchlist": {
@@ -33,7 +33,7 @@
     "change_pct": -0.04,
     "chg_5d_pct": 2.78,
     "chg_1m_pct": -1.86,
-    "chg_ytd_pct": -4.17,
+    "chg_ytd_pct": -4.0,
     "high_52w": 7818.93,
     "low_52w": 6910.39,
     "pos_52w_pct": 54.0,
@@ -42,17 +42,9 @@
     "vs_ma20_pct": 0.36,
     "vs_ma60_pct": -2.45,
     "rsi14": 41.7,
-    "volume": 2947009000.0,
-    "volume_ratio": 0.55,
+    "volume": 5130180000.0,
+    "volume_ratio": 0.93,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 7771.62,
-      "high": 7793.68,
-      "low": 7720.17,
-      "close": 7723.55,
-      "volume": 5615640000.0
-     },
      {
       "date": "2026-08-06",
       "open": 7713.79,
@@ -715,7 +707,7 @@
       "high": 7427.36,
       "low": 7381.75,
       "close": 7401.26,
-      "volume": 2947009000.0
+      "volume": 5130180000.0
      }
     ]
    },
@@ -729,7 +721,7 @@
     "change_pct": -0.45,
     "chg_5d_pct": 4.03,
     "chg_1m_pct": -1.89,
-    "chg_ytd_pct": -6.35,
+    "chg_ytd_pct": -6.3,
     "high_52w": 27599.79,
     "low_52w": 22617.73,
     "pos_52w_pct": 41.6,
@@ -738,17 +730,9 @@
     "vs_ma20_pct": 0.73,
     "vs_ma60_pct": -4.67,
     "rsi14": 43.9,
-    "volume": 7530094000.0,
-    "volume_ratio": 0.76,
+    "volume": 8325980000.0,
+    "volume_ratio": 0.84,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 26698.02,
-      "high": 26739.0,
-      "low": 26348.51,
-      "close": 26363.44,
-      "volume": 9116070000.0
-     },
      {
       "date": "2026-08-06",
       "open": 26268.84,
@@ -1411,7 +1395,7 @@
       "high": 24782.67,
       "low": 24551.68,
       "close": 24689.01,
-      "volume": 7530094000.0
+      "volume": 8325980000.0
      }
     ]
    },
@@ -1425,26 +1409,18 @@
     "change_pct": 0.63,
     "chg_5d_pct": 2.48,
     "chg_1m_pct": -1.4,
-    "chg_ytd_pct": -5.69,
-    "high_52w": 54349.12,
+    "chg_ytd_pct": -4.88,
+    "high_52w": 54036.93,
     "low_52w": 48147.33,
-    "pos_52w_pct": 50.1,
+    "pos_52w_pct": 52.8,
     "ma20": 51065.81,
     "ma60": 51598.19,
     "vs_ma20_pct": 0.38,
     "vs_ma60_pct": -0.66,
     "rsi14": 41.9,
-    "volume": 538001059.0,
+    "volume": 538000000.0,
     "volume_ratio": 0.73,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 54266.12,
-      "high": 54744.33,
-      "low": 54266.12,
-      "close": 54349.12,
-      "volume": 519020000.0
-     },
      {
       "date": "2026-08-06",
       "open": 54426.85,
@@ -2107,7 +2083,7 @@
       "high": 51429.33,
       "low": 50952.09,
       "close": 51257.32,
-      "volume": 538001059.0
+      "volume": 538000000.0
      }
     ]
    },
@@ -2121,7 +2097,7 @@
     "change_pct": -2.59,
     "chg_5d_pct": 8.99,
     "chg_1m_pct": -6.79,
-    "chg_ytd_pct": -19.84,
+    "chg_ytd_pct": -20.1,
     "high_52w": 13217.82,
     "low_52w": 8408.59,
     "pos_52w_pct": 25.3,
@@ -2133,14 +2109,6 @@
     "volume": 0.0,
     "volume_ratio": null,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 12141.69,
-      "high": 12361.25,
-      "low": 11979.94,
-      "close": 12008.88,
-      "volume": 0.0
-     },
      {
       "date": "2026-08-06",
       "open": 11825.86,
@@ -2817,7 +2785,7 @@
     "change_pct": 0.55,
     "chg_5d_pct": 3.59,
     "chg_1m_pct": -0.88,
-    "chg_ytd_pct": -7.88,
+    "chg_ytd_pct": -7.34,
     "high_52w": 3068.42,
     "low_52w": 2581.79,
     "pos_52w_pct": 41.0,
@@ -2826,17 +2794,9 @@
     "vs_ma20_pct": 1.24,
     "vs_ma60_pct": -0.55,
     "rsi14": 43.3,
-    "volume": 0.0,
-    "volume_ratio": null,
+    "volume": 5130180000.0,
+    "volume_ratio": 0.93,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 3038.42,
-      "high": 3048.85,
-      "low": 3018.42,
-      "close": 3019.19,
-      "volume": 5615640000.0
-     },
      {
       "date": "2026-08-06",
       "open": 3016.3,
@@ -3499,7 +3459,7 @@
       "high": 2789.86,
       "low": 2765.11,
       "close": 2781.24,
-      "volume": 0.0
+      "volume": 5130180000.0
      }
     ]
    }
@@ -3508,33 +3468,25 @@
    "^VIX": {
     "symbol": "^VIX",
     "name": "VIX 恐慌指數",
-    "date": "2026-12-02",
-    "last": 18.38,
-    "prev_close": 19.26,
-    "change": -0.88,
-    "change_pct": -4.57,
-    "chg_5d_pct": -35.03,
-    "chg_1m_pct": -11.76,
-    "chg_ytd_pct": 16.26,
+    "date": "2026-12-03",
+    "last": 19.15,
+    "prev_close": 18.38,
+    "change": 0.77,
+    "change_pct": 4.19,
+    "chg_5d_pct": -28.54,
+    "chg_1m_pct": 15.29,
+    "chg_ytd_pct": 26.4,
     "high_52w": 35.89,
     "low_52w": 14.21,
-    "pos_52w_pct": 19.2,
-    "ma20": 23.87,
-    "ma60": 19.12,
-    "vs_ma20_pct": -23.0,
-    "vs_ma60_pct": -3.85,
-    "rsi14": 49.6,
+    "pos_52w_pct": 22.8,
+    "ma20": 23.42,
+    "ma60": 19.14,
+    "vs_ma20_pct": -18.23,
+    "vs_ma60_pct": 0.07,
+    "rsi14": 49.8,
     "volume": 0.0,
     "volume_ratio": null,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 16.15,
-      "high": 18.43,
-      "low": 15.48,
-      "close": 15.81,
-      "volume": 0.0
-     },
      {
       "date": "2026-08-06",
       "open": 15.83,
@@ -4214,6 +4166,14 @@
       "low": 18.19,
       "close": 18.38,
       "volume": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 18.61,
+      "high": 19.17,
+      "low": 18.61,
+      "close": 19.15,
+      "volume": 0.0
      }
     ]
    },
@@ -4227,10 +4187,10 @@
     "change_pct": 0.44,
     "chg_5d_pct": 3.51,
     "chg_1m_pct": 3.72,
-    "chg_ytd_pct": 9.94,
+    "chg_ytd_pct": 8.69,
     "high_52w": 5.31,
-    "low_52w": 4.62,
-    "pos_52w_pct": 66.1,
+    "low_52w": 4.64,
+    "pos_52w_pct": 65.0,
     "ma20": 4.98,
     "ma60": 5.05,
     "vs_ma20_pct": 1.92,
@@ -4239,14 +4199,6 @@
     "volume": 0.0,
     "volume_ratio": null,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 4.61,
-      "high": 4.64,
-      "low": 4.61,
-      "close": 4.62,
-      "volume": 0.0
-     },
      {
       "date": "2026-08-06",
       "open": 4.64,
@@ -4916,33 +4868,25 @@
    "DX-Y.NYB": {
     "symbol": "DX-Y.NYB",
     "name": "美元指數",
-    "date": "2026-12-02",
-    "last": 104.83,
-    "prev_close": 104.72,
-    "change": 0.11,
-    "change_pct": 0.11,
-    "chg_5d_pct": 0.98,
-    "chg_1m_pct": 3.03,
-    "chg_ytd_pct": 5.16,
-    "high_52w": 104.83,
+    "date": "2026-12-03",
+    "last": 105.06,
+    "prev_close": 104.84,
+    "change": 0.22,
+    "change_pct": 0.21,
+    "chg_5d_pct": 1.34,
+    "chg_1m_pct": 3.13,
+    "chg_ytd_pct": 5.09,
+    "high_52w": 105.06,
     "low_52w": 98.77,
     "pos_52w_pct": 100.0,
-    "ma20": 103.35,
-    "ma60": 102.02,
-    "vs_ma20_pct": 1.43,
-    "vs_ma60_pct": 2.76,
-    "rsi14": 77.3,
+    "ma20": 103.53,
+    "ma60": 102.12,
+    "vs_ma20_pct": 1.48,
+    "vs_ma60_pct": 2.88,
+    "rsi14": 77.1,
     "volume": 0.0,
     "volume_ratio": null,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 99.87,
-      "high": 99.9,
-      "low": 99.63,
-      "close": 99.69,
-      "volume": 0.0
-     },
      {
       "date": "2026-08-06",
       "open": 99.66,
@@ -5604,7 +5548,15 @@
       "open": 104.74,
       "high": 104.9,
       "low": 104.6,
-      "close": 104.83,
+      "close": 104.84,
+      "volume": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 104.84,
+      "high": 105.1,
+      "low": 104.84,
+      "close": 105.06,
       "volume": 0.0
      }
     ]
@@ -5612,33 +5564,25 @@
    "TWD=X": {
     "symbol": "TWD=X",
     "name": "USD/TWD",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "last": 32.96,
-    "prev_close": 32.87,
-    "change": 0.08,
-    "change_pct": 0.26,
-    "chg_5d_pct": 0.11,
-    "chg_1m_pct": 1.14,
-    "chg_ytd_pct": 1.73,
+    "prev_close": 32.9,
+    "change": 0.06,
+    "change_pct": 0.19,
+    "chg_5d_pct": -0.68,
+    "chg_1m_pct": 0.7,
+    "chg_ytd_pct": 2.16,
     "high_52w": 33.19,
     "low_52w": 31.46,
-    "pos_52w_pct": 86.6,
+    "pos_52w_pct": 86.9,
     "ma20": 32.93,
-    "ma60": 32.35,
-    "vs_ma20_pct": 0.08,
-    "vs_ma60_pct": 1.88,
-    "rsi14": 53.3,
+    "ma60": 32.37,
+    "vs_ma20_pct": 0.09,
+    "vs_ma60_pct": 1.82,
+    "rsi14": 50.9,
     "volume": 0.0,
     "volume_ratio": null,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 32.4,
-      "high": 32.4,
-      "low": 32.12,
-      "close": 32.4,
-      "volume": 0.0
-     },
      {
       "date": "2026-08-06",
       "open": 32.26,
@@ -6313,9 +6257,17 @@
      },
      {
       "date": "2026-12-02",
-      "open": 32.92,
-      "high": 33.04,
-      "low": 32.88,
+      "open": 32.9,
+      "high": 33.0,
+      "low": 32.89,
+      "close": 32.9,
+      "volume": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 32.97,
+      "high": 33.0,
+      "low": 32.92,
       "close": 32.96,
       "volume": 0.0
      }
@@ -6324,33 +6276,25 @@
    "GC=F": {
     "symbol": "GC=F",
     "name": "黃金",
-    "date": "2026-12-02",
-    "last": 3686.1,
-    "prev_close": 3627.7,
-    "change": 58.4,
-    "change_pct": 1.61,
-    "chg_5d_pct": 3.49,
-    "chg_1m_pct": -7.14,
-    "chg_ytd_pct": -14.38,
+    "date": "2026-12-03",
+    "last": 3678.3,
+    "prev_close": 3679.5,
+    "change": -1.2,
+    "change_pct": -0.03,
+    "chg_5d_pct": 4.03,
+    "chg_1m_pct": -6.65,
+    "chg_ytd_pct": -14.45,
     "high_52w": 4697.8,
     "low_52w": 3515.4,
-    "pos_52w_pct": 14.4,
-    "ma20": 3810.32,
-    "ma60": 4069.8,
-    "vs_ma20_pct": -3.26,
-    "vs_ma60_pct": -9.43,
-    "rsi14": 34.1,
-    "volume": 128919.0,
-    "volume_ratio": 0.66,
+    "pos_52w_pct": 13.8,
+    "ma20": 3790.26,
+    "ma60": 4056.65,
+    "vs_ma20_pct": -2.95,
+    "vs_ma60_pct": -9.33,
+    "rsi14": 38.1,
+    "volume": 53165.0,
+    "volume_ratio": 0.29,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 4133.8,
-      "high": 4328.2,
-      "low": 4121.6,
-      "close": 4305.2,
-      "volume": 211902.0
-     },
      {
       "date": "2026-08-06",
       "open": 4307.0,
@@ -7005,48 +6949,48 @@
       "high": 3704.2,
       "low": 3613.1,
       "close": 3627.7,
-      "volume": 132637.0
+      "volume": 144623.0
      },
      {
       "date": "2026-12-02",
       "open": 3633.0,
-      "high": 3705.5,
+      "high": 3706.0,
       "low": 3594.8,
-      "close": 3686.1,
-      "volume": 128919.0
+      "close": 3679.5,
+      "volume": 144623.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 3687.1,
+      "high": 3716.2,
+      "low": 3662.9,
+      "close": 3678.3,
+      "volume": 53165.0
      }
     ]
    },
    "CL=F": {
     "symbol": "CL=F",
     "name": "WTI 原油",
-    "date": "2026-12-02",
-    "last": 87.44,
-    "prev_close": 86.41,
-    "change": 1.03,
-    "change_pct": 1.19,
-    "chg_5d_pct": 6.57,
-    "chg_1m_pct": -9.35,
-    "chg_ytd_pct": 16.25,
+    "date": "2026-12-03",
+    "last": 86.21,
+    "prev_close": 86.99,
+    "change": -0.78,
+    "change_pct": -0.9,
+    "chg_5d_pct": 3.02,
+    "chg_1m_pct": -10.28,
+    "chg_ytd_pct": 11.54,
     "high_52w": 105.83,
-    "low_52w": 75.22,
-    "pos_52w_pct": 39.9,
-    "ma20": 85.68,
-    "ma60": 93.19,
-    "vs_ma20_pct": 2.05,
-    "vs_ma60_pct": -6.17,
-    "rsi14": 52.0,
-    "volume": 181297.0,
-    "volume_ratio": 0.72,
+    "low_52w": 77.29,
+    "pos_52w_pct": 31.3,
+    "ma20": 85.56,
+    "ma60": 93.02,
+    "vs_ma20_pct": 0.76,
+    "vs_ma60_pct": -7.32,
+    "rsi14": 43.9,
+    "volume": 21736.0,
+    "volume_ratio": 0.09,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 75.17,
-      "high": 76.7,
-      "low": 74.24,
-      "close": 75.22,
-      "volume": 259965.0
-     },
      {
       "date": "2026-08-06",
       "open": 75.14,
@@ -7701,48 +7645,48 @@
       "high": 87.09,
       "low": 82.29,
       "close": 86.41,
-      "volume": 220341.0
+      "volume": 255740.0
      },
      {
       "date": "2026-12-02",
       "open": 86.35,
-      "high": 88.08,
+      "high": 88.09,
       "low": 86.03,
-      "close": 87.44,
-      "volume": 181297.0
+      "close": 86.99,
+      "volume": 255740.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 87.44,
+      "high": 87.54,
+      "low": 86.16,
+      "close": 86.21,
+      "volume": 21736.0
      }
     ]
    },
    "BTC-USD": {
     "symbol": "BTC-USD",
     "name": "比特幣",
-    "date": "2026-12-02",
-    "last": 59333.25,
-    "prev_close": 59621.58,
-    "change": -288.33,
-    "change_pct": -0.48,
-    "chg_5d_pct": -0.89,
-    "chg_1m_pct": -19.78,
-    "chg_ytd_pct": -8.15,
+    "date": "2026-12-03",
+    "last": 55816.04,
+    "prev_close": 58867.99,
+    "change": -3051.95,
+    "change_pct": -5.18,
+    "chg_5d_pct": -5.91,
+    "chg_1m_pct": -21.76,
+    "chg_ytd_pct": -13.14,
     "high_52w": 86602.91,
-    "low_52w": 58798.98,
-    "pos_52w_pct": 1.9,
-    "ma20": 61592.28,
-    "ma60": 73877.76,
-    "vs_ma20_pct": -3.67,
-    "vs_ma60_pct": -19.69,
-    "rsi14": 34.0,
-    "volume": 23802036224.0,
-    "volume_ratio": 0.69,
+    "low_52w": 55816.04,
+    "pos_52w_pct": 0.0,
+    "ma20": 60947.36,
+    "ma60": 73358.93,
+    "vs_ma20_pct": -8.42,
+    "vs_ma60_pct": -23.91,
+    "rsi14": 28.0,
+    "volume": 43386011648.0,
+    "volume_ratio": 1.25,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 64054.88,
-      "high": 64954.35,
-      "low": 63829.72,
-      "close": 64597.5,
-      "volume": 23568584891.0
-     },
      {
       "date": "2026-08-06",
       "open": 64595.45,
@@ -8689,11 +8633,19 @@
      },
      {
       "date": "2026-12-02",
-      "open": 59632.45,
-      "high": 60433.88,
-      "low": 59057.32,
-      "close": 59333.25,
-      "volume": 23802036224.0
+      "open": 59621.58,
+      "high": 60655.29,
+      "low": 58739.69,
+      "close": 58867.99,
+      "volume": 23911390138.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 58868.29,
+      "high": 59537.61,
+      "low": 55723.2,
+      "close": 55816.04,
+      "volume": 43386011648.0
      }
     ]
    }
@@ -8702,46 +8654,46 @@
    "ES=F": {
     "symbol": "ES=F",
     "name": "S&P 500 期貨",
-    "date": "2026-12-02",
-    "last": 7404.75,
-    "prev_close": 7415.25,
-    "change": -10.5,
-    "change_pct": -0.14,
-    "chg_5d_pct": 2.59,
-    "chg_1m_pct": -2.24,
-    "chg_ytd_pct": -4.45,
+    "date": "2026-12-03",
+    "last": 7389.25,
+    "prev_close": 7414.75,
+    "change": -25.5,
+    "change_pct": -0.34,
+    "chg_5d_pct": 2.69,
+    "chg_1m_pct": -2.73,
+    "chg_ytd_pct": -4.47,
     "high_52w": 7874.0,
     "low_52w": 6935.0,
-    "pos_52w_pct": 50.0,
-    "ma20": 7394.02,
-    "ma60": 7620.21,
+    "pos_52w_pct": 48.4,
+    "ma20": 7377.96,
+    "ma60": 7616.13,
     "vs_ma20_pct": 0.15,
-    "vs_ma60_pct": -2.83,
-    "rsi14": 41.0,
-    "volume": 1248719.0,
-    "volume_ratio": 0.61
+    "vs_ma60_pct": -2.98,
+    "rsi14": 41.3,
+    "volume": 105523.0,
+    "volume_ratio": 0.05
    },
    "NQ=F": {
     "symbol": "NQ=F",
     "name": "Nasdaq 期貨",
-    "date": "2026-12-02",
-    "last": 27377.0,
-    "prev_close": 27563.25,
-    "change": -186.25,
-    "change_pct": -0.68,
-    "chg_5d_pct": 4.19,
-    "chg_1m_pct": -2.67,
-    "chg_ytd_pct": -7.56,
+    "date": "2026-12-03",
+    "last": 27374.0,
+    "prev_close": 27415.0,
+    "change": -41.0,
+    "change_pct": -0.15,
+    "chg_5d_pct": 4.88,
+    "chg_1m_pct": -3.29,
+    "chg_ytd_pct": -7.17,
     "high_52w": 31483.25,
     "low_52w": 25126.5,
     "pos_52w_pct": 35.4,
-    "ma20": 27220.46,
-    "ma60": 29092.63,
-    "vs_ma20_pct": 0.58,
-    "vs_ma60_pct": -5.9,
-    "rsi14": 42.8,
-    "volume": 614982.0,
-    "volume_ratio": 0.69
+    "ma20": 27162.72,
+    "ma60": 29058.68,
+    "vs_ma20_pct": 0.78,
+    "vs_ma60_pct": -5.8,
+    "rsi14": 43.3,
+    "volume": 126479.0,
+    "volume_ratio": 0.15
    }
   },
   "sectors": {
@@ -8755,7 +8707,7 @@
     "change_pct": -0.89,
     "chg_5d_pct": 4.44,
     "chg_1m_pct": -5.83,
-    "chg_ytd_pct": -11.75,
+    "chg_ytd_pct": -11.47,
     "high_52w": 202.0,
     "low_52w": 149.01,
     "pos_52w_pct": 28.4,
@@ -8764,7 +8716,7 @@
     "vs_ma20_pct": -0.27,
     "vs_ma60_pct": -9.76,
     "rsi14": 41.1,
-    "volume": 12813550.0,
+    "volume": 12840900.0,
     "volume_ratio": 0.76
    },
    "XLC": {
@@ -8777,7 +8729,7 @@
     "change_pct": -0.29,
     "chg_5d_pct": 5.86,
     "chg_1m_pct": 10.28,
-    "chg_ytd_pct": -0.27,
+    "chg_ytd_pct": -0.55,
     "high_52w": 115.07,
     "low_52w": 99.9,
     "pos_52w_pct": 70.3,
@@ -8786,7 +8738,7 @@
     "vs_ma20_pct": 4.01,
     "vs_ma60_pct": 1.79,
     "rsi14": 54.3,
-    "volume": 3894034.0,
+    "volume": 3899400.0,
     "volume_ratio": 0.55
    },
    "XLY": {
@@ -8799,7 +8751,7 @@
     "change_pct": -0.04,
     "chg_5d_pct": 3.09,
     "chg_1m_pct": 2.71,
-    "chg_ytd_pct": 2.29,
+    "chg_ytd_pct": 2.76,
     "high_52w": 122.33,
     "low_52w": 108.81,
     "pos_52w_pct": 92.8,
@@ -8808,7 +8760,7 @@
     "vs_ma20_pct": 2.03,
     "vs_ma60_pct": 5.83,
     "rsi14": 50.8,
-    "volume": 4769412.0,
+    "volume": 4769500.0,
     "volume_ratio": 0.49
    },
    "XLP": {
@@ -8821,7 +8773,7 @@
     "change_pct": 1.27,
     "chg_5d_pct": -0.23,
     "chg_1m_pct": 0.92,
-    "chg_ytd_pct": 7.43,
+    "chg_ytd_pct": 7.71,
     "high_52w": 92.68,
     "low_52w": 80.33,
     "pos_52w_pct": 91.8,
@@ -8830,7 +8782,7 @@
     "vs_ma20_pct": 0.39,
     "vs_ma60_pct": 5.57,
     "rsi14": 51.0,
-    "volume": 18012296.0,
+    "volume": 18102600.0,
     "volume_ratio": 0.84
    },
    "XLV": {
@@ -8843,16 +8795,16 @@
     "change_pct": 1.69,
     "chg_5d_pct": -0.48,
     "chg_1m_pct": -0.41,
-    "chg_ytd_pct": 11.99,
+    "chg_ytd_pct": 11.79,
     "high_52w": 189.66,
-    "low_52w": 164.16,
-    "pos_52w_pct": 77.2,
+    "low_52w": 164.45,
+    "pos_52w_pct": 76.9,
     "ma20": 184.56,
     "ma60": 176.71,
     "vs_ma20_pct": -0.39,
     "vs_ma60_pct": 4.03,
     "rsi14": 41.3,
-    "volume": 12321544.0,
+    "volume": 12348900.0,
     "volume_ratio": 0.94
    },
    "XLF": {
@@ -8865,7 +8817,7 @@
     "change_pct": 0.65,
     "chg_5d_pct": 1.96,
     "chg_1m_pct": -0.61,
-    "chg_ytd_pct": -1.36,
+    "chg_ytd_pct": -1.04,
     "high_52w": 59.2,
     "low_52w": 53.4,
     "pos_52w_pct": 65.7,
@@ -8874,7 +8826,7 @@
     "vs_ma20_pct": 0.03,
     "vs_ma60_pct": 2.13,
     "rsi14": 41.4,
-    "volume": 25152040.0,
+    "volume": 25240700.0,
     "volume_ratio": 0.61
    },
    "XLI": {
@@ -8887,7 +8839,7 @@
     "change_pct": 0.51,
     "chg_5d_pct": 5.74,
     "chg_1m_pct": 0.69,
-    "chg_ytd_pct": -8.3,
+    "chg_ytd_pct": -7.51,
     "high_52w": 186.51,
     "low_52w": 156.37,
     "pos_52w_pct": 48.1,
@@ -8896,7 +8848,7 @@
     "vs_ma20_pct": 3.11,
     "vs_ma60_pct": 1.8,
     "rsi14": 49.9,
-    "volume": 5767614.0,
+    "volume": 5798200.0,
     "volume_ratio": 0.62
    },
    "XLE": {
@@ -8909,16 +8861,16 @@
     "change_pct": 0.87,
     "chg_5d_pct": 5.28,
     "chg_1m_pct": -5.37,
-    "chg_ytd_pct": 11.05,
+    "chg_ytd_pct": 9.42,
     "high_52w": 70.02,
-    "low_52w": 57.31,
-    "pos_52w_pct": 49.8,
+    "low_52w": 57.5,
+    "pos_52w_pct": 49.0,
     "ma20": 62.26,
     "ma60": 64.37,
     "vs_ma20_pct": 2.22,
     "vs_ma60_pct": -1.13,
     "rsi14": 51.3,
-    "volume": 23824102.0,
+    "volume": 23960700.0,
     "volume_ratio": 0.68
    },
    "XLB": {
@@ -8931,7 +8883,7 @@
     "change_pct": -0.27,
     "chg_5d_pct": 2.77,
     "chg_1m_pct": -3.93,
-    "chg_ytd_pct": -2.05,
+    "chg_ytd_pct": -1.17,
     "high_52w": 53.9,
     "low_52w": 48.34,
     "pos_52w_pct": 57.9,
@@ -8940,8 +8892,8 @@
     "vs_ma20_pct": 0.06,
     "vs_ma60_pct": 1.4,
     "rsi14": 42.0,
-    "volume": 9102703.0,
-    "volume_ratio": 0.73
+    "volume": 9204100.0,
+    "volume_ratio": 0.74
    },
    "XLRE": {
     "symbol": "XLRE",
@@ -8953,7 +8905,7 @@
     "change_pct": 0.53,
     "chg_5d_pct": 0.76,
     "chg_1m_pct": 0.34,
-    "chg_ytd_pct": -3.12,
+    "chg_ytd_pct": -2.28,
     "high_52w": 45.36,
     "low_52w": 40.57,
     "pos_52w_pct": 67.2,
@@ -8962,7 +8914,7 @@
     "vs_ma20_pct": -0.27,
     "vs_ma60_pct": 2.47,
     "rsi14": 41.5,
-    "volume": 5561027.0,
+    "volume": 5565100.0,
     "volume_ratio": 0.71
    },
    "XLU": {
@@ -8975,7 +8927,7 @@
     "change_pct": 1.39,
     "chg_5d_pct": 2.53,
     "chg_1m_pct": 1.9,
-    "chg_ytd_pct": 1.92,
+    "chg_ytd_pct": 2.58,
     "high_52w": 44.5,
     "low_52w": 39.25,
     "pos_52w_pct": 100.0,
@@ -8984,8 +8936,8 @@
     "vs_ma20_pct": 2.06,
     "vs_ma60_pct": 5.5,
     "rsi14": 58.2,
-    "volume": 23876641.0,
-    "volume_ratio": 0.99
+    "volume": 24107800.0,
+    "volume_ratio": 1.0
    }
   },
   "watchlist": {
@@ -8999,7 +8951,7 @@
     "change_pct": -3.16,
     "chg_5d_pct": -2.36,
     "chg_1m_pct": -24.91,
-    "chg_ytd_pct": -30.79,
+    "chg_ytd_pct": -30.72,
     "high_52w": 239.24,
     "low_52w": 125.53,
     "pos_52w_pct": 23.0,
@@ -9008,17 +8960,9 @@
     "vs_ma20_pct": -6.17,
     "vs_ma60_pct": -24.71,
     "rsi14": 40.5,
-    "volume": 201561150.0,
-    "volume_ratio": 0.54,
+    "volume": 204356000.0,
+    "volume_ratio": 0.55,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 216.86,
-      "high": 222.22,
-      "low": 216.4,
-      "close": 219.22,
-      "volume": 158187400.0
-     },
      {
       "date": "2026-08-06",
       "open": 221.53,
@@ -9677,11 +9621,11 @@
      },
      {
       "date": "2026-12-02",
-      "open": 153.07,
+      "open": 153.1,
       "high": 153.43,
       "low": 149.22,
       "close": 151.72,
-      "volume": 201561150.0
+      "volume": 204356000.0
      }
     ]
    },
@@ -9695,7 +9639,7 @@
     "change_pct": -2.04,
     "chg_5d_pct": 6.13,
     "chg_1m_pct": -7.03,
-    "chg_ytd_pct": -10.48,
+    "chg_ytd_pct": -11.38,
     "high_52w": 485.8,
     "low_52w": 318.71,
     "pos_52w_pct": 31.1,
@@ -9704,17 +9648,9 @@
     "vs_ma20_pct": -0.06,
     "vs_ma60_pct": -10.79,
     "rsi14": 39.8,
-    "volume": 8727208.0,
+    "volume": 8743500.0,
     "volume_ratio": 0.46,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 419.32,
-      "high": 426.3,
-      "low": 413.07,
-      "close": 414.0,
-      "volume": 12790400.0
-     },
      {
       "date": "2026-08-06",
       "open": 409.54,
@@ -10377,7 +10313,7 @@
       "high": 375.7,
       "low": 365.51,
       "close": 370.61,
-      "volume": 8727208.0
+      "volume": 8743500.0
      }
     ]
    },
@@ -10391,7 +10327,7 @@
     "change_pct": -0.07,
     "chg_5d_pct": -0.88,
     "chg_1m_pct": 3.73,
-    "chg_ytd_pct": 12.85,
+    "chg_ytd_pct": 12.34,
     "high_52w": 358.54,
     "low_52w": 302.25,
     "pos_52w_pct": 86.5,
@@ -10400,17 +10336,9 @@
     "vs_ma20_pct": -0.08,
     "vs_ma60_pct": 2.53,
     "rsi14": 44.2,
-    "volume": 30771773.0,
+    "volume": 30759200.0,
     "volume_ratio": 0.65,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 309.36,
-      "high": 311.71,
-      "low": 305.67,
-      "close": 311.0,
-      "volume": 49438800.0
-     },
      {
       "date": "2026-08-06",
       "open": 314.34,
@@ -11069,11 +10997,11 @@
      },
      {
       "date": "2026-12-02",
-      "open": 352.01,
-      "high": 352.3,
+      "open": 352.07,
+      "high": 352.31,
       "low": 349.46,
       "close": 350.95,
-      "volume": 30771773.0
+      "volume": 30759200.0
      }
     ]
    },
@@ -11087,7 +11015,7 @@
     "change_pct": 0.23,
     "chg_5d_pct": -3.95,
     "chg_1m_pct": -6.03,
-    "chg_ytd_pct": -2.24,
+    "chg_ytd_pct": -4.67,
     "high_52w": 555.8,
     "low_52w": 475.46,
     "pos_52w_pct": 1.3,
@@ -11096,17 +11024,9 @@
     "vs_ma20_pct": -6.51,
     "vs_ma60_pct": -7.41,
     "rsi14": 23.9,
-    "volume": 22371059.0,
-    "volume_ratio": 0.75,
+    "volume": 22935000.0,
+    "volume_ratio": 0.77,
     "history": [
-     {
-      "date": "2026-08-05",
-      "open": 496.36,
-      "high": 498.24,
-      "low": 485.68,
-      "close": 487.46,
-      "volume": 33388900.0
-     },
      {
       "date": "2026-08-06",
       "open": 488.55,
@@ -11769,7 +11689,7 @@
       "high": 478.22,
       "low": 468.07,
       "close": 476.54,
-      "volume": 22371059.0
+      "volume": 22935000.0
      }
     ]
    }
@@ -11786,7 +11706,7 @@
      "change_pct": 2.47,
      "chg_5d_pct": 5.08,
      "chg_1m_pct": -10.29,
-     "chg_ytd_pct": -12.96,
+     "chg_ytd_pct": -11.07,
      "high_52w": 424.98,
      "low_52w": 330.48,
      "pos_52w_pct": 30.4,
@@ -11795,7 +11715,7 @@
      "vs_ma20_pct": -3.94,
      "vs_ma60_pct": -6.43,
      "rsi14": 33.9,
-     "volume": 7934942.0,
+     "volume": 7944800.0,
      "volume_ratio": 1.0
     },
     {
@@ -11808,7 +11728,7 @@
      "change_pct": 2.44,
      "chg_5d_pct": 0.21,
      "chg_1m_pct": -0.03,
-     "chg_ytd_pct": 20.57,
+     "chg_ytd_pct": 18.34,
      "high_52w": 1443.5,
      "low_52w": 1115.7,
      "pos_52w_pct": 89.9,
@@ -11817,8 +11737,8 @@
      "vs_ma20_pct": 0.91,
      "vs_ma60_pct": 10.71,
      "rsi14": 44.7,
-     "volume": 3179818.0,
-     "volume_ratio": 0.99
+     "volume": 3399900.0,
+     "volume_ratio": 1.06
     },
     {
      "symbol": "V",
@@ -11830,7 +11750,7 @@
      "change_pct": 1.92,
      "chg_5d_pct": 3.92,
      "chg_1m_pct": 1.79,
-     "chg_ytd_pct": 17.52,
+     "chg_ytd_pct": 16.91,
      "high_52w": 436.57,
      "low_52w": 358.84,
      "pos_52w_pct": 95.5,
@@ -11839,8 +11759,8 @@
      "vs_ma20_pct": 2.78,
      "vs_ma60_pct": 9.17,
      "rsi14": 54.9,
-     "volume": 5692997.0,
-     "volume_ratio": 0.76
+     "volume": 5708200.0,
+     "volume_ratio": 0.77
     },
     {
      "symbol": "PLTR",
@@ -11852,7 +11772,7 @@
      "change_pct": 1.82,
      "chg_5d_pct": 14.06,
      "chg_1m_pct": 3.08,
-     "chg_ytd_pct": 16.04,
+     "chg_ytd_pct": 17.91,
      "high_52w": 209.05,
      "low_52w": 143.49,
      "pos_52w_pct": 61.5,
@@ -11861,7 +11781,7 @@
      "vs_ma20_pct": 11.52,
      "vs_ma60_pct": 1.62,
      "rsi14": 57.4,
-     "volume": 17976940.0,
+     "volume": 18130100.0,
      "volume_ratio": 0.77
     },
     {
@@ -11874,7 +11794,7 @@
      "change_pct": 1.63,
      "chg_5d_pct": 3.82,
      "chg_1m_pct": 2.14,
-     "chg_ytd_pct": 17.83,
+     "chg_ytd_pct": 16.71,
      "high_52w": 672.68,
      "low_52w": 550.0,
      "pos_52w_pct": 99.6,
@@ -11883,7 +11803,7 @@
      "vs_ma20_pct": 2.78,
      "vs_ma60_pct": 10.01,
      "rsi14": 55.2,
-     "volume": 2765341.0,
+     "volume": 2767600.0,
      "volume_ratio": 0.9
     }
    ],
@@ -11898,7 +11818,7 @@
      "change_pct": -4.15,
      "chg_5d_pct": 2.31,
      "chg_1m_pct": -11.56,
-     "chg_ytd_pct": -38.0,
+     "chg_ytd_pct": -37.21,
      "high_52w": 548.15,
      "low_52w": 302.63,
      "pos_52w_pct": 11.6,
@@ -11907,7 +11827,7 @@
      "vs_ma20_pct": -4.22,
      "vs_ma60_pct": -20.42,
      "rsi14": 36.0,
-     "volume": 7131957.0,
+     "volume": 7139700.0,
      "volume_ratio": 0.78
     },
     {
@@ -11920,7 +11840,7 @@
      "change_pct": -3.88,
      "chg_5d_pct": 1.5,
      "chg_1m_pct": -12.5,
-     "chg_ytd_pct": -35.23,
+     "chg_ytd_pct": -34.88,
      "high_52w": 347.49,
      "low_52w": 183.27,
      "pos_52w_pct": 9.6,
@@ -11929,7 +11849,7 @@
      "vs_ma20_pct": -4.15,
      "vs_ma60_pct": -23.73,
      "rsi14": 36.5,
-     "volume": 11267426.0,
+     "volume": 11276900.0,
      "volume_ratio": 0.77
     },
     {
@@ -11942,7 +11862,7 @@
      "change_pct": -3.73,
      "chg_5d_pct": 9.96,
      "chg_1m_pct": -4.02,
-     "chg_ytd_pct": -23.78,
+     "chg_ytd_pct": -23.94,
      "high_52w": 209.37,
      "low_52w": 126.87,
      "pos_52w_pct": 24.4,
@@ -11951,7 +11871,7 @@
      "vs_ma20_pct": 1.53,
      "vs_ma60_pct": -11.62,
      "rsi14": 42.4,
-     "volume": 9541421.0,
+     "volume": 9551500.0,
      "volume_ratio": 0.64
     },
     {
@@ -11964,7 +11884,7 @@
      "change_pct": -3.26,
      "chg_5d_pct": 10.4,
      "chg_1m_pct": 0.88,
-     "chg_ytd_pct": -40.13,
+     "chg_ytd_pct": -39.38,
      "high_52w": 127.39,
      "low_52w": 51.28,
      "pos_52w_pct": 12.1,
@@ -11973,8 +11893,8 @@
      "vs_ma20_pct": 5.35,
      "vs_ma60_pct": -30.58,
      "rsi14": 47.3,
-     "volume": 92156147.0,
-     "volume_ratio": 0.69
+     "volume": 92497000.0,
+     "volume_ratio": 0.7
     },
     {
      "symbol": "NVDA",
@@ -11986,7 +11906,7 @@
      "change_pct": -3.16,
      "chg_5d_pct": -2.36,
      "chg_1m_pct": -24.91,
-     "chg_ytd_pct": -30.79,
+     "chg_ytd_pct": -30.72,
      "high_52w": 239.24,
      "low_52w": 125.53,
      "pos_52w_pct": 23.0,
@@ -11995,8 +11915,8 @@
      "vs_ma20_pct": -6.17,
      "vs_ma60_pct": -24.71,
      "rsi14": 40.5,
-     "volume": 201561150.0,
-     "volume_ratio": 0.54
+     "volume": 204356000.0,
+     "volume_ratio": 0.55
     }
    ],
    "volume_surge": [
@@ -12010,7 +11930,7 @@
      "change_pct": -1.09,
      "chg_5d_pct": -0.46,
      "chg_1m_pct": -14.95,
-     "chg_ytd_pct": -0.32,
+     "chg_ytd_pct": 3.0,
      "high_52w": 264.43,
      "low_52w": 180.62,
      "pos_52w_pct": 14.0,
@@ -12019,8 +11939,8 @@
      "vs_ma20_pct": -5.31,
      "vs_ma60_pct": -14.97,
      "rsi14": 29.7,
-     "volume": 14545635.0,
-     "volume_ratio": 1.9
+     "volume": 15219900.0,
+     "volume_ratio": 1.98
     },
     {
      "symbol": "MRVL",
@@ -12032,7 +11952,7 @@
      "change_pct": 0.16,
      "chg_5d_pct": 16.99,
      "chg_1m_pct": -10.2,
-     "chg_ytd_pct": -27.06,
+     "chg_ytd_pct": -26.89,
      "high_52w": 287.01,
      "low_52w": 122.28,
      "pos_52w_pct": 19.2,
@@ -12041,52 +11961,8 @@
      "vs_ma20_pct": 4.91,
      "vs_ma60_pct": -27.35,
      "rsi14": 43.4,
-     "volume": 49370430.0,
-     "volume_ratio": 1.46
-    },
-    {
-     "symbol": "WMT",
-     "name": "沃爾瑪",
-     "date": "2026-12-02",
-     "last": 126.64,
-     "prev_close": 127.35,
-     "change": -0.71,
-     "change_pct": -0.56,
-     "chg_5d_pct": -4.29,
-     "chg_1m_pct": -0.82,
-     "chg_ytd_pct": 12.73,
-     "high_52w": 133.13,
-     "low_52w": 102.63,
-     "pos_52w_pct": 78.7,
-     "ma20": 128.09,
-     "ma60": 117.7,
-     "vs_ma20_pct": -1.13,
-     "vs_ma60_pct": 7.6,
-     "rsi14": 52.5,
-     "volume": 31247637.0,
-     "volume_ratio": 1.2
-    },
-    {
-     "symbol": "AMZN",
-     "name": "亞馬遜",
-     "date": "2026-12-02",
-     "last": 262.47,
-     "prev_close": 262.48,
-     "change": -0.01,
-     "change_pct": -0.0,
-     "chg_5d_pct": 4.04,
-     "chg_1m_pct": 6.86,
-     "chg_ytd_pct": -3.73,
-     "high_52w": 278.09,
-     "low_52w": 240.35,
-     "pos_52w_pct": 58.6,
-     "ma20": 260.05,
-     "ma60": 255.04,
-     "vs_ma20_pct": 0.93,
-     "vs_ma60_pct": 2.91,
-     "rsi14": 47.7,
-     "volume": 56231652.0,
-     "volume_ratio": 1.12
+     "volume": 49470400.0,
+     "volume_ratio": 1.47
     },
     {
      "symbol": "ABNB",
@@ -12098,7 +11974,7 @@
      "change_pct": -0.12,
      "chg_5d_pct": 6.3,
      "chg_1m_pct": 7.72,
-     "chg_ytd_pct": 20.87,
+     "chg_ytd_pct": 21.55,
      "high_52w": 190.5,
      "low_52w": 149.58,
      "pos_52w_pct": 84.9,
@@ -12107,30 +11983,66 @@
      "vs_ma20_pct": 2.43,
      "vs_ma60_pct": 8.05,
      "rsi14": 53.8,
-     "volume": 6232211.0,
-     "volume_ratio": 1.1
+     "volume": 7429400.0,
+     "volume_ratio": 1.3
+    },
+    {
+     "symbol": "WMT",
+     "name": "沃爾瑪",
+     "date": "2026-12-02",
+     "last": 126.64,
+     "prev_close": 127.35,
+     "change": -0.71,
+     "change_pct": -0.56,
+     "chg_5d_pct": -4.29,
+     "chg_1m_pct": -0.82,
+     "chg_ytd_pct": 13.0,
+     "high_52w": 133.13,
+     "low_52w": 102.63,
+     "pos_52w_pct": 78.7,
+     "ma20": 128.09,
+     "ma60": 117.7,
+     "vs_ma20_pct": -1.13,
+     "vs_ma60_pct": 7.6,
+     "rsi14": 52.5,
+     "volume": 32241200.0,
+     "volume_ratio": 1.24
+    },
+    {
+     "symbol": "AMZN",
+     "name": "亞馬遜",
+     "date": "2026-12-02",
+     "last": 262.47,
+     "prev_close": 262.48,
+     "change": -0.01,
+     "change_pct": -0.0,
+     "chg_5d_pct": 4.04,
+     "chg_1m_pct": 6.86,
+     "chg_ytd_pct": -3.6,
+     "high_52w": 278.09,
+     "low_52w": 240.35,
+     "pos_52w_pct": 58.6,
+     "ma20": 260.05,
+     "ma60": 255.04,
+     "vs_ma20_pct": 0.93,
+     "vs_ma60_pct": 2.91,
+     "rsi14": 47.7,
+     "volume": 56801900.0,
+     "volume_ratio": 1.13
     }
    ]
   },
   "universe_count": 50
  },
  "tw": {
-  "trade_date": "2026-12-02",
-  "is_today": false,
+  "trade_date": "2026-12-03",
+  "is_today": true,
   "taiex": {
    "name": "發行量加權股價指數",
-   "last": 41252.01,
-   "change": -288.03,
-   "change_pct": -0.69,
+   "last": 42043.09,
+   "change": 791.08,
+   "change_pct": 1.92,
    "history": [
-    {
-     "date": "2026-06-10",
-     "open": 44581.45,
-     "high": 44676.49,
-     "low": 43225.54,
-     "close": 43225.54,
-     "volume": 7804700.0
-    },
     {
      "date": "2026-06-11",
      "open": 43172.21,
@@ -13066,135 +12978,151 @@
      "low": 41118.57,
      "close": 41540.04,
      "volume": 4794500.0
+    },
+    {
+     "date": "2026-12-02",
+     "open": 42262.38,
+     "high": 42655.36,
+     "low": 40884.15,
+     "close": 41252.01,
+     "volume": 4774200.0
+    },
+    {
+     "date": "2026-12-03",
+     "open": 41212.15,
+     "high": 42212.98,
+     "low": 41034.21,
+     "close": 42043.09,
+     "volume": 0.0
     }
    ],
-   "chg_5d_pct": 3.53,
-   "chg_1m_pct": -7.52,
-   "chg_ytd_pct": -3.9,
+   "chg_5d_pct": 7.38,
+   "chg_1m_pct": -2.11,
+   "chg_ytd_pct": -2.56,
    "high_52w": 49822.55,
    "low_52w": 36033.29,
-   "pos_52w_pct": 39.9,
-   "ma20": 40582.97,
-   "ma60": 44962.6,
-   "vs_ma20_pct": 2.36,
-   "vs_ma60_pct": -7.61,
-   "rsi14": 42.8
+   "pos_52w_pct": 43.6,
+   "ma20": 40521.55,
+   "ma60": 44817.15,
+   "vs_ma20_pct": 3.75,
+   "vs_ma60_pct": -6.19,
+   "rsi14": 45.5
   },
-  "turnover_ntd": 924602044681.0,
-  "turnover_ntd_stocks": 924602044681.0,
+  "turnover_ntd": 707366905520.0,
+  "turnover_ntd_stocks": 707366905520.0,
   "breadth": {
-   "up": 207,
-   "limit_up": 15,
-   "down": 819,
-   "limit_down": 0,
-   "flat": 56
+   "up": 907,
+   "limit_up": 47,
+   "down": 111,
+   "limit_down": 1,
+   "flat": 64
   },
   "sectors": [
    {
     "name": "半導體類指數",
-    "last": 1431.83,
-    "change": 2.67,
-    "change_pct": 0.19
+    "last": 1444.45,
+    "change": 12.62,
+    "change_pct": 0.88
    },
    {
     "name": "電腦及週邊設備類指數",
-    "last": 371.99,
-    "change": -8.08,
-    "change_pct": -2.13
+    "last": 387.39,
+    "change": 15.4,
+    "change_pct": 4.14
    },
    {
     "name": "光電類指數",
-    "last": 58.23,
-    "change": -2.44,
-    "change_pct": -4.02
+    "last": 60.59,
+    "change": 2.36,
+    "change_pct": 4.05
    },
    {
     "name": "通信網路類指數",
-    "last": 222.53,
-    "change": -3.56,
-    "change_pct": -1.57
+    "last": 227.47,
+    "change": 4.94,
+    "change_pct": 2.22
    },
    {
     "name": "電子零組件類指數",
-    "last": 665.48,
-    "change": -18.42,
-    "change_pct": -2.69
+    "last": 715.5,
+    "change": 50.02,
+    "change_pct": 7.52
    },
    {
     "name": "金融保險類指數",
-    "last": 3247.88,
-    "change": -22.89,
-    "change_pct": -0.7
+    "last": 3229.45,
+    "change": -18.43,
+    "change_pct": -0.57
    },
    {
     "name": "航運類指數",
-    "last": 208.3,
-    "change": 0.43,
-    "change_pct": 0.21
+    "last": 213.09,
+    "change": 4.79,
+    "change_pct": 2.3
    },
    {
     "name": "鋼鐵類指數",
-    "last": 112.32,
-    "change": -0.26,
-    "change_pct": -0.23
+    "last": 112.95,
+    "change": 0.63,
+    "change_pct": 0.56
    },
    {
     "name": "塑膠類指數",
-    "last": 399.33,
-    "change": -18.2,
-    "change_pct": -4.36
+    "last": 424.5,
+    "change": 25.17,
+    "change_pct": 6.3
    },
    {
     "name": "生技醫療類指數",
-    "last": 82.99,
-    "change": -1.42,
-    "change_pct": -1.68
+    "last": 86.49,
+    "change": 3.5,
+    "change_pct": 4.22
    },
    {
     "name": "電機機械類指數",
-    "last": 442.09,
-    "change": -8.17,
-    "change_pct": -1.81
+    "last": 456.79,
+    "change": 14.7,
+    "change_pct": 3.33
    },
    {
     "name": "建材營造類指數",
-    "last": 429.53,
-    "change": -0.15,
-    "change_pct": -0.03
+    "last": 436.77,
+    "change": 7.24,
+    "change_pct": 1.69
    },
    {
     "name": "觀光餐旅類指數",
-    "last": 93.6,
-    "change": -0.57,
-    "change_pct": -0.61
+    "last": 93.84,
+    "change": 0.24,
+    "change_pct": 0.26
    }
   ],
   "institutional": {
-   "date": "2026-12-02",
-   "foreign_net": -267118057.0,
-   "trust_net": 4914085686.0,
-   "dealer_net": -5694560937.0,
-   "total_net": -1047593308.0,
+   "date": "2026-12-03",
+   "foreign_net": 36320693475.0,
+   "trust_net": 9096323391.0,
+   "dealer_net": 7230148792.0,
+   "total_net": 52647165658.0,
    "raw": {
     "自營商(自行買賣)": {
-     "buy": 10233309457.0,
-     "sell": 13446572344.0,
-     "net": -3213262887.0
+     "buy": 9666681537.0,
+     "sell": 5444245945.0,
+     "net": 4222435592.0
     },
     "自營商(避險)": {
-     "buy": 2708025120.0,
-     "sell": 5189323170.0,
-     "net": -2481298050.0
+     "buy": 4670602896.0,
+     "sell": 1662889696.0,
+     "net": 3007713200.0
     },
     "投信": {
-     "buy": 43807987800.0,
-     "sell": 38893902114.0,
-     "net": 4914085686.0
+     "buy": 30617731007.0,
+     "sell": 21521407616.0,
+     "net": 9096323391.0
     },
     "外資及陸資(不含外資自營商)": {
-     "buy": 387869848043.0,
-     "sell": 388136966100.0,
-     "net": -267118057.0
+     "buy": 308130869933.0,
+     "sell": 271810176458.0,
+     "net": 36320693475.0
     },
     "外資自營商": {
      "buy": 0.0,
@@ -13202,214 +13130,286 @@
      "net": 0.0
     },
     "合計": {
-     "buy": 444619170420.0,
-     "sell": 445666763728.0,
-     "net": -1047593308.0
+     "buy": 353085885373.0,
+     "sell": 300438719715.0,
+     "net": 52647165658.0
     }
    }
   },
-  "foreign_buy_top": [],
-  "foreign_sell_top": [],
+  "foreign_buy_top": [
+   {
+    "symbol": "00406A",
+    "name": "主動中信台灣收益",
+    "foreign_net_shares": 260375911.0,
+    "trust_net_shares": 0.0,
+    "total_net_shares": 243465197.0
+   },
+   {
+    "symbol": "00981A",
+    "name": "主動統一台股增長",
+    "foreign_net_shares": 77208742.0,
+    "trust_net_shares": 0.0,
+    "total_net_shares": 95670507.0
+   },
+   {
+    "symbol": "00403A",
+    "name": "主動統一升級50",
+    "foreign_net_shares": 57877799.0,
+    "trust_net_shares": 0.0,
+    "total_net_shares": 68423179.0
+   },
+   {
+    "symbol": "009828",
+    "name": "中信台日韓PCB",
+    "foreign_net_shares": 26206302.0,
+    "trust_net_shares": 0.0,
+    "total_net_shares": 7363691.0
+   },
+   {
+    "symbol": "00631L",
+    "name": "元大台灣50正2",
+    "foreign_net_shares": 24453600.0,
+    "trust_net_shares": 0.0,
+    "total_net_shares": 66154258.0
+   }
+  ],
+  "foreign_sell_top": [
+   {
+    "symbol": "2892",
+    "name": "第一金",
+    "foreign_net_shares": -49157070.0,
+    "trust_net_shares": 56101000.0,
+    "total_net_shares": 5845612.0
+   },
+   {
+    "symbol": "2890",
+    "name": "永豐金",
+    "foreign_net_shares": -34384568.0,
+    "trust_net_shares": 49947000.0,
+    "total_net_shares": 13867143.0
+   },
+   {
+    "symbol": "2886",
+    "name": "兆豐金",
+    "foreign_net_shares": -20099482.0,
+    "trust_net_shares": 27431000.0,
+    "total_net_shares": 7108356.0
+   },
+   {
+    "symbol": "1802",
+    "name": "台玻",
+    "foreign_net_shares": -12271167.0,
+    "trust_net_shares": 221000.0,
+    "total_net_shares": -9072018.0
+   },
+   {
+    "symbol": "2610",
+    "name": "華航",
+    "foreign_net_shares": -11761142.0,
+    "trust_net_shares": 5186000.0,
+    "total_net_shares": -6502350.0
+   }
+  ],
   "movers": {
    "gainers": [
     {
-     "symbol": "2367",
-     "name": "燿華",
-     "last": 45.35,
-     "change": 4.1,
-     "change_pct": 9.94,
-     "turnover": 2404032693.0,
-     "volume": 53922370.0,
-     "trades": 20936.0,
-     "open": 43.4,
-     "high": 45.35,
-     "low": 42.3
+     "symbol": "8021",
+     "name": "尖點",
+     "last": 324.5,
+     "change": 29.5,
+     "change_pct": 10.0,
+     "turnover": 2028492875.0,
+     "volume": 6401519.0,
+     "trades": 10893.0,
+     "open": 301.5,
+     "high": 324.5,
+     "low": 299.5
     },
     {
-     "symbol": "4526",
-     "name": "東台",
-     "last": 42.65,
-     "change": 3.85,
-     "change_pct": 9.92,
-     "turnover": 1187668162.0,
-     "volume": 28415631.0,
-     "trades": 14345.0,
-     "open": 42.5,
-     "high": 42.65,
-     "low": 39.6
+     "symbol": "3167",
+     "name": "大量",
+     "last": 738.0,
+     "change": 67.0,
+     "change_pct": 9.99,
+     "turnover": 3832379953.0,
+     "volume": 5304523.0,
+     "trades": 7234.0,
+     "open": 682.0,
+     "high": 738.0,
+     "low": 682.0
     },
     {
-     "symbol": "8996",
-     "name": "高力",
-     "last": 1220.0,
-     "change": 110.0,
-     "change_pct": 9.91,
-     "turnover": 1471432240.0,
-     "volume": 1206092.0,
-     "trades": 2096.0,
-     "open": 1220.0,
-     "high": 1220.0,
-     "low": 1220.0
+     "symbol": "7765",
+     "name": "中華資安",
+     "last": 369.0,
+     "change": 33.5,
+     "change_pct": 9.99,
+     "turnover": 1028312201.0,
+     "volume": 2881597.0,
+     "trades": 3131.0,
+     "open": 338.0,
+     "high": 369.0,
+     "low": 332.0
     },
     {
-     "symbol": "6443",
-     "name": "元晶",
-     "last": 28.85,
-     "change": 2.6,
-     "change_pct": 9.9,
-     "turnover": 1516356463.0,
-     "volume": 53217829.0,
-     "trades": 17669.0,
-     "open": 26.75,
-     "high": 28.85,
-     "low": 26.75
+     "symbol": "2492",
+     "name": "華新科",
+     "last": 270.5,
+     "change": 24.5,
+     "change_pct": 9.96,
+     "turnover": 3252606751.0,
+     "volume": 12321723.0,
+     "trades": 10318.0,
+     "open": 249.0,
+     "high": 270.5,
+     "low": 249.0
     },
     {
-     "symbol": "6213",
-     "name": "聯茂",
-     "last": 516.0,
-     "change": 37.0,
-     "change_pct": 7.72,
-     "turnover": 27222157242.0,
-     "volume": 52741586.0,
-     "trades": 43828.0,
-     "open": 496.0,
-     "high": 526.0,
-     "low": 492.5
+     "symbol": "2383",
+     "name": "台光電",
+     "last": 4595.0,
+     "change": 415.0,
+     "change_pct": 9.93,
+     "turnover": 26184510750.0,
+     "volume": 5806933.0,
+     "trades": 23257.0,
+     "open": 4265.0,
+     "high": 4595.0,
+     "low": 4245.0
     }
    ],
    "losers": [
     {
-     "symbol": "2059",
-     "name": "川湖",
-     "last": 7165.0,
-     "change": -680.0,
-     "change_pct": -8.67,
-     "turnover": 6318468050.0,
-     "volume": 845979.0,
-     "trades": 11158.0,
-     "open": 7955.0,
-     "high": 8075.0,
-     "low": 7120.0
+     "symbol": "1590",
+     "name": "亞德客-KY",
+     "last": 970.0,
+     "change": -40.0,
+     "change_pct": -3.96,
+     "turnover": 1406219895.0,
+     "volume": 1443968.0,
+     "trades": 4252.0,
+     "open": 1010.0,
+     "high": 1010.0,
+     "low": 958.0
     },
     {
-     "symbol": "6515",
-     "name": "穎崴",
-     "last": 3645.0,
-     "change": -330.0,
-     "change_pct": -8.3,
-     "turnover": 4417037350.0,
-     "volume": 1163013.0,
-     "trades": 7188.0,
-     "open": 4075.0,
-     "high": 4120.0,
-     "low": 3615.0
+     "symbol": "6282",
+     "name": "康舒",
+     "last": 36.9,
+     "change": -1.2,
+     "change_pct": -3.15,
+     "turnover": 1327227753.0,
+     "volume": 36540543.0,
+     "trades": 20467.0,
+     "open": 35.65,
+     "high": 37.95,
+     "low": 35.25
     },
     {
-     "symbol": "8046",
-     "name": "南電",
-     "last": 733.0,
-     "change": -59.0,
-     "change_pct": -7.45,
-     "turnover": 19657278642.0,
-     "volume": 25613493.0,
-     "trades": 39061.0,
-     "open": 822.0,
-     "high": 826.0,
-     "low": 719.0
+     "symbol": "2379",
+     "name": "瑞昱",
+     "last": 709.0,
+     "change": -20.0,
+     "change_pct": -2.74,
+     "turnover": 2568037451.0,
+     "volume": 3586925.0,
+     "trades": 5503.0,
+     "open": 730.0,
+     "high": 733.0,
+     "low": 709.0
     },
     {
-     "symbol": "3008",
-     "name": "大立光",
-     "last": 4405.0,
-     "change": -350.0,
-     "change_pct": -7.36,
-     "turnover": 9971043285.0,
-     "volume": 2170209.0,
-     "trades": 17933.0,
-     "open": 4850.0,
-     "high": 4870.0,
-     "low": 4365.0
+     "symbol": "2886",
+     "name": "兆豐金",
+     "last": 48.0,
+     "change": -1.0,
+     "change_pct": -2.04,
+     "turnover": 2586656796.0,
+     "volume": 53413866.0,
+     "trades": 24002.0,
+     "open": 49.0,
+     "high": 49.3,
+     "low": 47.7
     },
     {
-     "symbol": "3665",
-     "name": "貿聯-KY",
-     "last": 1695.0,
-     "change": -130.0,
-     "change_pct": -7.12,
-     "turnover": 10519055405.0,
-     "volume": 6081081.0,
-     "trades": 14473.0,
-     "open": 1860.0,
-     "high": 1875.0,
-     "low": 1645.0
+     "symbol": "2891",
+     "name": "中信金",
+     "last": 65.2,
+     "change": -1.3,
+     "change_pct": -1.95,
+     "turnover": 6071161604.0,
+     "volume": 93680813.0,
+     "trades": 40807.0,
+     "open": 64.7,
+     "high": 65.9,
+     "low": 63.9
     }
    ],
    "turnover_top": [
     {
      "symbol": "2330",
      "name": "台積電",
-     "last": 2310.0,
-     "change": 30.0,
-     "change_pct": 1.32,
-     "turnover": 69851855069.0,
-     "volume": 30189343.0,
-     "trades": 83523.0,
-     "open": 2340.0,
-     "high": 2350.0,
+     "last": 2315.0,
+     "change": 5.0,
+     "change_pct": 0.22,
+     "turnover": 57417712495.0,
+     "volume": 24847280.0,
+     "trades": 62534.0,
+     "open": 2300.0,
+     "high": 2330.0,
      "low": 2280.0
     },
     {
      "symbol": "2454",
      "name": "聯發科",
-     "last": 3925.0,
-     "change": -235.0,
-     "change_pct": -5.65,
-     "turnover": 54428479465.0,
-     "volume": 13351946.0,
-     "trades": 86924.0,
-     "open": 4300.0,
-     "high": 4300.0,
+     "last": 3995.0,
+     "change": 70.0,
+     "change_pct": 1.78,
+     "turnover": 35335172525.0,
+     "volume": 8888674.0,
+     "trades": 38484.0,
+     "open": 3910.0,
+     "high": 4045.0,
      "low": 3890.0
     },
     {
      "symbol": "3037",
      "name": "欣興",
-     "last": 759.0,
-     "change": -22.0,
-     "change_pct": -2.82,
-     "turnover": 44026934089.0,
-     "volume": 55678123.0,
-     "trades": 76503.0,
-     "open": 820.0,
-     "high": 832.0,
-     "low": 744.0
-    },
-    {
-     "symbol": "3443",
-     "name": "創意",
-     "last": 6380.0,
-     "change": 230.0,
-     "change_pct": 3.74,
-     "turnover": 31292806755.0,
-     "volume": 4816599.0,
-     "trades": 19317.0,
-     "open": 6565.0,
-     "high": 6765.0,
-     "low": 6125.0
+     "last": 826.0,
+     "change": 67.0,
+     "change_pct": 8.83,
+     "turnover": 32784636550.0,
+     "volume": 40099521.0,
+     "trades": 56812.0,
+     "open": 779.0,
+     "high": 834.0,
+     "low": 767.0
     },
     {
      "symbol": "2383",
      "name": "台光電",
-     "last": 4180.0,
-     "change": 30.0,
-     "change_pct": 0.72,
-     "turnover": 30141530735.0,
-     "volume": 6971129.0,
-     "trades": 26244.0,
-     "open": 4395.0,
-     "high": 4510.0,
-     "low": 4120.0
+     "last": 4595.0,
+     "change": 415.0,
+     "change_pct": 9.93,
+     "turnover": 26184510750.0,
+     "volume": 5806933.0,
+     "trades": 23257.0,
+     "open": 4265.0,
+     "high": 4595.0,
+     "low": 4245.0
+    },
+    {
+     "symbol": "2308",
+     "name": "台達電",
+     "last": 1235.0,
+     "change": 110.0,
+     "change_pct": 9.78,
+     "turnover": 25592081460.0,
+     "volume": 21093781.0,
+     "trades": 41261.0,
+     "open": 1155.0,
+     "high": 1235.0,
+     "low": 1145.0
     }
    ]
   },
@@ -13417,33 +13417,25 @@
    "2330": {
     "symbol": "2330",
     "name": "台積電",
-    "date": "2026-12-02",
-    "last": 2310.0,
-    "prev_close": 2280.0,
-    "change": 30.0,
-    "change_pct": 1.32,
-    "chg_5d_pct": 7.44,
-    "chg_1m_pct": 0.65,
-    "chg_ytd_pct": 2.44,
+    "date": "2026-12-03",
+    "last": 2315.0,
+    "prev_close": 2310.0,
+    "change": 5.0,
+    "change_pct": 0.22,
+    "chg_5d_pct": 7.93,
+    "chg_1m_pct": 2.43,
+    "chg_ytd_pct": 2.89,
     "high_52w": 2585.0,
     "low_52w": 2000.0,
-    "pos_52w_pct": 53.0,
-    "ma20": 2212.25,
-    "ma60": 2366.75,
-    "vs_ma20_pct": 4.42,
-    "vs_ma60_pct": -2.4,
-    "rsi14": 48.2,
-    "volume": 30189343.0,
-    "volume_ratio": 0.61,
+    "pos_52w_pct": 53.8,
+    "ma20": 2216.0,
+    "ma60": 2365.17,
+    "vs_ma20_pct": 4.47,
+    "vs_ma60_pct": -2.12,
+    "rsi14": 47.9,
+    "volume": 24847280.0,
+    "volume_ratio": 0.54,
     "history": [
-     {
-      "date": "2026-06-10",
-      "open": 2285.0,
-      "high": 2300.0,
-      "low": 2255.0,
-      "close": 2255.0,
-      "volume": 42608467.0
-     },
      {
       "date": "2026-06-11",
       "open": 2240.0,
@@ -14395,44 +14387,51 @@
       "low": 2280.0,
       "close": 2310.0,
       "volume": 28001046.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 2300.0,
+      "high": 2330.0,
+      "low": 2280.0,
+      "close": 2315.0,
+      "volume": 24796753.0
      }
     ],
-    "turnover": 69851855069.0,
-    "trades": 83523.0,
-    "open": 2340.0,
-    "high": 2350.0,
-    "low": 2280.0
+    "turnover": 57417712495.0,
+    "trades": 62534.0,
+    "open": 2300.0,
+    "high": 2330.0,
+    "low": 2280.0,
+    "institutional": {
+     "symbol": "2330",
+     "name": "台積電",
+     "foreign_net_shares": -655827.0,
+     "trust_net_shares": -518234.0,
+     "total_net_shares": -1115311.0
+    }
    },
    "2317": {
     "symbol": "2317",
     "name": "鴻海",
-    "date": "2026-12-02",
-    "last": 224.0,
-    "prev_close": 226.5,
-    "change": -2.5,
-    "change_pct": -1.1,
-    "chg_5d_pct": 8.47,
-    "chg_1m_pct": -8.76,
-    "chg_ytd_pct": -14.83,
+    "date": "2026-12-03",
+    "last": 228.0,
+    "prev_close": 224.0,
+    "change": 4.0,
+    "change_pct": 1.79,
+    "chg_5d_pct": 5.31,
+    "chg_1m_pct": -5.0,
+    "chg_ytd_pct": -11.8,
     "high_52w": 272.0,
     "low_52w": 206.0,
-    "pos_52w_pct": 27.3,
-    "ma20": 225.22,
-    "ma60": 240.86,
-    "vs_ma20_pct": -0.54,
-    "vs_ma60_pct": -7.0,
-    "rsi14": 42.5,
-    "volume": 32583224.0,
-    "volume_ratio": 0.64,
+    "pos_52w_pct": 33.3,
+    "ma20": 224.88,
+    "ma60": 240.39,
+    "vs_ma20_pct": 1.39,
+    "vs_ma60_pct": -5.15,
+    "rsi14": 44.0,
+    "volume": 25685567.0,
+    "volume_ratio": 0.52,
     "history": [
-     {
-      "date": "2026-06-10",
-      "open": 271.0,
-      "high": 274.0,
-      "low": 262.5,
-      "close": 263.0,
-      "volume": 82371415.0
-     },
      {
       "date": "2026-06-11",
       "open": 260.0,
@@ -15384,44 +15383,51 @@
       "low": 223.0,
       "close": 224.0,
       "volume": 32168584.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 223.0,
+      "high": 229.0,
+      "low": 223.0,
+      "close": 228.0,
+      "volume": 25554714.0
      }
     ],
-    "turnover": 7405308474.0,
-    "trades": 39013.0,
-    "open": 230.0,
-    "high": 235.0,
-    "low": 223.0
+    "turnover": 5817070460.0,
+    "trades": 20909.0,
+    "open": 223.0,
+    "high": 229.0,
+    "low": 223.0,
+    "institutional": {
+     "symbol": "2317",
+     "name": "鴻海",
+     "foreign_net_shares": 6478204.0,
+     "trust_net_shares": -29000.0,
+     "total_net_shares": 7027352.0
+    }
    },
    "2454": {
     "symbol": "2454",
     "name": "聯發科",
-    "date": "2026-12-02",
-    "last": 3925.0,
-    "prev_close": 4160.0,
-    "change": -235.0,
-    "change_pct": -5.65,
-    "chg_5d_pct": 7.68,
-    "chg_1m_pct": 6.8,
-    "chg_ytd_pct": -5.54,
+    "date": "2026-12-03",
+    "last": 3995.0,
+    "prev_close": 3925.0,
+    "change": 70.0,
+    "change_pct": 1.78,
+    "chg_5d_pct": 7.83,
+    "chg_1m_pct": 7.54,
+    "chg_ytd_pct": -2.2,
     "high_52w": 5285.0,
     "low_52w": 3150.0,
-    "pos_52w_pct": 36.3,
-    "ma20": 3792.75,
-    "ma60": 4275.0,
-    "vs_ma20_pct": 3.49,
-    "vs_ma60_pct": -8.19,
-    "rsi14": 51.2,
-    "volume": 13351946.0,
-    "volume_ratio": 0.91,
+    "pos_52w_pct": 39.6,
+    "ma20": 3819.5,
+    "ma60": 4268.0,
+    "vs_ma20_pct": 4.59,
+    "vs_ma60_pct": -6.4,
+    "rsi14": 47.9,
+    "volume": 8888674.0,
+    "volume_ratio": 0.66,
     "history": [
-     {
-      "date": "2026-06-10",
-      "open": 4315.0,
-      "high": 4520.0,
-      "low": 4120.0,
-      "close": 4155.0,
-      "volume": 14357119.0
-     },
      {
       "date": "2026-06-11",
       "open": 4085.0,
@@ -16373,44 +16379,51 @@
       "low": 3890.0,
       "close": 3925.0,
       "volume": 12349840.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 3910.0,
+      "high": 4045.0,
+      "low": 3890.0,
+      "close": 3995.0,
+      "volume": 8879066.0
      }
     ],
-    "turnover": 54428479465.0,
-    "trades": 86924.0,
-    "open": 4300.0,
-    "high": 4300.0,
-    "low": 3890.0
+    "turnover": 35335172525.0,
+    "trades": 38484.0,
+    "open": 3910.0,
+    "high": 4045.0,
+    "low": 3890.0,
+    "institutional": {
+     "symbol": "2454",
+     "name": "聯發科",
+     "foreign_net_shares": 142791.0,
+     "trust_net_shares": -43500.0,
+     "total_net_shares": 294300.0
+    }
    },
    "0050": {
     "symbol": "0050",
     "name": "元大台灣50",
-    "date": "2026-12-01",
-    "last": 97.3,
-    "prev_close": 96.9,
-    "change": -0.6,
-    "change_pct": -0.61,
-    "chg_5d_pct": 2.3,
-    "chg_1m_pct": -5.96,
-    "chg_ytd_pct": -2.34,
+    "date": "2026-12-03",
+    "last": 99.2,
+    "prev_close": 97.9,
+    "change": 1.9,
+    "change_pct": 1.95,
+    "chg_5d_pct": 9.86,
+    "chg_1m_pct": -1.39,
+    "chg_ytd_pct": -0.65,
     "high_52w": 116.5,
     "low_52w": 84.45,
-    "pos_52w_pct": 42.0,
-    "ma20": 95.28,
-    "ma60": 104.86,
-    "vs_ma20_pct": 2.75,
-    "vs_ma60_pct": -6.64,
-    "rsi14": 44.4,
-    "volume": 133826602.0,
-    "volume_ratio": 0.48,
+    "pos_52w_pct": 46.0,
+    "ma20": 95.24,
+    "ma60": 104.75,
+    "vs_ma20_pct": 4.15,
+    "vs_ma60_pct": -5.3,
+    "rsi14": 48.1,
+    "volume": 94145212.0,
+    "volume_ratio": 0.31,
     "history": [
-     {
-      "date": "2026-06-10",
-      "open": 102.6,
-      "high": 102.95,
-      "low": 100.2,
-      "close": 100.25,
-      "volume": 166445287.0
-     },
      {
       "date": "2026-06-11",
       "open": 100.0,
@@ -17354,16 +17367,31 @@
       "low": 96.75,
       "close": 97.9,
       "volume": 151673854.0
+     },
+     {
+      "date": "2026-12-03",
+      "open": 97.1,
+      "high": 99.4,
+      "low": 97.0,
+      "close": 99.2,
+      "volume": 93860119.0
      }
     ],
-    "turnover": 13135711775.0,
-    "trades": 133808.0,
-    "open": 100.0,
-    "high": 100.2,
-    "low": 96.75
+    "turnover": 9289965061.0,
+    "trades": 82096.0,
+    "open": 97.1,
+    "high": 99.4,
+    "low": 97.0,
+    "institutional": {
+     "symbol": "0050",
+     "name": "元大台灣50",
+     "foreign_net_shares": 14721555.0,
+     "trust_net_shares": 3480000.0,
+     "total_net_shares": 29151894.0
+    }
    }
   },
-  "listed_count": 42643
+  "listed_count": 42684
  },
  "derived": {
   "tsm_adr": {
@@ -17371,8 +17399,8 @@
    "adr_change_pct": -2.04,
    "usdtwd": 32.96,
    "implied_twd": 2443.06,
-   "local_close": 2310.0,
-   "premium_pct": 5.76
+   "local_close": 2315.0,
+   "premium_pct": 5.53
   }
  },
  "news": {
@@ -17385,10 +17413,24 @@
     "query": "台股 大盤"
    },
    {
-    "title": "〈台股盤後〉大怒神高低震盪1771點 台積電獨木難撐大盤跌288點收41252點",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aeUdxWHdYUHZ2bExPZDBab2M5d2J2ZkNmZnJzZUdfZHBLRU56N2JvYklTdGtTVElyTWRyNDRWZ1VfbVhxN3pDNWJTbUQzS1k?oc=5",
-    "source": "鉅亨網",
-    "published": "2026-12-02 06:13",
+    "title": "【12/3 台股收盤】大盤重返 4 萬 2，光通訊股雙漲停",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CZzY2MEFPWnNEdWxtLWdmUVdSbnJPMjl1emNPVjU3cWpXNk5QVk9hbjVGSlgxU3dCaWJjUmpXQ2ZiR3ZzencyRVBBYWZIa2RFck5mMjBzZnI2WnhOclhoTGxEcXhKdw?oc=5",
+    "source": "口袋證券",
+    "published": "2026-12-03 06:41",
+    "query": "台股 大盤"
+   },
+   {
+    "title": "台股逐洞賽｜大盤多頭修復格局留意市場情緒變化- 證券",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OektSbUJpNzF0LUotdHA2c3ZMaDlxMXFuMmQ3R0VGUG9BUXJkamhjYnF5QVRXLVpRb2VOLS1FRnlJOHVURkNST1RHX3diSW84dkdkMXhNYVNIVGdHMWRV?oc=5",
+    "source": "工商時報",
+    "published": "2026-12-03 08:37",
+    "query": "台股 大盤"
+   },
+   {
+    "title": "16檔台股ETF除息大車拼　6檔年化配息率飆破1成",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aTi1zTzY1QTZLSDhfUTlNSm1wLUcyY1Z0ZWNDNV96dk5ZWmhVZVFudkNtQkxVaTUtWEh2TGpvb2NabzAtOWFLUlZiaEZhWk1HYkHSAVBBVV95cUxNcEtxM0ZicXEzRjZoZUFoandHUnZMV2wyTi0wVHN5Q19Jbk9UbkZNWExyOEFsbGFWakdxclJZeS1XY0NfZkQxdXQ2Tk5WSzlJdg?oc=5",
+    "source": "ETtoday財經雲",
+    "published": "2026-12-03 07:10",
     "query": "台股 大盤"
    },
    {
@@ -17399,38 +17441,24 @@
     "query": "台股 大盤"
    },
    {
-    "title": "【12/2 台股收盤】大盤漲逾千點後跌 288 點，元晶（6443）漲停",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zZW5SOVhtMWM1c3RCaVZmVk42Y1F2RGNvSjh0QzliTUJqVjVwOFlualloQ21tUFlyc1Rib1dCT0h5UDM2QmRyTVFRRE52Z0Y3QVkxRUljN3dub2pYX0hNUU5mUDhGQQ?oc=5",
-    "source": "口袋證券",
-    "published": "2026-12-02 07:42",
+    "title": "外資現貨買超363億元、期貨也作多 大盤收盤站上42K大關",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aOUI4cGo1TV9wT0tpV0tPdHUwQV9aSGt5OVFCNmxGbFhvYTZRWVAzTHc0akgzYUlQb2l2ckZZc2NNNXFkelRCc3VRd1RsTU0?oc=5",
+    "source": "鉅亨網",
+    "published": "2026-12-03 09:08",
     "query": "台股 大盤"
    },
    {
-    "title": "【即時新聞】南亞權值股隨台股大盤震盪走弱，盤中股價跌幅逾1%",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3g2V1FoODE3VEFHZkt3M1Y0WjFaRU1kSUJ5eHNWdUtpbGQzYWJybFY2RlNPaTlocnZ4ZE1iYnJFbzBHU0xBYVN6MnZLcnBsdDhsVzRaVTJ3VU9SZk9pVDZ5cTdBOEJ2MkN5Qm1WRXppaFRJZkhZZ0VOY0taX0RCZnh6azJEcE9Fb3dGcVRvb20?oc=5",
-    "source": "CMoney投資網誌",
-    "published": "2026-12-02 04:54",
-    "query": "台股 大盤"
-   },
-   {
-    "title": "12／2台股雷達｜大盤震盪燿華、大國鋼、高力強勢上漲因素曝- 證券",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PMmdnbjUyNEZBSy1pZEZwTFdPcW92ZkJrOWVBWUFDZGVmalJfQXF0TGYzdmpJaDQwNEdpY01IWmZoVEQtRTNVZXdTMURMQnVkN3lrOVQtNTRBVHZkU05R?oc=5",
-    "source": "工商時報",
-    "published": "2026-12-02 11:44",
-    "query": "台股 大盤"
-   },
-   {
-    "title": "TWA00 加權指數- 績效大勝大盤與櫃買！台股中小基金活力滿點- 股市爆料同學會",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IUnItb1pSTzVRVmE1T1M5OTVtR1JfYW1YSzdkSjFLbG0tU19KYlpIVVdoRGlzWmVwc2FQRkhSTFR2WGs4Zm95cmduTmxUTWF4cVJ5VUVNTzE?oc=5",
+    "title": "台股大盤月線轉為壓力代表哪些結構訊號- 股市爆料同學會",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwVlVjZnhuSE43VVlYMlhZX190ZERyZnBBSkRJelB5MklyalBFUkROYVo5bENZRXRuc1JUeDZEcjNYRUt6UU02NDhDeXZzSjVjcXV4V0QtU3BLbjE4eXJfbVZiTURQN3h6YTZTZTFDa2U3WDZpa1VCUFJzcw?oc=5",
     "source": "CMoney",
-    "published": "2026-12-02 17:32",
+    "published": "2026-12-02 15:21",
     "query": "台股 大盤"
    },
    {
-    "title": "今日漲停股｜大盤狂飆1811點量增至9956億，玻纖布、低軌衛星與記憶體強攻，台玻、華邦電、長榮航齊亮燈 1130",
-    "link": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxQNHBOcE5rSUVjaVVpdm9aWUQyS29Kb2J1S2MwLXBNMEJCbzJpN0Y3Qzhnd3RreXN5V0lRdGZLVlVLN21lYXBjMXNYdU5ma1Jwc2xsM2lObHI4YlVlR2xSRHVzaUlBNW80M2otc01YZzNwVU5qaFJfSDJ3QWhrUzBfdFkzc25mU0FlZnNzYWdzQmlnRmJKRC1RdzJ6ZnZxS1JqNE40Ri1kUk82ZmFfOGhaNy1TRzFiZTFneENCVktsclNnbzdhRUR0RjktaGdGWk12cENkZXdYekNYZlRZT0Z0TDFuX3lnZWVmWHlSTmx3TkFncGdSTFpKR0g1ZGVobUJsWk9GbzNrTUlPQlF2aVg5cnBhVGRHeHBjcGRab1hoNmRYbjhWZy1GQmVFWjdFT251X1IzbDN0eDBoczFRUzlyM2UxLXhUbGd1aElJanJQM1I2MGNFWC1tdEsyM0tUWThvMDhDSU5NdVl6WWxpNDM0X2FQVVBsdjZSUm5GZDBocGNCOXVhemJSVFNtbF9WaEthNlJDZDFMRDdTUEY1cXZwTjVQM1JIcXowU2tSWUdCWk1HV3FUbkk1VFRVOHRvUlZEYzBkUWw4VHllSGg1QTNCRVhMYmxjMGpVTE1ZZnZvNFpSX3FrVUlteWh2eGRTTlE2VDBhc3dOY0FLMldhNXB5NzRndTB1NDFCU3BNTjZKUENTTU1GTk9VUF9yZ25SUUdZMUYyb3FDSUlCaTdHeEJCNTBhc2ItRzdBUWlKOW9DYlduSndRMzBUbllKeGNteEM3cE42MjFzbVFvcjdPcTYzak5ZTQ?oc=5",
-    "source": "永豐金證券",
-    "published": "2026-11-30 07:12",
+    "title": "【即時新聞】台達電攻上漲停1235元單日貢獻大盤近97點，外資法人強力買盤推升！",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWm5tbEhUdHZuU1lYLW1xVDh1QjViVFQ1YVdCRWUwUEdJTDhiSDNpSV9vRFVQQkFxZmZBeXdsTlVjSnh2bjMxY3doNnI2N3c5TExLdGdkeGI1a0VEa1Z4SG5USnVrTFlqd0JqOTNyb1M3WnVWbkYwRTlaOEs2a0JLT096VVZ0dkFzUk1lVjN2Rnk?oc=5",
+    "source": "CMoney投資網誌",
+    "published": "2026-12-03 08:56",
     "query": "台股 大盤"
    },
    {
@@ -17441,59 +17469,59 @@
     "query": "外資 買超 OR 賣超"
    },
    {
-    "title": "三大法人買賣超 – 外資買超(2330)台積電、(2603)長榮，投信買超(2383)台光電、(2313)華通，法人合計賣超10.61億元",
-    "link": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPZTYyVWYzdnYzbGg5bk93dmk3c3BsN3pBa2gtTWZDQkZUNEZhMFlOVDZmQXFEX29MMWR3ejU3LUlvS1hPQ3BGY2N1Sk02dUpnOGlFZzRGLXpobmVaeGgySno3cVY5bTc4OUtIMExFamJNblpyXzctNGlvX2dkeWtLdHl6cXplMm9jck9OdGdRQ1ZzQTM2cV9GZUZtZ1JoT1BvUGZQV2dwQ1ZpR1VhY1dwYXB4N2dWcWNCLXBBeGZkenl3dEpfOGhnZUE0UElUNG50My1LbW9XamVVaTJxSXdYenNjMVp1Z2UtUHZRUEhZclIyLUt2cUMxd1ZHQ29BWVNaTjlrQkd0VXBabllScWlXS1B0VGpXbEVGeF8xSnVqVUMtcHU0STlKY2VDVjJnTmo4ZWgzRkZjNWM5WHJRNDNPRUVoT0NqREg1b0x6aXd4NjIwdjhBdW9xS3JhZC1RN3JSQXVQaW95RkFRc3pFTmxUMnh1QmpMQVpZQW5aM3pqMUp6MlA2QlcwTV9vWmxLekU5UjZfLUk4MWdScXZZeUJwM3pPc2gyQTdHeERmMGs4Z3hJMWFILXQ3cHVrdTlTWF9LVl9UZGxIRklKV0tzRWhLVTU5aFNvcFVCNXdNMTVLTndFSUw0V0FVdXZDakZWZXBqd21Zc1Jrd0RyNnAxd29PZDZ1RHYzT3pVT2xJOG9QRzRXZGM1ZUdfMTNMajBnMzltWVJ0RlQzUFUtMEhMN2lhaFN3dkkzaU9GUjNwXy1ja1lTOWFrTGpNd1ZhdXlXTWNrZXc?oc=5",
+    "title": "【1201台股盤前】外資回頭大買343億且融資狂減34.2%！漲價股止穩領攻月線，外本比鎖定【華經】、【事欣科】、【泰金寶-DR】",
+    "link": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxNbnBIUTNLWnI0SHBjZlBoVnlPQ1k0Qk5wcWF0bjhoZEYzU3M2TWRoZi1QLW9icUVpU2dtMVZCVGNsaHRrbG81RmlnNldTQ1JOS3dHN1FLTjFFZzV1Mkhrbk1YTGVGNnpMWno2WW01SFVwb1FUZFJndDctazAwN2RuYUVLRDBVMk53X0lpVjRuYU5IdVMyNklBRzFNbjNkMWlVSjY4QXJqeEhuMmtacDRzQ2tGZThZcmZKejBzUUFJTjlmVkJWVWd1SzBKVHZPekxBTm1SdnU2OS1nR252S1hYODllMlB6MjRsVnBaR3RBSnR1MDBIa1VDNFFQUWM5c01CTG5vZHBSc0xYMkR4WFpiQlUtSHRNc2pNMXczVzFPQmhjaUpESU16b2p5Rm9xeDhVRWs1U05MbWJ1MVZsTzNKZ21lMHQ5VTZSeVk0c3VCdHN6cFpvUHNVUmRpSmpDX1EtMUhFSWtPVGpUODRKMmdaam42U1Y2T3pWSUpYTF9veFdkNllvcTBLOVBBSk1xVGxoaW1MeTlLaG5feXZLMGRMX3R0bngteTNDc3oybnYtQnV6SV9zbUhZN3FvYkwyc0IxZmZrY25kU2lzWTE2NWZienlYNnoxVm1CUVRXSkh4T3RjRXhjZzN5alpoMnVBYW1OZnBJeTFyTWpMODJpR2lPZTMxSG1qOVpoYjByZ2tKT0ZGNFdab2ZKTTZmLVF0dy0ySXNmRUlmcnlOLUY3cndsTUV5R2VXaTVwY0JVUERqRlpFVG50SG14WmFDbEJVeXMyUmJmdU05NjRVUWxlWVhYRG5raEw4Y3hvVGlwQkhR?oc=5",
     "source": "永豐金證券",
-    "published": "2026-12-02 08:52",
+    "published": "2026-12-03 05:00",
     "query": "外資 買超 OR 賣超"
    },
    {
-    "title": "【Follow法人】外資狠砍金融股！第一金遭倒貨近5萬張居冠 反手回補台積電6172張",
-    "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQS1Z5Q3AxOV90UnhvTWdUOUY2cHNVOVFqQUxkRWpQbnp1Z2hXUFJFQndTUWtjbTdPVkZlVHFhdlRzaFBwSk1seUZSNThQbjczN21yRF9SS1lNS0d1LU9wTk85ZWdFbDlYeEw5eUhSODR0M3UwWUJYQVFPd3hvUWZncG5JOTExc0xzNmMzc2RRTDQwX2FnVzNKRHh0Wkc2LXlMOWhxRWxtSkUzUVItYW02SFBtMHVpeUVtOVNsNTN5Z3BIZURtN0ZsMmdxSWU0V2tVREtXZWpnTFdPeklrMDR0WTFzSEdQQi14TWR2ODRUZkluUTBmeVZBM1VvVnlmd3gzdzVPOXpLbkdfQmJ6cGF5MzRRMmstam1aX3djLVQ2Tk9aakJRcTY4RTM5YlFzcUNsT3dHVDVjaDVLT2VCSHFiSHctSmZGU3JDN0RTTDlEdUtoRkhWMkJwa21RMWtvaTc1RHlZLWc2blE4cUFUZjRveFl1c2FuWFB5QTJNNXIxZlhfcW82bExvV2czT3cxeGxyMnRGYUx0Wk40VGtsOUxLS0JBUWxZR0tfWGY3Zm4zeTBsZVk0WlRUaFlIWl8tUlhTNTlBUEQzUWNiTVZmVWZmZmZvakRreGFKckV4S3Fldw?oc=5",
+    "title": "【台股風向球2】聯電獲外資青睞！今年來買超近120萬張 長榮航、陽明也入榜",
+    "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNSU9Ddy1zV0lpdXhwOFlfN0R6aXIwMElEaThtVXVPNTFPbGZxWUVkNXBUNzl4Yjdkd2FlZVczR1lOY3dlTnBjTUkyMjhTeC1SRDQ5b2NCY1hZRTdKUmpWXzR5ZTFMOUQtTFZYRTg3MnYyeTZNVGRvTXdRdmZac0pfQXp3Ry1BUUhqeGNoc2xEUnV2R2dFNy15Vk56VDh2cFBCRGo3em1xQW54OFR4eE50Z2c5Mndlb3drT3MyUlBuUGVRcG9uLUlVc1lkQUZQNTJjMDhwREYwc214UDk3VndxT0ppeVZ4eEoxd2k0Tk1BZEJHZTNhUDFTeGl0OW9jcDQ3QXQ2UjhCN0Uxa1FLSzdPUnotMFVKZ0dIRkZwYWY4YVdyR3poQ3lxSHRvU0JQaGxUZV90enZRZS1JRUpPdUdvS19HUWwzTk9PbjU1UnMwdG9CSGJJSm5famZkSklCUThtY3Y0WFNHVFBGai0yWUdZQlRlSExEazlfdTBEV0lVWGd6X29JOGI4ZmNMUk9tWXF4M1dBZ3ZJUlNKdWlRczhkTHZfTThicTZoVC1nUDNaZnBKTTliQi1TVVFGaHkxM21sd2dUdDhPMzFOZWx2NDV5RFh1X1lEMW1PX3VZTGxFMTBVZw?oc=5",
     "source": "Yahoo股市",
-    "published": "2026-12-02 08:26",
+    "published": "2026-12-03 02:41",
     "query": "外資 買超 OR 賣超"
    },
    {
-    "title": "外資9天血洗台股2555億 逆勢獨寵「這檔」狂掃13.9萬張",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hZVNQVlJnM2VNVDRMNlo5YW8xR3B6b3pyaEZTVFlydHRSVkVtZ0tqV3lzOGtyc1lVRUtJZVZuMzI0MDhoVE5Yd3JPNA?oc=5",
+    "title": "外資買超363億前10大揭曉！友達買1.96萬張僅排第2 第1竟是「它」",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CZDBGVXkzSXhQWTBQUnNKdWF2T3FZN3lGUFVoYU50Qy1CQURrSVZPLU9PWng1UmM4QXZCaUVCOFBfQjN3MFo1WXhxTUJpSEl6S0RPdGlCS1RJazhNMHpv0gFkQVVfeXFMUEIzUGlRVGNEajBaYS1DcVJNU25NRzF5bzZkdnIwT3QwRVNSVVhBc1FiT3pfNlliVW1rdC1ROTE0a29KdlA4NlFhM3dNVU96Z00xYzRMZWRBaGhfTG9hb1NSZW1JTw?oc=5",
+    "source": "自由財經",
+    "published": "2026-12-03 08:49",
+    "query": "外資 買超 OR 賣超"
+   },
+   {
+    "title": "表格：外資及陸資在台股轉為買超363.21億台幣，上日則小幅賣超2.67億",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oVjZjUXJKa2hmZjJlWEJpdXFRcTVLSDZOMnA0VmZUQjFUNlRyYjNQeVJFakoxSXZXaEY4UHU1WFFFcEh0aWx0MFc0OVppcDNRbnFkR2F5endMTERydjFJdm9JNzBLMDhXVWhUVElReHBJcXg0d1ln?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-03 07:44",
+    "query": "外資 買超 OR 賣超"
+   },
+   {
+    "title": "43萬股東看不懂！外資連9天砍「它」逾30萬張 股價單週反漲6.16%",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41Z0hFRUlXY1JZY053TWo0dHIwYzVPVXJOdWdORHBnZG1OQjRMX1RKN2tWTEg4WDhFUVBUeUxSLUlibWVYTllKTUx1MA?oc=5",
     "source": "三立新聞",
-    "published": "2026-12-02 09:55",
+    "published": "2026-12-03 09:00",
     "query": "外資 買超 OR 賣超"
    },
    {
-    "title": "黃仁勳國會質詢掀賣壓 外資翻空小砍2.67億、三大法人賣超10.61億元",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnOFI1eU9Ya2FKZDd3TlNZeVJTYlZaMXRIYkpUTG5VenBFZVREa0NhSDZMV09CMFVZZXhxbkRBVFgxLTd5SE10LVZuTllBS0k?oc=5",
-    "source": "鉅亨網",
-    "published": "2026-12-02 07:04",
+    "title": "三大法人買賣超– 外資買超(3661)世芯-KY、(2454)聯發科，投信買超(3711)日月光投控、(2383)台光電，法人合計買超257.31億元(1201)｜豐雲學堂2026 年 12 月",
+    "link": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxOeTRVWkctOU1OME1odGtxbW9JV1FGUi1XanNMcmRONFhQX2ZGSnh5QmdmN1liRU1xd2lieWdWZGtnaFJ2LXhlRC1hYlJmSFlVbEVfM3VLZDFUbXBHZ2staV9wSVdRaE52YTQ5RzZVc3JvZ0pvekJ2NkJUVUVmMUkxQi0xT21RREV3MTRuXzRyV2hCNWhwMkNFM0J0anJyM2c3bGZWUURFLVZSY0I1bUM4amIya3ZOalJ2TEctR1A1WGlTaTRvMXJkRWZYYWJkbjVFNmprcmNibVdvZG1KbUU0dUVxczZaVEtjeW1uSlBkZHBXN21DcnJNTGstTVJTTXg1RnZJeVFqaE43bGpKWUttYktsU3hINUg3V01NTy1DOUhXSFhTOVdtcFI4c2dqckduYXZOOFh2azNCMEhSOXpOclZiT0hYRzBXYXVQaHB1VW0zeW5wNV9ndlJQQktoZGVDdEJ1Y0VWNzV4TF9Ta2tocmNHZUdiMW9WN3Ria3RxT1hWeGpydUMwTmMtYXN1TmdpWGZaRzdUVFdNdkZkR1hiZDBfNXhLMmdsUTJ6aGp2cTFzMWZmam9aQU1ZNUVVcWt6RXVqVU45ejZwUmNvZEl6c0FFTjY1WVAxZWdzcVhKYkVUWWozSG1rcWxDZGZNdnhhSGdGQ1RRS21DNDBFR3VmRHlabXg5Z1Z4RWNHUjB3VEhObmFDemRTV3hzOGp5bWp4Z01xNFM3VjJxTHBYTDF1QWhfbkQwWnlFcmZWODBXVVIwZzU5WmF5Ml9kMHVFcDM2dzQ5dGhTRDNZc2Z5U2JfaWhVVGRJenhVNEg4OE56Sm1ZbFBrLWdROGVqZw?oc=5",
+    "source": "永豐金證券",
+    "published": "2026-12-01 08:55",
     "query": "外資 買超 OR 賣超"
    },
    {
-    "title": "《12/2日法人賣超》外資賣超前三名：浩鼎(-895張)、康霈*(-698張)、漢達(-577張)",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UNTJRWmo0LTlEQ2F1UXRXRVZNR0U2ZjF0YlhMWmowUGN3cjY5TF9Qa0Z0LTJFWXl6am1Xd09EN0dfZWxKN1NVd0dfM3k2U3RaLWFyQmJlQWFseDBnRmcxbWdadVJBRnRtQ1RFUWR3?oc=5",
-    "source": "生技投資第一站-Genet觀點",
-    "published": "2026-12-02 19:22",
-    "query": "外資 買超 OR 賣超"
+    "title": "2度偷走同事79元優酪乳 台積電員工判罰萬元",
+    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQWHFReWVYZGpyZDdvcXBRbFk3WDhVT1p5SVJvcXVibnJuYVJfUk1ZMDQ1R0FScXRFS0pnNk1MLUxBN2VCaUVZLWg5MTg3a2lmTDZCdmhNRkpLQ2NWZ290WFRqa2lIajRqM1NLYlVPQ2ZhUFUtaGJ6cVNxekx1QUY2U3Zkak1xWElCRllUQzNXbkFoQmRTUDhka2swb2p0Wld2bHZ6N09WTXhla0NTZ1NCa1I3d3ZtYTBqam04ZVlFbVN4cU52SWkwUjBnVUdacUtvN1N6Z2JmOGZkeXNsTkEyRkl6dGhrRGFsZ0ZXaUJId1d3bmdYOU5Lbkw2ZmNtTVdpVDdNU3B6T1F6TWc5VEliclNjaS15a3Z1TVJabGpZYmlxeWdyQnU4WjM3M0NNaHpp?oc=5",
+    "source": "Yahoo新聞",
+    "published": "2026-12-02 13:41",
+    "query": "台積電"
    },
    {
-    "title": "【即時新聞】潤隆爆量收高43.55元！外資連日買超推升股價，前十月營收飆增",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWxFNXZtaFRUalpfWUVUSTAzdXRTMlVhTThfT0xHZUNMUm5mZm9xZUFsOGZ4LXRXS3h1N0cwUEZUeW1xODJUUDJyNW5faVV3VWQteW53R3IwNUVaaWtqTjNyVFlZcEUtbENPNm1UQnQ4a1drZktwX3V2NHBrY05CaFNLSHNZWnNlOXpMSHlIZjI?oc=5",
-    "source": "CMoney投資網誌",
-    "published": "2026-12-02 14:53",
-    "query": "外資 買超 OR 賣超"
-   },
-   {
-    "title": "台股開高走低！ 外資砍5金控加碼台積電　進出前10一次看",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hSnQ0bWRxQzVlSURmZEJCakJnS1E1TUNGWmViOXhSZTJkM2FVeFp4UzNfc2ZxOERNQkR0eG03SUtSMm0wYmstRlNpRTh5czN2bHfSAVBBVV95cUxPc3pmUkpoc3BqejVqN21XMmpWU2M2RTlCb0tuRC1DZTM1WFF4S3RaeGlIRnpVQVlQMHp4VHR2ZHdaLXFUNFNHMFU4ZldfeENycg?oc=5",
-    "source": "ETtoday財經雲",
-    "published": "2026-12-02 09:05",
-    "query": "外資 買超 OR 賣超"
-   },
-   {
-    "title": "台積電公司冰箱接連少優酪乳 員工2度拿走遭同事報警竊盜罪判刑",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MdjJyRUVyT0NmaHlsUzRqQmNkOERxMGE5Szg1S1U0NWcxR1lFcVZBbVNWb1ZBT0JvV2EyalhGUTNkb2lEVEpubW5NN244NmVJ0gFWQVVfeXFMTXdURmJfV1ZIN0U3UEtpbVNJTjg4TzVYajVXVF9OMGFrelM1MjFtMV9CUWNGYURSbVRLaXkybjFCbG50RDl6b19razMzT2ZESFpEVl92TUE?oc=5",
-    "source": "udn",
-    "published": "2026-12-02 03:22",
+    "title": "訂單多到接不完！「這大廠」吃到台積電擴廠紅利 明年EPS衝117元",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ielhWSURJSy1DN1RtT0VENGNvSHkxdEJSMkx6YW1yVXpkRGdsYzY2QS04NjBPdjVUS1RCNmRkdWZKLTlxZURhb1ZEQQ?oc=5",
+    "source": "三立新聞",
+    "published": "2026-12-02 18:01",
     "query": "台積電"
    },
    {
@@ -17504,46 +17532,60 @@
     "query": "台積電"
    },
    {
-    "title": "台積電動土典禮　美媒：川普與黃仁勳擬同台亮相",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04WXpGNVZMZmlicVZ1TTRVQzllNXRQb2FKaXA3NGEwQzgzRHRqWHhNT0dGNlNSUjl2V0w1UHVybkxqdXdDUnExdVoteDRDNmV1dDMzbWtWMW1iQdIBX0FVX3lxTE0xVkdYTTJWQzFOTkdobVNybDdxSTZYN1EyXzhueTlQR0N1SS1ZNlVETVN1RkdJcjBxYnl6bmpsdnc1a1VYd1E3aUVmR29kdjNicVUzY2cweXF2dTVtMXRV?oc=5",
-    "source": "經濟日報",
-    "published": "2026-12-02 19:36",
+    "title": "台積電翻紅！日媒曝Rapidus先進晶片量產恐延　台股一度漲逾800點",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zcGZ0VVlvLVpiQk5BNU9tMUt4clpOZW5KbDg5b0RQbi0tV1ZUY01oTDBuOEZKc04wbm1YMmdjV2JfZnZpZWEzazJNNm9scDhfRGfSAVBBVV95cUxNZ01MMFdTSld6TzJuQVdWT2lVeHZfY1NHZXFFNDZkVjduYU9ybG9iNlpxU3pPcDl3enBmWXN0M2s4Q1ZBd0RFQlA2ekVXNXVLdQ?oc=5",
+    "source": "ETtoday財經雲",
+    "published": "2026-12-03 04:16",
     "query": "台積電"
    },
    {
-    "title": "股神巴菲特辭世！一句「地緣政治」賣光台積電 錯失8700億元成生涯遺憾",
-    "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNbFNjOG94bkRBMno5UFluMm5tWmpRYXZ0b3BPMXFDanc3dmlQUGtGaExUWTNad3p1OXE5TkYwMWFlUm12d3k5eXRNSkpvd2Zfb21RVzFEOWprZHpwaVZxOXV2UUlibENlTjhONWl2anFkbzdpcERWa3hkQXYySTZOOUNHREg1V0JNM3piN1VmWHpnRkRVekxMR1p1dGgwWDU3ekwyS1hJVDBXczNpXzV5WER2RUNYLUlxcFhaZnVMVnM4Uk5kOHBoU0hKelc0bDBnLVdXeGVGREtCbkVuTm1KN2w0ZjFhX3FZcjVyQklEcEdIM19BRkpCS3VOc0JmdFFMTDd0OFd0a2lMbEFqbWRhZXJRMTB3elBkQzJOWkJZT2Q4eHBodldZSnMzSXFuRm1jOFI2NjY3YWczVnBaWFh0dTdybzBVOVhmclg0ekVtVldWMG5Od3NKb25YVl9pV295YThpUmZaVEdHR2RMODljeVFUc0hMQ3NuNFR5c2d0M1htbUJMVTVNQVFqRVFidy1kcUFTRlZFRGp5UXpSc2Y0bTU0d19TOW15VkVSLV95SlFRM2xIR0NQbW5tcE83V3Q1NDNXQ3NWZ3VpZw?oc=5",
-    "source": "Yahoo股市",
-    "published": "2026-12-02 04:07",
-    "query": "台積電"
-   },
-   {
-    "title": "從張忠謀到第一線工程師！5本台積電幕後「勝」經，看懂「地表最難複製工廠」",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MS2EzTkFpeEI4VmlGbmlwZzhfZUQtUXA2eXJVTVhGMWdsT18zTnJmUHFmOUtCLXQ0djc2LVpSLVFZRERvWC1reVRsYWllRkNVdmNaWDdtQmJLeTdwQlRBb012bHhDdw?oc=5",
+    "title": "跟台積電熟到「脫光給你看」，但問到對手是禁忌！輝達前處長揭30年互信背後的最強忍道",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QZlgzZ3VlSmZJa0wxODh1LXNfME9MRHpfU2N6ZVU3SUEzSmdqdC13aVVIdFNNQVFLbVdNa0dGWkR1VVNNRXl3eFZJNFczWmhqWUtfZkNPZ20tTFh4MlBYQndQMjZmdw?oc=5",
     "source": "數位時代",
-    "published": "2026-12-02 02:08",
+    "published": "2026-12-03 07:15",
     "query": "台積電"
    },
    {
-    "title": "下一波牛市要來了？ 大摩點名台積電等10檔：半導體修正結束",
-    "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPLVBKMDVDYmY4RXlWcGdIOVY0WEFsYVdBWUZiakFXYkZYV05Yb3dCTDdHOGYwNkhUVVBnODNmeDQ3dW9ZWHZoVnJiWm1leEN3bGp5SDFfajV5SjB5OHhFaVBIQmRHZzJMVGc3WUNUZG9yaXpHLVFteUlnWXh2SHppN3JUR25yQWdjZlZoczRaTWxpWE1pczY2Slh4NV9tN0w4dUhXZnRUczdPYTQyUHg5WVJNd3Y5dlNPT0lHelRuVHNDUEs2clp3UmU3ZHhfM0xuOVRQTXptTmNZd01CeGMyRzFOWmhST1RmS0VtZTJxcEhRVHFBNHhlMXF0NDNUZWZKZk5Cel92azFzTTg1RGpkaFlmUlRwajJXb3RFZVBGTkVFWkxHZGdKYkNnR0dpTlpYOUQyY0ZzLW9wTVBxcmF1WnlJSFZPa3pldTJzRUdPRnNUQ080UzBEcGFiOFRKNklIV3BTOUZ0Ui1BUXpDUnV2R2w5SjNRQQ?oc=5",
+    "title": "〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FZmhQRXlla2JwbTZ1UzR1MllmblEwQUFaejE0TV9PTkNVX09yNXN0T1JZWGhIMUpQYkNlZDN4Q2Z6Vi1wUjRYdmR4LWpFVTA?oc=5",
+    "source": "鉅亨網",
+    "published": "2026-12-03 01:35",
+    "query": "台積電"
+   },
+   {
+    "title": "龍科三期延宕3年過關了 台積電兆元設廠迎轉機",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82ZHpBUTZ4ejBPTkdPS3MybEswYzd3aHRlc2tzLVU3QkpKcTAzOEJIRTZXYi1XWHNBNXJlU2huUF9rdG9RdnlMSmMyb1VSaU5XRW5rM1hOWDJZQ1o2S1N2ZU5JLUg?oc=5",
+    "source": "民報",
+    "published": "2026-12-03 09:03",
+    "query": "台積電"
+   },
+   {
+    "title": "巴菲特砸41億美元買台積電！短短半年出清「原因」曝",
+    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOLVRpXzEyUVRodXBGQW9LX0V2X0JtQnIyUGNaRVl2WEFINlptdFhETy1NeGpjZE5DZzY1N3NyN1NUZ0NCZFpPa3hBbkU5LWh5UG44REg3R0J6QVJPdWNKNW9KRVEwc2xNMFNqUTlZNE1oVW9mbFRScHFxelF2cFJkRGU2dTAxc0tabWdNVXJtMzJMMVh3TVk0T3hqOHd1SXhQMFdRd2piaUF3SVRKM3FCZlQ3ZG9jVjAxS096VXdOUkl6V3VZem1CMlI2cEhMenRsS21iOU80VG5FdXhSSjA5VWlMX0ppU2FaX2FjS2J5Y0JSUHBRSElieWMxWVkwTWdOM1BIS255Ml9haFFxN2lUWERkdGw2b2ZYdVdJTm91Q3JVR2xYdU84NjlVSzVCRWFPMFFmeFBtTGI0czJZbTVseU1rc0ZCeVdCSHlLTFdiNUVQQQ?oc=5",
     "source": "Yahoo股市",
-    "published": "2026-12-01 07:29",
+    "published": "2026-12-02 03:02",
     "query": "台積電"
    },
    {
-    "title": "台積電世界排名第二僅小輸「它」 美國以外最有價值公司揭曉",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SSEk3aHBVUGQyZENtNUVMbzNoUUxJVGNqeF90R1MtUER1b09sSFRrMzA3X2lPX1UtaWNLSEVFZDdrZk1JZWJoVUUzMVVuMEN2ajU0ZnJncVRKWlBVSHBJ0gFkQVVfeXFMT2FZbzAxSjQzUWlodjFCb1lwUnFBczhDczgtazBvbHVXdnUxNjlMTGpzWlR5THFDUW4tY19LTmR2QW00dVRmTVN2VENIZFVEakh3TWo1N1BpejhzQTA0c1ctNnJTbQ?oc=5",
-    "source": "自由財經",
-    "published": "2026-12-01 12:12",
-    "query": "台積電"
+    "title": "美股收盤／AI 反彈熄火 輝達跌3% 資金轉向醫療股 道瓊漲322點",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bUg3am5NSjQzV01ZRHlHeThZMHBOMzlIVktSREJMR3pFZzZETTZNSW1BN0paaGlfanBuS0d5ZVVYcGJocW90YnN6ekZhV211VnNENlJZWEl0YS030gFiQVVfeXFMT3ZNVHBTazNLSHhIQWxORUZULUVrM0FDZ0FRWmpiWDYxMm1Tc3pNUDUxcW5kMHdOOXljeW9oRzlBMkVtVC1CUk85MVRuMGhzZVgxZGlCakdLQkRIS1ZWWjJxb0E?oc=5",
+    "source": "經濟日報",
+    "published": "2026-12-02 22:44",
+    "query": "美股 收盤"
    },
    {
-    "title": "1771點大震盪！ 台股「漲1115⭢跌288」全靠台積電撐盤",
-    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQMUJWS1RSamNsMlZCT0huSWE1ejNmVEQtTjU5Sy1CbTZaeURSZjJxYzAtcmpaSnU2V19PNHRFRmpza183djJFTVR4czdLVnllN0F0SFJRM3l0Wm01aTRDbG0tb3FOOW1ZdXE3TjAwOGhrWU8xUW8xQnA4X3hzOTJhblhHUFk3TU1tWThJMEtpZDZTUXhRRG5NZ0pTd202SkplaDJUNmthVVpKOEhqclNkRGlxOUdGZWxJa0NCNW1VYzAzUGZkdHpwam1uVGhBWkN4QVY5TVJnWkJJcndVWlZMbzllTWQ4UWt1bjV1b3pJVDVWLUM0cVNnOW9hVUMxVFh3cUVFYl94VjRPOUc1Umtja0VVLXhQYkk2d0J5TS1acVg3T1k?oc=5",
-    "source": "Yahoo股市",
-    "published": "2026-12-02 06:36",
-    "query": "台積電"
+    "title": "美股收盤／輝達跌3%、那斯達克終止連三漲醫療股撐道瓊上漲322點",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kLWE4VnY3Rkp3UXhEd184dVFlZU11VkZ6UUJHdUI1ODhHc1VWdFUzTmFpWlFiUm9jTXVuUXNVN0ZzWlBRTVNZaHI2enc5YTQ?oc=5",
+    "source": "鉅亨網",
+    "published": "2026-12-02 22:31",
+    "query": "美股 收盤"
+   },
+   {
+    "title": "美股收盤漲跌互見！道瓊逆勢漲逾320點 費半下挫2.59％、輝達跌3%",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FT3d4UjhMaUVIeHBwVDZTRmdwZ04wempQb0t2dWRyLXh5b0NWSlVtV1NuX2x0ZGd5VHRfVkRsM2szSzBQQ3FoYXdEaw?oc=5",
+    "source": "三立新聞",
+    "published": "2026-12-02 22:17",
+    "query": "美股 收盤"
    },
    {
     "title": "美股收盤／三大指數收紅 費半大漲4.7% 黃仁勳聽證輝達反彈領 AI 股續漲",
@@ -17574,38 +17616,17 @@
     "query": "美股 收盤"
    },
    {
-    "title": "美股收盤》黃仁勳風暴輝達續跌！拖累科技股 台積電ADR跌近2％",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BNG94OUpqbTFaRHFlMkdxWE5tbjg0dGRNN2Q0WE5SLXoxTTVKR3dfM3dkUEtBTDdYRm9zcThua3JPOV91dXBmU0tPb3hoQzNpR0JaNXJJbjc1Y1NLekcw0gFkQVVfeXFMUGVOZHJkb3BIbWtlaTVMS1FpV3dsWV9FdlBETy0yaFZuTTR1YlltZURhV3RMdHhlQkZLT3ZXSTBUWi1MalNkSkJTalZRZTdZZzhNS0RwWElMX3E1V3ZRNGxGd3U2dg?oc=5",
-    "source": "自由財經",
-    "published": "2026-11-14 08:00",
-    "query": "美股 收盤"
-   },
-   {
-    "title": "美股收盤》AI股賣壓擴大！道瓊跌近千點 台積電ADR重挫近10％",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrY3dZYXZENElDMjZLbTdHRlJPSFhPMXBTU1dIMEVUeVZnZERMQ21hZFNfSVF1cGZwM1ZQTkswLUZFbHRFczNyY0x6ZDhqLVdQQzJJUld3N05MaVBOaHZr0gFkQVVfeXFMTWJ2UGQ1TExPUEtKSDRxNFg1T1RZR0R4SVQ4VXBzZ2xicHM4SThOVkV5VzlFZ3hwYmpVSGdaeEFlRGV0SXhhbTEwbUZZNFVYVkUyTzVHa0RCMmNjdFJ6NEhCWUlGbQ?oc=5",
-    "source": "自由財經",
-    "published": "2026-11-21 08:00",
-    "query": "美股 收盤"
-   },
-   {
-    "title": "美股收盤》11月最後交易日收紅、三大指數月線收黑 台積電ADR漲3.40％",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxc3BvZ0dNd1VBWlVBWjZtX2ozX0VnZkw4RzB6UERNNlAzc3N0TVlZTy1tU2hlS3E3RG9hU1JiZEpOTUt2SE5EajFkT0dmUmF3Z1dudDhBS0Q2aFdnVGFV0gFkQVVfeXFMTU9Sb2N3b3lZcG5WdjJZdnZPSGpyTmFWQ181SGdhQ2N3NHFBV2taWGxCVVVnWU5hSzhhUENDVWpjM3BibnVPQ0lZSlZLRjM5RnJxQnZvMGphdFdabEplUENOOFZCVA?oc=5",
-    "source": "自由財經",
-    "published": "2026-11-30 22:49",
-    "query": "美股 收盤"
+    "title": "美實質利率接近零！分析師警告：市場低估Fed後續緊縮空間 AI牛市面臨折現壓力",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KSkFTWWhMbEVjY3hhc0JJWkFaYnE0UHFMeEhyZkpscjRqMWZvU3NudDJjZnVoME9TSmNKUXB3Wjk1cEpVeV9QQ2liX1ZvV2M?oc=5",
+    "source": "鉅亨網",
+    "published": "2026-12-03 05:20",
+    "query": "Fed OR 聯準會 利率"
    },
    {
     "title": "市場聚焦聯準會利率決策！美股開盤漲跌互見 道瓊小漲、那指走跌",
     "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNclRpLW9RNDhsQkh1TzY2Z0pUREF1TUxjem1vSDJkODZxSzAyUThmUHFpcXkzeHk0Q2ZXYzFTa3RqNW9TdUtubG9Fc0xBOFBOX1ZQZXhUcEdKNEVmbE1oYU9LUmtsT1lPMjY4b0tCZEJ5amd6aTdQZ0FKSkVlNDVCWExxS3NXdjB3c2p4cldlaC15ZXdiTkRFSUlxUFVxWnhGd24ySXpBNFRZMFdvdl9ibnRIZ3lWYWZBWHE3YXVhckE4WE1rdFhsTVhwSGJib3NhV0VscXJ3eHd6aU9aN3k2T21LUTR1Ml9WMk1sWUpIOFl2ZE03aUY1bnFQUEgyYmoxeWhEdTJmdDY1WHZEOTZnWTlDN09TNzBPcWRLTldsRnp6OEpGNUVsOVFUQVU4SmpUZFRmZFZCb3hsR3NIVDk1RVN4Y2JDaG5raDhpNzhGeGFzWUhabHRzTy1pMUVURVFlV0dBOXFhdjQ0aXdydkMxdjdfUnk1blRPdmo5MWZraVROM01TZ0RpMENVcjNwWWxPd0lNQnl4Ui1rUEt2WW1JcHhGdw?oc=5",
     "source": "Yahoo股市",
     "published": "2026-12-02 14:49",
-    "query": "Fed OR 聯準會 利率"
-   },
-   {
-    "title": "利率還沒到頂？93名經濟學家全押Fed下周升息 明年恐再升",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxeldZMTBMNnYzeXFNc1oxc202ZDEzZmVpdmxMZEljZS1ydFRMM2VNYkJDYml4aTlvTjJnZ2xGSjJaVkd0OS1CRGNSVG9GRmc?oc=5",
-    "source": "鉅亨網",
-    "published": "2026-12-02 13:00",
     "query": "Fed OR 聯準會 利率"
    },
    {
@@ -17616,6 +17637,13 @@
     "query": "Fed OR 聯準會 利率"
    },
    {
+    "title": "實質利率趨近於零 外媒分析聯準會仍具升息空間",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XQVVzYld0ZnZoc3RBS0NaS01pYUFXSE1EbFhaV1NiUmVZeXFJSWNiM3piSFE4V1EtUW5UMnpZbEExcFJGOWJ3a3RjZHVyX1N1YmVVbDEzd19jQS13clFURVJpUVhZUQ?oc=5",
+    "source": "民視財經網",
+    "published": "2026-12-02 23:53",
+    "query": "Fed OR 聯準會 利率"
+   },
+   {
     "title": "Fed 升息預期升溫！如何運用 FedWatch 與 10Y 期貨掌握2027交易機會？",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qNEY5aXBvYjYteGVrU1F5dGdBbnpJT2ktYnBvWEFlM2MtdHZESWlsa2dYaE4zZm4tejQ5bkRhWUkxRHBYQ041MEhXcjZVV3dEY05VbF9YQ1dRTmVlbEZoMW5XWXc3MnJIclVWRHhjRE9SalRGNnBIYkh1OUNxZ28?oc=5",
     "source": "CME Group",
@@ -17623,88 +17651,102 @@
     "query": "Fed OR 聯準會 利率"
    },
    {
-    "title": "儘管市場對聯準會與澳洲央行的利率預期分歧，澳幣仍守住漲幅",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRndvRXBpcVY1OW5hR2xYVlNPZUV2amw1MWgtcmpzWnRYYm11WG5CZ0ZfXzhFRlpkbDQxTHJjNExSSW01ZGtGRkhCSk1uM1N1M2FNTFJoeE5kR3Zaa3YwSWJHVXZDa3htY21BWU81NkJ3VUpLTWhuc1RyRFBIQkJKUVptbHdCemk2M3dJamV2VU56c2V4SXFUNmJXOU1RakhuOHppMmI5RmZNTWd0SF9MeHBSUkl6TW1iVDJWdm8yc2YtVjhBU2lzTFU1dEUtbkFHMlVidWMtcU1jLXZG?oc=5",
-    "source": "www.tmgm.com",
-    "published": "2026-12-02 20:04",
+    "title": "《美債》小非農優於預期 10年債殖利率站穩5%",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZmdlSkRVeU9rY0tsRkhsN3Q5SEVYd0tHQVFHX2tGREs3X1ZiN05hN2JmZEt5eHpfaExCTlFnNkgzOVd5LVF6TXRSY3E2LWpXanFZRTBlWF8weS1KTnlSaW5sOWp6WUV2bUk0ZXIzOHc2RkF3M0VEWEN0WVU1TXFRb0NOWS1lc0RLaENxMF96ejJPemhSQkhlUU90QjRRMWpBNHh0YkFyZ21JWlZxeVdPSTlhRVdBWUthM3hjRQ?oc=5",
+    "source": "MoneyDJ",
+    "published": "2026-12-02 23:09",
     "query": "Fed OR 聯準會 利率"
    },
    {
-    "title": "Fed 本月升息機率高 富達：高殖利率環境延續 固定收益投資價值浮現",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00U0U1YUd6bndJb1BXcXdqUHhRM0prM3o4VzVuVE1vaVBlSjhJUjRPbDhvMFpoczNkTjJ3cGc4cUt6enlva0Y0dEVPVkNKOENBR1BvX3BCRWJUZ9IBX0FVX3lxTE92aVI1d3Y2MzU2bEF5dHZsWXlaLUpqQlNGS1N0eHFvTGFvQWhsdGVCWjRuRW4tRGt1T0hISXhFWDV2dW5CcE5qRUk3Ql9NVDRQNmVxc0lfWno5YTJTVnBv?oc=5",
+    "title": "聯準會還有升息空間？實質利率近於零 但高利率藏有陷阱",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53aVduRzVxNnA2Rjc3NmlfSTRJSGtOTGVjTHZIM21BZ1p6ZlViLXp1cTZ4Vkx4dW1hTDBlbVFIaUFOSVBfS19xY1l1VzY?oc=5",
+    "source": "聚財網",
+    "published": "2026-12-03 07:23",
+    "query": "Fed OR 聯準會 利率"
+   },
+   {
+    "title": "市場押注 Fed 明年底急轉彎降息 SOFR 期權部位暴增至27萬口",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zdkFxOGpzRWdwejYyUjRNbGtWV0doVjBNbzBEbGhpaTZUQmhlV0s3YnNCVm5YRnRibUlyLXJpN1NwNTM5X2tkdTVNa3YwNktUN3dFa0J4WUVYQdIBX0FVX3lxTE9zdTE1OW1Cam42WXFLVGZXSmFnQm0yTlpfWElGNzhZWnliQm10LXdVaUk1Q2l6VldUNDE2N0F6a2hjV3NWN1lrb0xBSWRQRzByMF9uYWdFbWRQbjRYaFhB?oc=5",
     "source": "經濟日報",
-    "published": "2026-12-02 05:19",
+    "published": "2026-12-02 18:59",
     "query": "Fed OR 聯準會 利率"
    },
    {
-    "title": "美債殖利率破5%! 聯準會12月升息箭在弦上| 金融",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aOG5NTVh6NGMxYjRLVC05cVZLMW54X0wyOVlISWFJcHRUYzQzQy1iTUtDanA0NV8yTHhNRjJ3WW5FbDVTRG11YklxcG5TbXE3ZkxDekFIbjlpZFFH?oc=5",
-    "source": "非凡新聞台",
-    "published": "2026-12-02 10:09",
-    "query": "Fed OR 聯準會 利率"
-   },
-   {
-    "title": "Fed唱鷹 美元保單宣告利率升至4.42％",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PbHNGdmtTa0NKZm5mN21NbUlxYkM3Sm5SV2V2M1RGMUc2dDNaSmcwX0tTRkUtaUpGUTFyRHlmOG1Za2wxUmp0bVJzYnI5bjBqSE15eUJZOTM3SUVoZi1v?oc=5",
-    "source": "工商時報",
-    "published": "2026-11-30 19:00",
-    "query": "Fed OR 聯準會 利率"
-   },
-   {
-    "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jUEN4d1JkYmZxVlBxVVJPSUczd1lsNVd3eThwMGxyVE5NTVd5Zl9wMUQ1Q3ZBR0h0N2wtX0txUm4wMWlhS3Z5NkpUY3ZqVk5pTWU3bnpQMV84M0RlNGFkMk5QWUl4ZkdKOEFKVHcyR2ZFUGR1OXlN0gF8QVVfeXFMT05yVEpJVzh1Vm10OVRiVURxYWJqWTdtdmJ2azQ4Q1RZQm9EakM3X3dxTWZlNUdDNDZvWmlqTVdxTktna3RXNEUzdGdDbk1RZzhHaXRYUDg3Z18tZTV1SFJJQ3FZZW1ZQ1hfSWV4eGJucUlQYy1TbUY0Rm0xSQ?oc=5",
+    "title": "Stock futures mixed after Dow extends gains for a seventh day: Live updates",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94M1U2bG1TcHVwRmV0YTJJRFloN0ZoQmtoQ3VDenpteU5ERDBfS0NEZmZ1UmlxTVJoOVVfWW5KQ1NiSmpvWm1pM2FlcC0wQmlBY1lSYkF3TGt6YWhrSHBBZWlKdHBtQ2FsT0VlSDB5V1VZNk1JZVZr0gF8QVVfeXFMUDRTVWhyMk16czNibnNSdjVQcjNvUDBtZHZWZURCVVpJSnY4b2tyZ0g1My16dTlkUXlBakFZdTBqdmE5dkhjNGJ3LVZvVzJZTTY4OE5lcXpLME9Da2ZtbUZ0NG1LSExMbHBCeWN5ekgtU1g1VGZRRFpvOXpsTA?oc=5",
     "source": "CNBC",
-    "published": "2026-12-02 21:10",
+    "published": "2026-12-03 05:20",
     "query": "stock market today"
    },
    {
-    "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates",
+    "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-02 22:54",
+    "query": "stock market today"
+   },
+   {
+    "title": "US Stocks Mixed Before Huang’s Return to Congress: Markets Wrap",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-03 08:56",
+    "query": "stock market today"
+   },
+   {
+    "title": "Stock Market Dec. 2, 2026: Tech Stocks Pare Losses After Huang's Surprise Appearance",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUt2SkIteVZOZmtkUk00d2JsaWp5M1J2NEZhaXBLZnRyTU1tbHphSUdIWG1jT0N1NzZ5VU1WSTEybHM0c2pEbEVOMVBhLVZzYTU1U1RrSUJGMXZfaS0zeXhoemJqaGRrQW5qQnRVYkRfNjhqRmo1UGJWcnNrdlZhSUd1d2czdUk?oc=5",
     "source": "WSJ",
-    "published": "2026-12-02 21:56",
+    "published": "2026-12-03 00:31",
     "query": "stock market today"
    },
    {
-    "title": "Dow Rises, Nasdaq Falls As Lawmakers Criticize Nvidia's Huang",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWGVyOEJKT2JnNG1aVmg4V3dYYnpDemxrb3lfaWxOaFRJLW4xcE9zWHZSTkxkMWc3R1J6Q0VMblpMRzJPNXhvODBOaldtN3J2UVlrOWl4dDNOZDFIRkdYdTBxaEo4WVdrenRSZGZ2YkZXMG5VY3BQc1dyVUF6bFVnNkE0eGxTLWtac3ZDTkpwOE5qTkI1ZWhCTlh5R0M5c3FZdHNMQkE3b1VfemxyWGNVVDBBVnlRejU2ZDVqbjFzV1Z0aVBo?oc=5",
+    "title": "Stock Market Today: Dow, Small Caps Rise; Here's The Most Bullish Trait In Anthropic's Chart",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHRjSTczdmlRczU3T01OYTVoV0RESlJOVTBURlRIeGg4aWltalhDQzBpbHNOcHlqQzQxSlB2RzlNWlplVlJkdGtFSDBfWEZHQUdTdGlCZDBBSVZVUmRfdU5ja0dNcXdKc3JqM1RTdGlYc2V5QkN0SjB3a0tTU3hVeWR5V0hBUTdOdGpFREpjXy1KRE8wZWpuZk9aczRkVjQyRld6Mm9qNEh4dVd5b1JTb0FSSS1fSkFzT2dPRVNLajZONHB1Y2hrWk1nVQ?oc=5",
     "source": "Investor's Business Daily",
-    "published": "2026-12-02 18:34",
+    "published": "2026-12-02 23:28",
     "query": "stock market today"
    },
    {
-    "title": "Stock Market Today, Dec. 2: Amazon Unveils New AWS AI and Cloud Products at re:Invent",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWRJTmxzSU11UW1JTENDNFM2TThMVkNuQUFLYXVDXzNCVHFTQV9EcVMwYmR2QWZZVGhvYXUwQUU1eFBvd25RdEY1aTFLdS16V012WFdLT19BcmduMkRpYlJCeDZUYThtR1dCeXpqXy05bDdxeU5KNVV5STV2WnhaNDNGUDlkWGFzay02TVdiRlAxR05KUDFkYllPT184a1ZDcXMxa0g5emNsbjkwWDNacHZ3NlJqRFZnQUtKYXdlTUhhQm5sU3JOZG5Wd2FxNWJ4WTZSWlJBcjRDQQ?oc=5",
-    "source": "The Motley Fool",
-    "published": "2026-12-02 21:57",
+    "title": "Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls; Dow Jumps 300 Points to Post 7th Straight Day of Gains",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNlhSU3VNTmxyb21VWThiaGtkOGlQeEh3ZlpySmJLUDRlRm83RmdKeTBBZHdaeS1paEdUSHdiUHpwbUlqU0FBVmxxLW8ybWVUVXNXNFV1eFRCdDZOdlAyRG9TNHZqUUZIaFlmcmF2NWktLWJwX2ZBTE9Hd2J0dk90QzVrTy1FS2pvOG5ncmF2Mks5Y2xCT1V6alVB?oc=5",
+    "source": "Investopedia",
+    "published": "2026-12-02 21:49",
     "query": "stock market today"
    },
    {
-    "title": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd05hdHZuTEpTWVB4dmNkN01UeUtSZF9VQkVpRXVxeWlHVWo5LVFoUmJ0VXQ5Y0FsNUV4VzNxX0hvTUFYY0V0eks3UmhHSXJpV0pNNzJQd2JvenlPeXNvSUNnNDJmTXBRX2YwdWlnelBKRE1EWXhNOGFnYkF5MXRLOFRlWnFXU3ZLU2lrYWF5eDEyam5vZFpmS3VGUVh6TTNmbnI1R21jTndscmhNYzJnczduLURlNzQ?oc=5",
-    "source": "Benzinga",
-    "published": "2026-12-02 17:47",
+    "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTFgwYld5NkZzczV3NEpHaXpjLVRBbTJXT3BhTHVTTzdLX1RPSzYzWlMxM2dja2dyclhhQlBYUldDQkNmY0VWbUdJcUJXQlpSa3M3SmtrZ0h4enNtYVMzRm5vMWFLNWZ1Ukd3MmdUWFRzY2ZkR3VEUHdLNVp6UnJyOFZkLVZkb28?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-02 00:33",
     "query": "stock market today"
    },
    {
-    "title": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV2NodjBlWDkxWlFhZmNZR1JJaUhMbFBuMUVVRngwUmR3cC1NUmxvR3JwSGZlNmE2aG5mZ3lNYjE1c1oyd1BKSzE3VzJSY1VXYlNXUkw1RzBqVkdWb2dFWHByb0xJdVNjeDJSVks3dURxVGtURWxGaDFSTTZPVXAyOTVISTRkQ0xVLVZpZldsaG14UzloaTkzZEFSeEY0X2J1NHl2eGpCSnZNaGlnRDZfM0x3OGtjMjdpZE55WkNNbzV4MXFPZGtvVi1Qc2hqcU1ZX2s5Q3ptU2I0emRYUVVUaUxzeTRYdDVpTXc?oc=5",
+    "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-01 23:13",
+    "query": "stock market today"
+   },
+   {
+    "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-03 01:44",
+    "query": "Nvidia OR semiconductor stocks"
+   },
+   {
+    "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN01VQURZcmFCVFlHWnAtbWFmaEFSb1dGWFppVTJPcnFWNDNHYkZta3R2NjJSQUV6bDM3U2pXUmY0dXdTQTRaby02angtRXkxQ3g1V2VKVkNyZzhHckhmZE1pdlp4WGpCajVyTTRzSFFtNXFnbnl4a0pIeHNJcElfTEVXYVBiMTI2Qm9iRFFzeWp5THFPRHBn?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-02 13:10",
-    "query": "stock market today"
+    "published": "2026-12-03 05:03",
+    "query": "Nvidia OR semiconductor stocks"
    },
    {
-    "title": "Stocks Close Out Volatile November With a Win: Stock Market Today",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPejd6NE9hTEZuamxVUnQxYUZXbW5iNzBzZlVGYlNsdzROQzd6dHRndDJ0V2pJaHhCVzhZbENlNEpLUGZUeTBva01zc1I3ZWNMbXZpNkEteERkV3Q3OFN6dWxWYk5iU24zMjg5MnREeWQwdGs5Y2hINlFaVTFXNHJDaFFKc3RQd0tpWl8wdjEzb24xUm1ESnpFLVJNaFJodTVjN05hQ0VlU3N1WTA?oc=5",
-    "source": "Kiplinger",
-    "published": "2026-11-30 21:09",
-    "query": "stock market today"
-   },
-   {
-    "title": "Stock Market Today, Dec. 2: Wall Street Weighs Warren Buffett’s Passing and Rising Oil Prices",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGMxVS1BaWV5UG53ZGc1T3BocUVGTF9xX0ExcFoxUVFLVlAtUkpQSk9aaHJwLURhTjZYX3ctbnpGSXM1N1JXYl9vdERaVlcwZkEtT3JIcjBnZEptX0FCOHB4V2g2SU9yNVlWdzM0Sm00aWFRNllaUE1mMi1kVlpKZ1J6QlJ2UDhqSktEdGk2Ui1RS2xiUTZVZ2lKdTVGRUdJMVY0aGVMdllhUXp2V0NzNkJITi10SnFyZHlv?oc=5",
-    "source": "TipRanks",
-    "published": "2026-12-02 10:42",
-    "query": "stock market today"
+    "title": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
+    "source": "Fortune",
+    "published": "2026-12-03 03:47",
+    "query": "Nvidia OR semiconductor stocks"
    },
    {
     "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243.",
@@ -17714,69 +17756,41 @@
     "query": "Nvidia OR semiconductor stocks"
    },
    {
-    "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5aekRMUENMWUlmdEhReTRoLUpJSjJSb0VRN0lXNW1yUnVYSWJnZlo2NXBQVTZ6bDVSNmw3b1lOWURDZDdieVZFZ3VhcHVFb3N0SWNwWnpwTDJxN1RUZVZRT19kbVZlaEQ1VVRSVFBXOURCaExhX1FFVmRDVE85U1V5VHY3SlEtRVpFUUJkQ09ZbXpKRkxvMlY0b0xQM2UtM0JHQkNSMWstQQ?oc=5",
-    "source": "WSJ",
-    "published": "2026-12-02 20:07",
+    "title": "Nvidia’s Washington Problem Isn’t Over as the Stock Falls",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
+    "source": "Barron's",
+    "published": "2026-12-02 18:00",
     "query": "Nvidia OR semiconductor stocks"
    },
    {
-    "title": "Jensen Huang’s Net Worth Falls Alongside Nvidia Stock Price Following Hearing",
+    "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5aekRMUENMWUlmdEhReTRoLUpJSjJSb0VRN0lXNW1yUnVYSWJnZlo2NXBQVTZ6bDVSNmw3b1lOWURDZDdieVZFZ3VhcHVFb3N0SWNwWnpwTDJxN1RUZVZRT19kbVZlaEQ1VVRSVFBXOURCaExhX1FFVmRDVE85U1V5VHY3SlEtRVpFUUJkQ09ZbXpKRkxvMlY0b0xQM2UtM0JHQkNSMWstQQ?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-02 19:42",
+    "query": "Nvidia OR semiconductor stocks"
+   },
+   {
+    "title": "Jensen Huang Loses $4.2 Billion As Nvidia Stock Falls Following Hearing",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTBpMm1HSlMtcHlGdy1ndFV2NUl4RkRGRzNXQWJ6OWZrTXZVSVdXNlgxcFpXVnZ5RGstTXNValNhUXRPSllOcUxvYkNucnk5aGpiNExDc0JzQjBnejBIcjYtdGtDSnRiTEp2RTg5dzJWck82Z1JUUDNSajV5UHg2bGY5cG8ySzRkQUZka2k0ODBURTZ5YlQ3Q3VRLUVqS0J6TnN6dWxuN3Rfa2pqN3VYaXktZXM4eDZfQmxWX2JtZFM5TFE0VjVZdw?oc=5",
     "source": "Forbes",
     "published": "2026-12-02 18:15",
     "query": "Nvidia OR semiconductor stocks"
    },
    {
-    "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-02 21:18",
-    "query": "Nvidia OR semiconductor stocks"
-   },
-   {
-    "title": "Nvidia’s Washington Problem Isn’t Over as the Stock Falls",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
-    "source": "Barron's",
-    "published": "2026-12-02 09:52",
-    "query": "Nvidia OR semiconductor stocks"
-   },
-   {
-    "title": "Tech stocks pare gains as US lawmakers grill Nvidia's Huang",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFJDaWgzcjRQMWRZeVZlRV8zdHdzbjlMdDdTZVJFQnFxR3YzRVEtTm1EdEdSY1VDMFVhX0tKcWFjMXVhLWtNVjVfSnU0LVFOdkcxd0daQ045alRIaXBLaEJVRmpGVGRONnR6WVlmaFdNOTQzYzh0NGRsNDNvci1uZFhqX2s?oc=5",
-    "source": "AFP.com",
-    "published": "2026-12-02 13:15",
-    "query": "Nvidia OR semiconductor stocks"
-   },
-   {
-    "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mNGtTRkZlT1JhdmFsazBUZzgyRWV1cTNmQk04Z0JiSkRHcHViYzNuUENzQzQzcmdoNHpIZkxSTHh3bVF0cGxJM1AtMGZkM3dnRDctQWpHRDRoWEFXbGhVX1BtVE12QU1nbFpXaG9QMmtKcFJxNnI4bWZR?oc=5",
-    "source": "Boston Herald",
-    "published": "2026-12-02 21:14",
-    "query": "Nvidia OR semiconductor stocks"
-   },
-   {
-    "title": "New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYVZTTWNQLXlrQTRMOHhFUEFUb3dyRVBQRUU3LWYwMnRXblFiRjh3aExKbkVUSFJnVzN2MWFPUk1QcUFGZGpnbENVX3lKU0xSbkFRYmpiQU1wWUp0cW5zY0duN2huX0dqazVqcVY3MVpERDdaTmc?oc=5",
-    "source": "finance.biggo.com",
-    "published": "2026-12-02 21:36",
+    "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
+    "source": "AP News",
+    "published": "2026-12-03 05:25",
     "query": "Nvidia OR semiconductor stocks"
    }
   ],
   "watchlist": {
    "2330": [
     {
-     "title": "抽中現賺231萬元！萊爾富羊年福袋「抽台積電股票2張」 加碼300人立即抽10股",
-     "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNMmtlNVpKSWlpU3lCbHlGajE3N2MyWlFBV3BfYzJjd09CM3BJemR2ZTM3czhnX1pBbWs1ZWlsdFA2dHBYTVFyT0w2c0lBdmlYREhwT2xYR2FZWEpGRVJlSWRRYV8wRTNZNVRPZ2c0UGEzZV82NXRXRjVyNVRyMEd5bzEyWVJjVUQ3bzdIcEltdF9ac0RWandSQnhQalpBeTdnVTFDX0hzMWhiNnhudUxyQlJyZ2JJbnY2eGUwa3ZwcG50czJINXBIdHB3WW1oYXNwUE5rSlRSenJ6UmlBbHNaVnNEMTdLWlBmaE9vWk5ERnZrZTA2blFfa3ozTXBkUEpNTkF4ei1aTVNScnpGcjVxbVpPb0EyLWs4TDh5WFhvaW1USjNHN0FMckIxQmVqYmN0OXF6eHdveGd0cnJWZGdBZHNGMU1yQTRyX0ZlV1hTR0NCek1jcHlhYTVpd2NYM1hCZnd4RmZaV3VHWTl6MlN6YWZuMG5fY3I0dFJuREl6Zm84ZUN0UU1kY3R3aHV4T0hHYTlrSDJIMmxLR2lMdWpHUkFBN1RYTnE5a1ptcmVoWQ?oc=5",
+     "title": "反指標女神「賣台積電」又虧了！網跪：廟蓋在哪？",
+     "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQWFN1MDJVS0V4X0JvV0QzbVpUdEdKVlU1LUhfa1ptajRGMlg4ZVZEUDNIVXYxUkNUejBxZ2JKcThzUmVEVmQ4WXNUMzNUNnVPTFRHZmZaaGwyX3d0V1VJVURMRUtyWkxPRlRwb2JGejhTMkpjVDF0UEh5MGs2c01NYUpGVTRTSndRb3R6Y25NOHdOMDJZemdBakpIbkVHMzBhaEJWOWJ2WUNzcFdFekw0RjhWTkJERXpTU1RtamdyQ0VaSVlpXzc1UjlBdHA5TnIwNC1RLTl1anNDQUNlN1ZMcjI3Z2FISkZHYkJJOWxoTUd2M1dTcmppUlRnOXN0UjdlRkdadG41TktKZkItYmh6S0JZLXJ6d3lNLWl5RXAya2F5OGxJYnFIMGNyNmtuTjlWWE5KSlNuQWI?oc=5",
      "source": "Yahoo股市",
-     "published": "2026-12-02 12:54",
-     "query": "台積電 股票"
-    },
-    {
-     "title": "【萊爾富羊年福袋「抽2張台積電股票」 加碼300人立即抽10股】\n買福袋的季節又來了  （#嘴邊肉）",
-     "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxOS1M5d1NPWHZ5VkFrZ01CS0RQREVaZXhQZUtUZmJFclV3V3pMUy1Gc2JkTFktSTJHZ1ZodTh3R3FLSDBXdEEwU1hXX1lOZ3g4dlZHRUNXaGdEdnh4alhxbTZGMHBWSGs5SHRWajdnQzR3SUxIRmxiUDBBMUdMNHpXU2JzUll5RnVwWjkxb093WThoUEZDMmxiZVhvZ2VRejVCTEJXYXMybmw4bFVIcEpNcFpFb3FKRWszdG52LWpUV1RlZ0FmN2xTMmo4LXA2aTR4YlV5UkpZYzRrdnhGNXlINnI5QjN6bWlzczRMTDZXNUJjNnJSUDE1MEtvUWs0YWJSOU1ydFdFV0hKR08yeHFPWVJQcmk0dmhFOHZDLU5adDV0MmRraVlTQllyekZDdHRfWm9iTDVuM055WFp1THh6Ri04MmN1ZDlIeFZPVGlJb21TRW5HN2dKVHBZTkxUTFRNc1hldXBHUGV6ZzBxWTJmcjI4UVhqbDRZUXNuS2RKNkw0cmVydk9Lb1Y4dHBVRTJBV3Y1aEFpYzZIQ2g4eVNhUEZDQTdWaVRzeW5qMlpCa3BZSG1uUWh3QTIxYnpTYlYwVy1NUDhoZEVaa01RTE5YSzRHeHlYdGpMY3NXbEhTcElnVkJlbmxhTHNkUmFKaEpNWTQ4SHpYTS1FZWhqYnVFcw?oc=5",
-     "source": "Facebook",
-     "published": "2026-12-02 08:24",
+     "published": "2026-12-02 01:25",
      "query": "台積電 股票"
     },
     {
@@ -17785,28 +17799,35 @@
      "source": "ETtoday新聞雲",
      "published": "2026-12-02 07:10",
      "query": "台積電 股票"
+    },
+    {
+     "title": "萊爾富羊年福袋抽「台積電股票2張」！加碼300人開袋送10股",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GdHlfLVdlRHNlUTNRV0QxYWczYmVQTTE3cXJ6cVpYdDBXdl83X05kYXBpSERSbGVTX3Vod0J3Um4wVGd6eEJHTtIBTEFVX3lxTE9Qa01IQlVpbU00cFlRa1ZIOEM0WkpkLWJFNTVPWXphUUdMMU5LaEpuYVV6U2Y4eGtuWTY4ZmlwNElNY19Sbm1uVVVodlU?oc=5",
+     "source": "三立新聞",
+     "published": "2026-12-03 01:48",
+     "query": "台積電 股票"
     }
    ],
    "2317": [
     {
-     "title": "駭客勒贖5億！鴻海證實「資訊系統遭攻擊」 晚間重訊回應",
-     "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNUXQxZ3l5LUF1Q2sxRXJpaDVXVWJWaF9nZHlqbzB1Ym1wanFaWjU1S2lTQk1kcTZrYWRSMGoyM3JmRE00alUwekdObS1hYkxSeDZlc0lJaEJGaHFndzlscUxpZmdwazlScEo5bE10MWhHSlNrTGZYSnRxVGNyeXBCWGZNb2t2aW9HLTRmMi1abHBkSUZFMU5OZUVQbV9HVEo4UEtqMjVUZ2MxSkFoQkgweVV3Tko5VmtqSW1UeXlSMmFQRlNfQnZ4U3FQVTlOU3gyTmU3SnQyWkdqLXhTS2RGX0I4bDVENEVLWWNtSTVJRlNLa2M4elJ5TG1BUXYzTWFLVEMtbUdOZ1ZMT1RISzAycHN3cFpkVzdxRGE4M1hjRnpCSGRCM3QwMkFFOHdkSjI1R0FhOFZXREJYbVp3eE9jNGh0SGVxRXUxMkFMUEl4OFJSN2NLZUtnZ3gwZmh3UFNKWFV2dS1MazM?oc=5",
+     "title": "鴻海傳遭駭客勒索近5億元「重訊回應了」！今股價暫陷平盤整理",
+     "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNQ0FYR2Y0cGo2cWJUZEtucklRc0xzSkdfSG9jWl9PdE1wdWk1YkhhbXJBUHY1bzZ6bVQtN216MXpVYjA0emV0cW1pb2w5MHg5YjRHRS12RzJ4b3pWM1I2d0xwb1B3V2lZTW8tdE9BTkd6NHZsakgtbEdWaC1NRTlTTmxCMDFiaW5CaWluWmR0NXFLQ2hacVNPQWxVazJfdy1fMGZOM2VuSGxPeU1RTWJDUXhjSWxuclRDWTNYamIxT3pvVFU5eFpBOFRIenJXcU12OE9jQmpaYUFNVzhUYnZnS0hUMjRDYmpOSjR6ZWpRWlJiYk1tTEJGS200RE5KeHZzY0pQUzA1QUNJZmFBdjNzY29tNkNmT0c2Z1R6amJuaWlWMFA5ejRncGQ4SkNuMWp6elpRMXhVd0JkRElKakFTQ1RpVTJBU2dwbzFEQmhFQlZwcXRQZk9MODB6Tl80c0JZOGVfZVc0MXF6c3NmZjZWWkdrVHRsZ2VlNHRFMGNRTG43TmR5cWI3dG05Z0d0N1RiZ05KZnZfdTlSY1dyVDlTRHl2ekFBNlNORGFjNw?oc=5",
      "source": "Yahoo股市",
-     "published": "2026-12-02 13:19",
+     "published": "2026-12-03 01:34",
      "query": "鴻海 股票"
     },
     {
-     "title": "台股跳水跌22點！「股后」重返8千後急殺逾6% 鴻海小跌0.22%、世芯、台達電齊挫3%",
-     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOTW1PYmRyenRneUtTTGVHTTdSZzhRdllIb3ZhN0pZeUFuZGlsSzJneldwazcwR25ZdzJFaFJpSUk4VHV4NHotUW1kUHNaZVBoMjgzRFBuZk8zWk5zUWx0LTFHUzBMZHN0bktuZFhLay15aHhYTDVfeWZTbHJZaVAtRmE2V0dhcU1Ua0xaSHJyWDZsVFBVWkJ0MVhRMkhQX1huWnpWMTR1MWE0R01GWFJheHdEbkFqRTF6dHFvVklKeWgxRU9Gd1pxck1zeEk2WHZrRFJ0a3JEbXpuNDl1dFV6UTFVRFRIY05odHB6ZTlNQmJrNmVfeGZtMVdOd3dhVzJSNkFkX1N5UGgwLWlXbndXd241S0lXQnZBN0ZmSVhoODdXOS1lTjczZzNxYU9CSFM1aVBpcG05cUZfcmM5cXM1Vmk4a1pQV1pMNFpLU2hB?oc=5",
-     "source": "Yahoo股市",
-     "published": "2026-12-02 03:07",
+     "title": "鴻海（2317）11月營收等揭曉－熱門話題｜股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3VkQTNlTlA0TGpSOVBFTHBtT2Uxa00tcmxJZUNRdjZQYzhPYjF5RGpXMnBfOVY1WWgyYTJCUl9GTVNpTzBGVFg5OENXZVhYbjBUVmNVU3JYVEVwV0I5Q29nQUU5WmllRVhCV3ZCeHhHemc1dmtWNE1JaEZqUmY0WnYwWEJzZGRRaEI4VE5YdjlPWXU1c1ZrUk4wYUNzS21iT25WYnluS1d4THZNeDhHRGw2cGZ2eEN4M0lRZ05B?oc=5",
+     "source": "CMoney",
+     "published": "2026-12-02 01:06",
      "query": "鴻海 股票"
     },
     {
-     "title": "買哪檔股票最後悔？網友點名中鋼、鴻海 有人一套就是10年",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xU1VnTmdWMU9uVHJKXzJPQVluZ21IaWEwZkU4YTNNS3hZbEdQZWtVYTV5NFlyQlZUSTZ4bXRtNm5wQVczTEhCRVRNaGxlUFZWM2RYM0pBRWc4cEZndlYw0gFkQVVfeXFMTVNJczNUSHFXRzZ0MmpFaEFVZllLZ2lKaFBOeFZrdG9YWElJUnNsaUlwWG1razFjQWFjbG1weFZYVzBSU19TclZGcDkxYVV6eXctc204bWREYUh2dWlfNVlncGN1Vg?oc=5",
-     "source": "自由財經",
-     "published": "2026-10-11 07:00",
+     "title": "鴻海也挫跌停...「最大苦主」郭台銘身價原地蒸發391億元",
+     "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQYUs0TzJZMWtaNkljd29kQXc1Zk5hX1YwcVhiaTFzVUhjX1ZRZFRnQ3Y0Ync0bE1kZ3JOWHViSHR3bWYwWUtKcDhveVJ0eUd4UThPdVNyT2QxZTBGdW0xaTNnVEhpRzlHMDZLYUV0WGRRWHNWd0tuaHNhZFlaSlNxcDFYbmRuYlVQYmVHdVhhZk5oazE1bjJpMFRmSHVaMHhQLUczS2wyaHRmazVGNG5ycDVvR3NPdlpZZXFXcDNlYmJDUVhWQ0xUMWVFekUxQ1JtMlJ2R1laVjM0bEVlZkxTV29lZnRRa2F1ZTUwQ0o2cXFFQTJWVVJlc2dGdzhCTVNiODB2aW5mU0VUVEEyVFFEU1JreTNQeVhoaGR5UUlYU2hwRExWUk5jc1drLW83ZWhVZWt1MURVTm1zNHVSRXVaTlJzWjVPWWFGeDNfSVFIWVQ1eXhqQ1VvaktIb2hmTWRmOUVJWGVxUl9WV2NqdXYtOERLZw?oc=5",
+     "source": "Yahoo股市",
+     "published": "2026-11-24 08:00",
      "query": "鴻海 股票"
     }
    ],
@@ -17819,40 +17840,40 @@
      "query": "聯發科 股票"
     },
     {
-     "title": "被房地產耽擱的投顧？「這建設大廠」處分聯發科持股認賠5千萬元 國巨*買在山頂如今剩338元",
-     "link": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQTDVyMnV1Uk5INlA5Z3FqY0NyaWUzVHM3YzB3elhZbl9Ra0w2TERrZTNFOVZHTy1qSjlJbFFQeGd3Y2RaSEdSSWFDZzRXZm5BQUs4Z1dHMk8wVVo2ZXV4ZWZoZi1TQ3lSMFg0TGg3Zm5yVzlOTDZlUF84Y0hocFI0aHBoOGR5Q3ZNV0JjYTVHa2toTFY0Vk9UZUoxMzhtUTlFMFUtbk05cU9HUXF5UkZwQWdybVFIamRjZHZVZ3RoN3NVT3ZwM285RmVjZkhjcVFTSThFVnJJYWFrRC1ES0xjc29HbUdaR2xhYXNRanJCaU15OTN0NU1ScmJrNjRzMy1FSmJtbTFBTEZlb1pmcWdkMzZPdGUtdHhTd0xqTWNPOV9LbWNQbFpoZnppb2x2RnVLeXR1emdObjBHWlJWaE44eE1jREoycUdCNE9YTUZnTGNMSWpQTWFCWEpfV1BkQUhjWHE3T1ZRX2VZajc4Z0tBLUZQWmh0Zjc3dTJPN1d0WUMxX2haOUtmWUEtNlVMR09JTE5Vc0FKUFFhZGhVb3RXS210VnpKSTY4djc5TXdMUUtZYk5UMjNqX3JDRHFyV0FVWmRPbXpzOGxJUnA3V1Z3TnhHY2l3ZlBaNVViTmRDWFFLZEwtUXg5YnZBWFRXQ0MtcklFVzkydG5HZVNGbUxzVG1NMExFRXkwa2lNb0JlWmxYUGN6S2c?oc=5",
+     "title": "台股收復4萬2！台積電翻紅收2315元、台達電鎖漲停 聯發科叩關4000元",
+     "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNRXRqM1Q2bVMwYWkxWnRaQ0dLenVNNmhJOWhXeVRwcDhSS3NKcm9hQVhmcW01d25oWVFGVjdKN1ZydEtscmdld1FuSzVjTXdPOVpWNTFSLTJjWHRreWNFVzR2Ul9PQnBxcmFna0EwZjM3Nk4wMVpGcVFDYjRoRHVJRlUzbVc4S21BQUVjUnllSkNGeXRuWkVOdjVWMVI3YzJLdjlYNUpJRkZ1M0lId2VFdDBFaE84M0UxVC10dlhhYTREZV9lRHdWT3ppT2hHT3NTajVBZEFxWGdpeHhrdHdEZmdwT1psY3diUi13SlJCdUJtdEtldy15QUgwWVpIRklUUkpvZlV0Z1AyQzF0RGZzLVN4SDFxdkpmUnAxTmN4ekRwcVR4X2xUZ0VPU196NFdteGRlTk5UdWM1eUllbnRTc0RNbFlGTXFpam4xTEl4Yjd6T0UybFVLSEdiTS1PZ2w4MlhqV0U2dWl5eUJrVFE1Z293bDhUYVhZT1BxRWJSVFNkRS0zMWFxRXdjcXc?oc=5",
      "source": "Yahoo股市",
-     "published": "2026-12-01 07:33",
+     "published": "2026-12-03 05:51",
      "query": "聯發科 股票"
     },
     {
-     "title": "2454 聯發科 - 【00405A】12/02 操作日報｜趁回檔大敲世芯與創意！ - 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PZHo4WWJiMUNQVmlGcHF5YU56UWJSbjBGNFRJaXkyMC0wcVl5ZlZwcjQ2c2h3dU5wZzgyaFJIMDk5dkxGMXplRWpWM1FYbS0yZWVoaGVwczQ?oc=5",
+     "title": "2454 聯發科 - 上上週我融資沒斷，差點畢業- 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wXzZUN1VscGlGY1ZQMDFPdzRRUUp1Z2dzSHJsS0dKRXpzUW5RcU44aGt4dzhMTHNqMV9PNlExUGNvWnRnc1EzN1k4dVVncExJTkJzbUhqdGU?oc=5",
      "source": "CMoney",
-     "published": "2026-12-02 14:21",
+     "published": "2026-12-03 00:00",
      "query": "聯發科 股票"
     }
    ],
    "0050": [
     {
-     "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、2330 台積電、00406A 主動中信台灣收益、00919 群益台灣精選高息、00631L 元大台灣50正2 (1130)｜豐雲學堂2026 年 12 月",
-     "link": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOVUVDMHlmRmVRRWtEZkpORWVGbGpHSm5kN296Q3IzVDN4LU00YW9JaW9FMFJpT0ZFNHlxTjNpd256cVBUcm5ncHowMW1pMDFBTkUxVTFWVl9wenFQLXVzYnU0TXduVGNKX2pBMWh3bko4XzVEc2c1OUticDdULWN4N2ZBaXV1Mk1MbDZqOXNTMjZSWUFSeWFsNHFZSV9UZ2c2ZktKVWlOcFV1eUN3TDlvNUl6MlNQSlFRdlNnNWViU1llc2wxbmJNZXBXMkNnWXdlcTJhV2pwQ3hZSnAtMGZjeGRQYWVEbms2VFUzdHNIb1hfZmdJdTlNSHZGZGNZdVNsSGlGNkhQb1BHV1I0ZmxQMlF3LU1aSVJKTjJuMTRSZVIwV0FSZVAzTVFyTXNYTDdLdzRTdi1LNHB3b2pRdnBoU2JjU3dQVE5IVHdvVDZsMEVKa3VKbWNNd2NpZ2U3TzJxNjRCLXdLNnM5T2JybXlzNl8xcExNT1Q5bUo3YVZrem9zY2VyY1VBZnhZUDdmVmJ0dmxnOFA4SGlfTk5zM0Rlekp1TUwzV2gxQmxpMmlTbmVrMXVkLWh1TVdaUnBrbGhuSEh2U2tSaXhUVGVpbWRBRDNLZFRfcjU4UC1NUG5HZjJVSXBOSnl3d212TXBaa2o1VXZnbE8tZ3BFMnJNNkxwSEtPb2dTV1R6N1R3ZS1HUGZLOXZnOE9LUWpZbjlVTzBwSjRNckNxQjYzektSekp0d3JZTUd4Yllnd2hva2JSNGxBWWx5eHdfdUdoNXpka3RGVjdqNTFJaVBjZGpQRjdYcmdLLUxHeTdhMHVINTk4UEFQU3k0ZnpLOGlZVFlRWlYtUzU3VnlUNE0zV0FBMU8tay1aX09lakNPd0xJTmtYdVNVY0VZUnpqWVg0dlQ?oc=5",
+     "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、2308 台達電、2330 台積電、3037 欣興(1203)｜豐雲學堂2026 年 12 月",
+     "link": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxPbC1uX1pzRm5FU1c5YzU2QUpyQS01aXUtbnpIU09XRWhsNHh3YzN1TDVVZGVmOWxQOXpuNWRBODVlaEE1REtnUy1RVFBzdFRvbk9kUV8tUWhmZV8xSzlwTTc5eVZoYVF6X09URFhfZ2ZFWC0wVVd2bUdVNnlYM2dBOUYtV3FtcmZ2Ukh6V081TnpEdTRwdDloV0ptU0xTS2pqTWNUYWtzczhNaFd5WTRvNDRXcWwyRGtTb204V3NUR2pPWjJWVmY1bGlEcWdJV19QZmtfaW1sMXpJTUR4SC1qOHFZM0poOWltcXJtWHl2bk5hLXRMSW1rVEtUbDNIQl8tanZSeDFoS2gxY245Ukx4bE01OUhTRFFBNHB3Y2dBT1pzUHB5aTNvVjI3UHdRQW5LQzdPZTdmU2R3N2VXQ0Jjemhqa29kMFE1UlJfQ0VvZFpFX3pTT1B6ci12TWxSYWhGUml2bGluc2plNUNoUzRrOFdWZjg0b1pnQ3ZuYmQ2M3NBTklMTVB3U0JaOEMzUW1sdTRSbklhX1pkSUZhV2Ewb1JEMU1lQll3d0FXMk9oazRJUk92cld1bXVuRVdnWGhfQnJNTE9kSnQtN0kzLVNCbXpqU1NsVnJBWG1YbkZSRXoydXAwdGF1NWVNRm95XzZfdVFjM0YwWTZDNTlHQlFVWmRZcnBwTE9qdklJR21ISmJLZVp4UGtFNlJpOFI1Q2U4UXhtTXhKMGhSZ0Y2am85SUhZT2xKdlpSb0w3TDBhNkwyazA?oc=5",
      "source": "永豐金證券",
-     "published": "2026-12-02 04:59",
+     "published": "2026-12-03 06:25",
      "query": "元大台灣50 股票"
     },
     {
-     "title": "0050 元大台灣50 - 致敬股神巴菲特! - 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91RnJWaVB3OHdUd2x4Q3M2Y3k1ckRkeHJzcnVlX0xGWW5ITklMdExPQmFhc1hGR3QwazdZaXRTNG1Fa2NKdnIxRzF5ZU4ycFdRcjF5WXJhN1Q?oc=5",
+     "title": "00631L 元大台灣50正2 - 賺價差- 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzTWlKcXBlSDFwX2ZEdEJDM2laYkhnaTRsRGdFZWI3d2ZzYkVVS2NFSTRMcWlVY2dfdDBvZTBFc0NIMlJld1ZpbHBLYU1haFpVa2hKSW5Gck8?oc=5",
      "source": "CMoney",
-     "published": "2026-12-02 06:50",
+     "published": "2026-12-02 11:47",
      "query": "元大台灣50 股票"
     },
     {
-     "title": "賣掉的股票漲停 該買回來嗎？網友轉進0050後陷入糾結",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTbEtPalhuTkFjSEJtRERkRmFzLUJ0eDF6RXJEVGpFOWZXeEM3VjlXTWFfQ2lHTnRYeVF6Q2tPeHFDVy1nakdvQ3d1RV9PSWNYNWNWOUdiNmkwNU9jTHpz0gFkQVVfeXFMTjdfbTU0YUdHeFNGdFBlYS1LWmRRc0VERnFUSGlITEsxb0JWVXZaQkMzQUFTUHVWczJEaGxGWV9zbENDcGcwTzM1dEFseXY1X0Y0VVVfS2hRRnU3Y3VwU1dydHl2VQ?oc=5",
-     "source": "自由財經",
-     "published": "2026-12-02 07:50",
+     "title": "0050 元大台灣 50 是什麼？配息、年化報酬與成分股一次看",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhNDVRckxHOE9jMmpGUXdicjFMbkhzclV5eE5naVowb2hmLTFXQXVKQ3FxaFVaX2otdHRVXzM4c3dDQmd2QnhTZWdGX3VsYVhIVmFfNzR3?oc=5",
+     "source": "口袋證券",
+     "published": "2026-10-16 09:07",
      "query": "元大台灣50 股票"
     }
    ],
@@ -17865,17 +17886,17 @@
      "query": "輝達 stock"
     },
     {
-     "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUXVEMU5FY1UzUUJ5cVVaTTBrbDlzZFNsUng5Qm9tTEstdjdKUzE3RU9YX2dKYzVTVzJnMlFmQkVpdHNXR25jSXF1c3lVSVdIeTVYNzV4RnVKVkI1MUJhWm5nTFpxQ1BzZ3R2RVh4RF8waHhuNGFRVVN3TmE2RndLX0hDSHVQNDlFNlFwOGJWLUM5SzZRME5PellFVmluT0pQMUJxM014VkNlbktWX2p1R01BaGFaU1hybDhQWnlka2lIN2d6aHFtbA?oc=5",
-     "source": "The Motley Fool",
-     "published": "2026-12-01 05:30",
+     "title": "Why Is NVIDIA Stock Falling Wednesday?",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYWo1NllEdWNBa1pWd2ZscEdmTkUzQjlGZkpHTDdqdkJHc000TkJ3UTIzekF2bld5Z2pyNEc0MGIwSFJyTHdCLW9KU1pVNERJS3lxWDIyUG1CWUhkMWM5RE03V245LTBoZFk5b3l2NUItMFhBLWRnZHhZb0tmNnNqOXpIV2NDd0VMSXlKSERiNjBxLTky?oc=5",
+     "source": "Benzinga",
+     "published": "2026-12-02 10:32",
      "query": "輝達 stock"
     },
     {
-     "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWh6YWpIUmJEV05QbE1mY0lTbjhFb2EzS3Ztb0dZNWxtWmNlXzhfcHVqdzl1VVhobE9zNTFEcVZSVlhYa0N0b3FuVml0Y0RDWHRUSksxRUt3S0Y1LXUzWnpoQVpCcXZuY1VOREs0OERmNktrWHZ3WFBZRlR6UHNKdmZlSTM3VFhsRVNkaTJvWkZjb240WjUyenZ6OVpibnlw?oc=5",
+     "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN01VQURZcmFCVFlHWnAtbWFmaEFSb1dGWFppVTJPcnFWNDNHYkZta3R2NjJSQUV6bDM3U2pXUmY0dXdTQTRaby02angtRXkxQ3g1V2VKVkNyZzhHckhmZE1pdlp4WGpCajVyTTRzSFFtNXFnbnl4a0pIeHNJcElfTEVXYVBiMTI2Qm9iRFFzeWp5THFPRHBn?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-02 10:32",
+     "published": "2026-12-03 05:03",
      "query": "輝達 stock"
     }
    ],
@@ -17888,21 +17909,28 @@
      "query": "台積電 ADR stock"
     },
     {
-     "title": "TSMC Stock Just Had Its Best Day Since 2008",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVFFYS1CVFNpYzJZQ2VUM3hMOGFJb2ZnRV9vMzZpYnlXUEZEOTlTZVFwdkg3SGZHekhoRnNKRXlrNU5UeXROQzZHdE5qd2dDcG5pVTFfYnVVa0tPVUkwRUNWQ242R292azd3ckM1dTQwVUF4MlJPNUNNaTRfSG9OQmE2MjUtTmJ5ZWUxVEhYWGw?oc=5",
-     "source": "24/7 Wall St.",
-     "published": "2026-11-24 12:38",
-     "query": "台積電 ADR stock"
-    },
-    {
      "title": "Taiwan Semiconductor Earnings: Lifting Fair Value Estimate After a Beat-and-Raise Quarter",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT1ZsTXQwNmsxRVA5b0ozVFlZNjdjTDZtZjI3Wk9USHJTQ3BCVWNveGhWNXRodkJxSGtOUHBWT0Y3UHZ0c0p1eUlrOEpGTG42ME1mU3VkdnhCX1plSjVvZm91V1VHNUExZjFUSmQ3WFBfM1J2a1Z5Y1RrMTZFSElaSGt5OVZjdXRfcEJINmRfVThwV04wUXE5UVZ2U3RTamxjbDIwbkp3dDRiQ0xhRHhnTWg2QTkxdjJUajFfZVRPcVRSXzRLU0xHZlZR?oc=5",
      "source": "Morningstar",
      "published": "2026-07-16 07:00",
      "query": "台積電 ADR stock"
+    },
+    {
+     "title": "Will SK hynix ADRs Get a TSMC-Like Premium?",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlhjVTlpYUp2QzJ0dnlaY0xiaDJCTVVaYm1HV0hNbVE2WW1YOXNxNzltRnpVLVpEeGoxdG1FX1BhOFAtMFU3Wlc2Si1aSXFGbjNseVRvTi1nOXZVcUpTejRLLTZUMzRhNWw1MlIzaWZ1Nk9nNDBBcWFaamJ1RFEtMkdjLTZXLW1fenJOdjl4ZktleFF6TXdrOWVLOA?oc=5",
+     "source": "Moomoo",
+     "published": "2026-07-05 07:00",
+     "query": "台積電 ADR stock"
     }
    ],
    "AAPL": [
+    {
+     "title": "Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDlCbnU5Sk5sRElnQzZCaDRHOVI3RlNDejQ1NzU4c0RTWEVBQkh0N2RSUEhpYjhFY09TYTZRS2x6c1k5Q3dvMV9TRk5kSXkxaXJmeVpLMEhqdElGV2gwbWtIZHJfQS1rSzZOLVc5V0F4TzJudkc5SzBKRHhSY243LU9JV3loeFN0NEdkb0JsWm5uakMxSlV5MzZ2WmdtdmZwZE5qM3JtMG9CQkNGakNXeUln?oc=5",
+     "source": "The Motley Fool",
+     "published": "2026-12-02 16:30",
+     "query": "蘋果 stock"
+    },
     {
      "title": "Giving Apple Stock This December? Skip The Gains Tax",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlNPb3A1eERaQUtrVHJxenBvdWZsalNXLTN6YkdsMXBENDFib3oyVzh3RTI2TjdiVDlLSmRfSlJQQ1RsZEFhMWZZNUU2eUZqRThWdWotaGx5aU5pTDU4RGJBaVBrWkhiVWpZSC1hYkRpc1ZkUkJlTkExZUZWVXRDY1hwREk0ZGk4cU16blBqRlM4c2ZZa3JCZ3AyWHpQalh5bWc4aFdFOGxFaXhwdGpDQ0Q3SjlCdw?oc=5",
@@ -17911,40 +17939,33 @@
      "query": "蘋果 stock"
     },
     {
-     "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027.",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2dMeWtyNTIwbGFiMmVRbFd0OGg1Z1pKTk1vSlJ3Q2dkWW4zUGxvdy1Obml1eFV3a2IzWGx1RkV1UW0tenNjb1Y5b1dXN3lFZkVfRmkxcFdlRVFYbktkOU5QRG9CZ0NfeDBpZEdRbFU0Y1M3ZmFMVEZlR0szeVBYVlh4MzRXVjByWUJacExSQkljdDM4Y1QzdTZDNE50MU9hVTJYRVUwS1F1X2FsY1dBTg?oc=5",
-     "source": "The Motley Fool",
-     "published": "2026-12-02 18:00",
-     "query": "蘋果 stock"
-    },
-    {
-     "title": "AAPL Stock Quote Price and Forecast",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5",
-     "source": "CNN",
-     "published": "2026-11-30 14:30",
+     "title": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzdEVVVvNDVLX3ZMSEdCSWdSWE44bFBtY2hLOHAwMkNpRDdES29CcjV5RVFaenlEUUVoLV9HZGFHaGFWMHpvRGlUZHpkNnJFeWJxVUpXaHlHMWMyUnpEdHBEMk1tRmZPVVZpa3YtVklFczZfVEVQeGNwM2VNYXhSUGU1NlVxNkZ2ZHVSMGtIWFBRNl83MDBSeA?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-11-30 22:45",
      "query": "蘋果 stock"
     }
    ],
    "MSFT": [
     {
-     "title": "Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMEVieDhBVFR6NG9FRnZnbWtVbmtqOTAxbU9vQ3NLXzZlRmdkeWlWZHJlOXFweGdta0w1d0JUVDBkSmY3bk9UbWVhYUhUSmRaVDZPZTBTMXdUV0t3ellwNUVDU09jSkE0Rkw0RTd2VDZ6b1gzQWpiSERZazlnRGNiTWVON0RJdlVSMTNnWEVTRmJHU3N0Z2NRaThKanpUTF9yb2VV?oc=5",
+     "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUS12dkY0U0c5WHJFYU43TkNsbUpkeV85SkxsN0R4TWdRU0dKX1JWUnVKSDBxb3U1Z2VKYk8yZTV1UjFQN0dZalZROGVtS3JzY0NNVkFQNktDVU9OdTZHd3pHQ2F1LVVvTDYzdVdJc2M1cXFiOGVIaVBmT1V5M2JDY3hwcmtfTG02TkNUdlNLdUpza1dLaGZEdzdHV0xWTHZzT0RNT3QzUXl6U3o0QzlCVnRLNVJYenJBQ28xeFM2OA?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-11-29 18:31",
+     "published": "2026-12-02 22:00",
      "query": "微軟 stock"
     },
     {
-     "title": "Microsoft Analysis - Is MSFT Going Lower? - Microsoft (NASDAQ:MSFT)",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGUwRTYycVRMN19iLWNwMS1ra2lORlBzbHBxM3dDSTNqM0ZrWFJkLUhVLVZSbVdUQ29neTlZMDBCRVNOYjFPcXBSbTUwVWNJLWJwbTZ2X2pzb3FJSnl4YjNmTVlNQkI4YzZQeEdJdldRT29JOUp5RE9adVlzNERBTHY4RmhKRHdmTHZWbTNZYmlQYWgzRDlwOWZGZmxCMHRKZHc1bHZNNFEwQnM0b0dLcXpkV3c5c25sUURfaEFyRTlLdw?oc=5",
-     "source": "Benzinga",
-     "published": "2026-12-02 16:35",
+     "title": "Could Microsoft Stock Fall To $340 In A Year?",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0t0anJZV2doVmxpVVY0cEFac2lES0lJaUgwaTBHb05nWHdyZExIMkljTHl0a19PYl9DS3kxVXJPakpmSUs2a04zTGxuSTVuUlBlZ3RkMmtyNENYVVFmVDE2MXY0X050d3g4Q0JGRkpYR2o1V0dMWmNzcEJseHhFRHhCSTFTUmhWNTRfSmpUb0hWVUdOTGxJWk1KRkpzbDNZdGtNb0NzRQ?oc=5",
+     "source": "Trefis",
+     "published": "2026-12-02 14:45",
      "query": "微軟 stock"
     },
     {
-     "title": "Why is Microsoft stock sliding today?",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaGMyZXJwUXlWenRQeGFxUjk2OHlBRE5lQUVIMk9EWGF3d1pyclZmSlMxRXlsSVFMbEdIR2U0bGdMMDJZWmFRcFh4aGJONTZBLTdHM1FRUmx2aDhVSzRvSGxYYkRuYk5qZUZ5MUJSMlhnTXZMQXVoRFRicUdPTGVsQzJIVU93ZllwdUZsNGl1VnhqTHZtNVkxS2pRVzBTUVk?oc=5",
-     "source": "Investing.com",
-     "published": "2026-12-01 15:27",
+     "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0gwSU9aQnA0b3NCMy1HS1AtM3F6b0RiUWhYOENucFNWa3Z6M1FEQ05DcG9wSFhqMUtfQktTQmZjd1ZSQmV6VWQ3TnRYbVFKa0d4WmswUnFiM1Juc0pSZWd1N05jRm00S09Kc2hZTm53UWRpUC13UU8xbE1SWEhwcHpuU1M?oc=5",
+     "source": "Investor's Business Daily",
+     "published": "2026-12-02 17:11",
      "query": "微軟 stock"
     }
    ]
