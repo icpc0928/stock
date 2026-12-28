@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日市場報告 · 2026-12-28 午報</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f6f4; --surface:#ffffff; --surface-2:#f0efec; --line:#e4e3df;
+  --ink:#141414; --ink-2:#55544f; --ink-3:#8a8983;
+  --up:#c8352b; --up-bg:#fbeae8; --down:#128a4d; --down-bg:#e6f4ec; --flat:#8a8983;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --accent:#2a78d6; --accent-bg:#e8f0fb;
+  --warn-bg:#fff4d6; --warn-ink:#7a5200;
+  --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.04), 0 4px 14px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#131312; --surface:#1c1c1b; --surface-2:#252523; --line:#31312e;
+    --ink:#f2f2ef; --ink-2:#bdbcb4; --ink-3:#85847d;
+    --up:#ef6b62; --up-bg:#3a1f1d; --down:#3fbf7f; --down-bg:#17322a; --flat:#85847d;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70; --accent:#3987e5; --accent-bg:#1b2a3f;
+    --warn-bg:#3a2e10; --warn-ink:#f2d38a;
+    --shadow:none;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei","Segoe UI",Roboto,sans-serif;font-feature-settings:"tnum"}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 18px 60px}
+header.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-bottom:14px}
+header.top h1{font-size:22px;margin:0;font-weight:700;letter-spacing:.2px}
+header.top .sess{font-size:13px;padding:2px 10px;border-radius:999px;background:var(--accent-bg);color:var(--accent);font-weight:600}
+header.top .meta{color:var(--ink-3);font-size:13px;margin-left:auto}
+.btn-home{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:10px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:13px;box-shadow:var(--shadow)}
+.btn-home:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.bottom-nav{display:flex;gap:10px;justify-content:center;margin-top:36px}
+.banner{padding:10px 14px;border-radius:10px;background:var(--warn-bg);color:var(--warn-ink);font-size:14px;margin-bottom:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.card h2,.card h3{margin:0 0 10px;font-size:15px;font-weight:700;color:var(--ink-2);letter-spacing:.3px}
+section{margin-top:34px}
+section>h2.sec{font-size:26px;margin:0 0 14px;font-weight:800;display:flex;align-items:baseline;gap:12px;letter-spacing:.5px;padding-left:14px;border-left:5px solid var(--accent)}
+section>h2.sec small{font-size:14px;color:var(--ink-3);font-weight:500}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g23{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+@media (max-width:860px){.g2,.g3,.g23{grid-template-columns:1fr}}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+.chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;background:var(--surface-2);color:var(--ink-2)}
+.chip.up{background:var(--up-bg)} .chip.down{background:var(--down-bg)}
+/* headline */
+.hero{padding:22px 24px}
+.hero .hl{font-size:21px;font-weight:700;line-height:1.4;margin:0 0 10px}
+.hero ul{margin:0;padding-left:20px}
+.hero li{margin:4px 0}
+.hero .sent{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin-top:14px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 11px;min-width:0}
+.kpi .l{font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi .v{font-size:18px;font-weight:700;margin-top:2px;letter-spacing:-.3px;white-space:nowrap}
+.kpi .c{font-size:12px;font-weight:600;white-space:nowrap}
+.kpi .s{font-size:10px;color:var(--ink-3)}
+@media (max-width:1000px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* charts */
+.chart{width:100%;height:280px}
+.chart.tall{height:440px}
+.chart.sm{height:220px}
+.chart.spark{height:56px}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--ink-3);font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right;white-space:nowrap}
+td.n{font-weight:600}
+.sym{color:var(--ink-3);font-size:12px;margin-left:4px}
+/* stats */
+.stat{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.stat:last-child{border-bottom:0}
+.stat .k{color:var(--ink-2)} .stat .v{font-weight:600}
+.breadth{display:flex;height:10px;border-radius:6px;overflow:hidden;margin:8px 0 4px;gap:2px}
+.breadth i{display:block;height:100%}
+.breadth .u{background:var(--up)} .breadth .d{background:var(--down)} .breadth .f{background:var(--ink-3)}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--ink-3)}
+/* watch cards */
+.wcard{display:flex;flex-direction:column;gap:6px}
+.wcard .hd{display:flex;align-items:baseline;gap:8px}
+.wcard .hd b{font-size:16px}
+.wcard .px{font-size:22px;font-weight:700}
+.wcard .m{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px;font-size:12px;color:var(--ink-3)}
+.wcard .m b{display:block;color:var(--ink);font-weight:600;font-size:13px}
+.wcard .note{font-size:14px;color:var(--ink-2);border-left:3px solid var(--accent);padding-left:10px;margin-top:4px}
+.wcard .nw{font-size:13px;margin:0;padding-left:18px;color:var(--ink-2)}
+.wcard .nw .src{color:var(--ink-3);font-size:12px;margin-left:6px}
+/* picks */
+.pick{border-left:4px solid var(--accent)}
+.pick .t{display:flex;gap:8px;align-items:baseline}
+.pick .t b{font-size:16px}
+.pick p{margin:6px 0 0;font-size:14px;color:var(--ink-2)}
+/* prose */
+.prose{font-size:15px}
+.prose p{margin:8px 0}
+.prose ul,.prose ol{padding-left:22px}
+.prose table{margin:8px 0}
+.events li,.risks li{margin:4px 0}
+.events time{font-weight:600;margin-right:8px;color:var(--accent)}
+/* news */
+.news li{margin:6px 0;font-size:14px}
+.news .src{color:var(--ink-3);font-size:12px;margin-left:6px}
+footer{margin-top:40px;color:var(--ink-3);font-size:12px;line-height:1.7}
+</style>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a class="btn-home" href="index.html">← 首頁</a>
+  <h1>每日市場報告</h1>
+  <span class="sess">2026-12-28 午報</span>
+  <span class="meta">產生於 2026-12-28 15:11</span>
+</header>
+
+
+
+
+
+<div class="card hero">
+  
+    <p class="hl">川普放行晶片法案，台股盤中殺 831 點、收跌 0.45%，IC 設計重挫</p>
+    <ul><li>川普週日又改口：晶片管制法案不簽署、也不否決，讓它自動成為法律。台股早盤重挫後拉回，終場仍失守 38,000 點，下跌家數是上漲的 2.8 倍。</li><li>台積電平盤守住大盤，但 IC 設計和金融撐不住。世芯-KY 下跌 7.64%，祥碩接近跌停；機器人題材和瑞昱逆勢走強。</li><li>外資買超從 12/24 的 253.00 億元縮到 14.66 億元，成交金額也明顯萎縮。今晚美股連假後首日開盤，Nasdaq 期貨下跌 0.71%，先看設備股和輝達的反應。</li></ul>
+    <div class="sent">
+      <span class="chip ">美股：中性</span><span class="chip down">台股：中性偏空</span>
+    </div>
+  
+</div>
+
+
+<div class="kpis">
+
+  <div class="kpi">
+    <div class="l">加權指數</div>
+    <div class="v">37,870</div>
+    <div class="c down">▼ -169.68 (-0.45%)</div>
+    <div class="s">2026-12-28</div>
+  </div>
+
+  <div class="kpi">
+    <div class="l">S&P 500</div>
+    <div class="v">7,430.93</div>
+    <div class="c up">▲ +52.49 (+0.71%)</div>
+    <div class="s">2026-12-24</div>
+  </div>
+
+  <div class="kpi">
+    <div class="l">Nasdaq</div>
+    <div class="v">25,187</div>
+    <div class="c up">▲ +158.19 (+0.63%)</div>
+    <div class="s">2026-12-24</div>
+  </div>
+
+  <div class="kpi">
+    <div class="l">費城半導體</div>
+    <div class="v">9,743.25</div>
+    <div class="c down">▼ -88.02 (-0.90%)</div>
+    <div class="s">2026-12-24</div>
+  </div>
+
+  <div class="kpi">
+    <div class="l">道瓊工業</div>
+    <div class="v">50,539</div>
+    <div class="c up">▲ +432.69 (+0.86%)</div>
+    <div class="s">2026-12-24</div>
+  </div>
+
+  <div class="kpi">
+    <div class="l">VIX 恐慌指數</div>
+    <div class="v">14.82</div>
+    <div class="c down">▼ -0.86 (-5.48%)</div>
+    <div class="s">2026-12-24</div>
+  </div>
+
+  <div class="kpi">
+    <div class="l">USD/TWD</div>
+    <div class="v">33.040</div>
+    <div class="c down">▼ -0.020 (-0.05%)</div>
+    <div class="s">2026-12-28</div>
+  </div>
+
+  <div class="kpi">
+    <div class="l">美債 10 年殖利率</div>
+    <div class="v">5.030</div>
+    <div class="c flat">– 0.000 (0.00%)</div>
+    <div class="s">2026-12-24</div>
+  </div>
+
+</div>
+
+
+
+<section>
+  <h2 class="sec">台股 <small>2026-12-28 收盤</small></h2>
+  <div class="grid g23">
+    <div class="card">
+      <h3>加權指數走勢（含 MA20 / MA60）</h3>
+      <div id="fig-taiex" class="chart tall"></div>
+    </div>
+    <div class="card">
+      <h3>市場統計</h3>
+      
+      <div class="stat"><span class="k">成交金額</span><span class="v">4,897.1 億</span></div>
+      <div class="stat"><span class="k">5 日 / 1 月 / 今年以來</span><span class="v"><span class="down">-1.48%</span> / <span class="down">-3.27%</span> / <span class="down">-18.66%</span></span></div>
+      <div class="stat"><span class="k">相對 MA20 / MA60</span><span class="v"><span class="down">-2.54%</span> / <span class="down">-10.86%</span></span></div>
+      <div class="stat"><span class="k">RSI(14) · 52 週位置</span><span class="v">45.2 · 13%</span></div>
+      
+      <div class="stat" style="border:0;padding-bottom:0"><span class="k">漲跌家數</span><span class="v"><span class="up">260</span> / <span class="down">735</span> / <span class="flat">77</span></span></div>
+      
+      <div class="breadth"><i class="u" style="width:24.253731343283583%"></i><i class="f" style="width:7.182835820895522%"></i><i class="d" style="width:68.56343283582089%"></i></div>
+      <div class="legend"><span>▲ 上漲（漲停 16）</span><span>持平</span><span>▼ 下跌（跌停 7）</span></div>
+      
+      
+      <h3 style="margin-top:14px">三大法人買賣超（億元）</h3>
+      <div id="fig-inst" class="chart" style="height:170px"></div>
+      <div class="stat"><span class="k">合計</span><span class="v up">26.3 億</span></div>
+      
+    </div>
+  </div>
+
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h3>類股漲跌（%）</h3>
+      <div id="fig-tw_sectors" class="chart" style="height:378px"></div>
+    </div>
+    <div class="card">
+      
+      
+      <h3 style="margin-top:14px">台積電 ADR</h3>
+      <div class="stat"><span class="k">ADR 收盤（美元）</span><span class="v">348.11 <span class="down">(-0.50%)</span></span></div>
+      <div class="stat"><span class="k">換算台幣 @ 33.04</span><span class="v">2,300</span></div>
+      <div class="stat"><span class="k">對台股收盤 2,120 溢價</span><span class="v up">+8.51%</span></div>
+      
+    </div>
+  </div>
+
+  
+  
+  <div class="grid g3" style="margin-top:14px">
+    
+    <div class="card"><h3>漲幅前 5</h3>
+      <table><tr><th>個股</th><th class="r">收盤</th><th class="r">漲跌</th><th class="r">成交額</th></tr>
+      <tr><td class="n">瑞祺電通<span class="sym">6416</span></td><td class="r">194.50</td><td class="r up">+9.89%</td><td class="r">35.8 億</td></tr><tr><td class="n">瑞昱<span class="sym">2379</span></td><td class="r">890.00</td><td class="r up">+7.23%</td><td class="r">105.5 億</td></tr><tr><td class="n">佳能<span class="sym">2374</span></td><td class="r">63.80</td><td class="r up">+6.87%</td><td class="r">23.0 億</td></tr><tr><td class="n">直得<span class="sym">1597</span></td><td class="r">132.00</td><td class="r up">+6.45%</td><td class="r">10.4 億</td></tr><tr><td class="n">冠西電<span class="sym">2466</span></td><td class="r">388.50</td><td class="r up">+6.44%</td><td class="r">10.9 億</td></tr>
+      </table></div>
+    
+    <div class="card"><h3>跌幅前 5</h3>
+      <table><tr><th>個股</th><th class="r">收盤</th><th class="r">漲跌</th><th class="r">成交額</th></tr>
+      <tr><td class="n">事欣科<span class="sym">4916</span></td><td class="r">94.10</td><td class="r down">-9.95%</td><td class="r">15.9 億</td></tr><tr><td class="n">祥碩<span class="sym">5269</span></td><td class="r">1,215.00</td><td class="r down">-9.67%</td><td class="r">12.0 億</td></tr><tr><td class="n">美時<span class="sym">1795</span></td><td class="r">168.00</td><td class="r down">-8.45%</td><td class="r">18.6 億</td></tr><tr><td class="n">世芯-KY<span class="sym">3661</span></td><td class="r">3,810.00</td><td class="r down">-7.64%</td><td class="r">133.8 億</td></tr><tr><td class="n">新唐<span class="sym">4919</span></td><td class="r">112.50</td><td class="r down">-7.41%</td><td class="r">13.3 億</td></tr>
+      </table></div>
+    
+    <div class="card"><h3>成交金額前 5</h3>
+      <table><tr><th>個股</th><th class="r">收盤</th><th class="r">漲跌</th><th class="r">成交額</th></tr>
+      <tr><td class="n">台積電<span class="sym">2330</span></td><td class="r">2,120.00</td><td class="r flat">0.00%</td><td class="r">391.0 億</td></tr><tr><td class="n">聯發科<span class="sym">2454</span></td><td class="r">3,475.00</td><td class="r down">-1.14%</td><td class="r">197.5 億</td></tr><tr><td class="n">盟立<span class="sym">2464</span></td><td class="r">193.00</td><td class="r up">+2.39%</td><td class="r">148.2 億</td></tr><tr><td class="n">世芯-KY<span class="sym">3661</span></td><td class="r">3,810.00</td><td class="r down">-7.64%</td><td class="r">133.8 億</td></tr><tr><td class="n">欣興<span class="sym">3037</span></td><td class="r">553.00</td><td class="r down">-1.43%</td><td class="r">129.2 億</td></tr>
+      </table></div>
+    
+  </div>
+  
+</section>
+
+
+
+
+<section>
+  <h2 class="sec">美股 <small>2026-12-24 收盤</small></h2>
+  <div class="grid g3">
+    
+    <div class="card"><h3>S&P 500 <span class="up">+0.71%</span></h3>
+      <div id="fig-spx" class="chart sm"></div></div>
+    
+    <div class="card"><h3>Nasdaq <span class="up">+0.63%</span></h3>
+      <div id="fig-ndx" class="chart sm"></div></div>
+    
+    <div class="card"><h3>費城半導體 <span class="down">-0.90%</span></h3>
+      <div id="fig-sox" class="chart sm"></div></div>
+    
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><h3>類股 ETF 漲跌（%）</h3>
+      <div id="fig-us_sectors" class="chart" style="height:326px"></div></div>
+    <div class="card"><h3>總經與跨市場</h3>
+      <table><tr><th>項目</th><th class="r">最新</th><th class="r">漲跌</th><th class="r">5 日</th></tr>
+      <tr><td class="n">VIX 恐慌指數</td><td class="r">14.82</td><td class="r down">-5.48%</td><td class="r down">-27.28%</td></tr><tr><td class="n">美債 10 年殖利率</td><td class="r">5.030</td><td class="r flat">0.00%</td><td class="r up">+1.15%</td></tr><tr><td class="n">美元指數</td><td class="r">106.28</td><td class="r up">+0.21%</td><td class="r down">-0.01%</td></tr><tr><td class="n">USD/TWD</td><td class="r">33.040</td><td class="r down">-0.05%</td><td class="r down">-0.19%</td></tr><tr><td class="n">黃金</td><td class="r">3,617.80</td><td class="r down">-0.79%</td><td class="r down">-1.63%</td></tr><tr><td class="n">WTI 原油</td><td class="r">81.10</td><td class="r up">+0.21%</td><td class="r down">-0.18%</td></tr><tr><td class="n">比特幣</td><td class="r">47,954</td><td class="r down">-2.73%</td><td class="r down">-0.06%</td></tr>
+      <tr><td class="n">S&P 500 期貨 <span class="sym">期貨</span></td><td class="r">7,469.75</td><td class="r down">-0.33%</td><td class="r up">+3.53%</td></tr><tr><td class="n">Nasdaq 期貨 <span class="sym">期貨</span></td><td class="r">28,072</td><td class="r down">-0.71%</td><td class="r up">+2.56%</td></tr>
+      <tr><td class="n">道瓊工業</td><td class="r">50,539</td><td class="r up">+0.86%</td><td class="r up">+3.20%</td></tr><tr><td class="n">羅素 2000</td><td class="r">2,701.40</td><td class="r up">+0.47%</td><td class="r up">+1.26%</td></tr>
+      </table></div>
+  </div>
+  
+  
+  <div class="grid g3" style="margin-top:14px">
+    
+    <div class="card"><h3>漲幅前 5 <small class="sym">掃描 50 檔</small></h3>
+      <table><tr><th>個股</th><th class="r">收盤</th><th class="r">漲跌</th><th class="r">5 日</th></tr>
+      <tr><td class="n">MSTR</td><td class="r">65.90</td><td class="r up">+7.31%</td><td class="r">+12.07%</td></tr><tr><td class="n">COIN</td><td class="r">101.72</td><td class="r up">+3.55%</td><td class="r">+9.53%</td></tr><tr><td class="n">DELL</td><td class="r">369.71</td><td class="r up">+2.48%</td><td class="r">+5.70%</td></tr><tr><td class="n">ADBE</td><td class="r">209.30</td><td class="r up">+2.07%</td><td class="r">+3.38%</td></tr><tr><td class="n">ORCL</td><td class="r">120.04</td><td class="r up">+1.88%</td><td class="r">+0.02%</td></tr>
+      </table></div>
+    
+    <div class="card"><h3>跌幅前 5 <small class="sym">掃描 50 檔</small></h3>
+      <table><tr><th>個股</th><th class="r">收盤</th><th class="r">漲跌</th><th class="r">5 日</th></tr>
+      <tr><td class="n">MRVL</td><td class="r">160.61</td><td class="r down">-2.41%</td><td class="r">-9.10%</td></tr><tr><td class="n">INTC</td><td class="r">57.07</td><td class="r down">-1.60%</td><td class="r">-2.59%</td></tr><tr><td class="n">AMAT</td><td class="r">297.52</td><td class="r down">-1.52%</td><td class="r">-8.90%</td></tr><tr><td class="n">ASML</td><td class="r">1,344.54</td><td class="r down">-1.50%</td><td class="r">-3.70%</td></tr><tr><td class="n">ARM</td><td class="r">184.79</td><td class="r down">-1.50%</td><td class="r">-4.06%</td></tr>
+      </table></div>
+    
+    <div class="card"><h3>量能放大（量比） <small class="sym">掃描 50 檔</small></h3>
+      <table><tr><th>個股</th><th class="r">收盤</th><th class="r">漲跌</th><th class="r">量比</th></tr>
+      <tr><td class="n">MSTR</td><td class="r">65.90</td><td class="r up">+7.31%</td><td class="r">0.89x</td></tr><tr><td class="n">WMT</td><td class="r">124.71</td><td class="r up">+1.10%</td><td class="r">0.61x</td></tr><tr><td class="n">COIN</td><td class="r">101.72</td><td class="r up">+3.55%</td><td class="r">0.58x</td></tr><tr><td class="n">SMCI</td><td class="r">27.68</td><td class="r up">+1.02%</td><td class="r">0.48x</td></tr><tr><td class="n">NFLX</td><td class="r">65.59</td><td class="r up">+1.30%</td><td class="r">0.46x</td></tr>
+      </table></div>
+    
+  </div>
+  
+</section>
+
+
+
+
+<section>
+  <h2 class="sec">自選觀察 <small>config.yaml → watchlist</small></h2>
+  <div class="grid g2">
+  
+    <div class="card wcard">
+      <div class="hd"><b>台積電</b><span class="sym">2330 · 台股</span>
+        <span style="margin-left:auto" class="px">2,120.00</span>
+        <span class="flat" style="font-weight:600">– 0.00 (0.00%)</span></div>
+      <div id="fig-spark_tw_2330" class="chart spark"></div>
+      <div class="m">
+        <span>5 日 / 1 月<b><span class="down">-0.24%</span> / <span class="down">-1.17%</span></b></span>
+        <span>今年以來<b class="down">-13.82%</b></span>
+        <span>52 週位置<b>20%</b></span>
+        <span>vs MA20 / MA60<b><span class="down">-1.13%</span> / <span class="down">-6.78%</span></b></span>
+        <span>RSI(14)<b>48.3</b></span>
+        <span>成交額<b>391.0 億</b></span>
+        
+      </div>
+      <div class="note">平盤收 2,120 元，盤中跌破上次提醒的 2,095 元，最低 2,090 元後拉回，是今天大盤的主要支撐。成交量只有平常約六成，算守住，還不算轉強。上方看 2,140 元和月線 2,144.25 元，下方看 2,090 元，再看 2,060 元。</div>
+      <ul class="nw"><li><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFBycEZjdngyX3ZqRG4yLWlDX2E4VlBLb0dBaWxKYWMwR0JUMV92QXRWRk45S2pSMlpMWndtYUI4b1l4WDY0TER4Wg?oc=5" target="_blank" rel="noopener">何麗梅捐贈台積電股票 為教育注入永續力量</a><span class="src">PeoPo 公民新聞</span></li><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5VkoxWEdWYUEyaGVfWVVmRnM2TnNCUl9BeXk1WXhCalBPSm5SVi1mM2hmTTRSVXlleEl0U3R6cG03b1FncFE5UzJ1YUlwc3doZGJDR0gtX18?oc=5" target="_blank" rel="noopener">台積電2027年股價怎麼走？歷史數據太驚人</a><span class="src">自由時報</span></li><li><a href="https://news.google.com/rss/articles/CBMi3ANBVV95cUxNbXhQa3Z0UGxUSk9Ya1VZN0R6LV9aOUFrbFdLaUdqbHFXczczXzJLcEFtTVBBYm9PaHdkM3FqYnRMdmRLbEJsallCMk9oZ0VmcHdMT3RYTGM1aTVoTUhDYW9DOTJSMmFCem1IYlRBM1RkTGNTeVRXSndBNW1KY016RnUyQWo1Tld3NlNmRlRDcU55SjlKVENXUjlXYkh6MHBIQkVMdDhwODBBT2pUcDVuei1sRlVZcV9vYW5EaGxEMGwyTzdVNFliQTV3MGZJeTd3Y05tdEZOeHBVZlF5VE5JVFJaNkVoeXRSMTY4YlFFNEVVNkJjRWVta245SzAtbnEzTHo1eGVhUU5VMEVvaXBkbkUzVzZsRnpQQ2M2LXNTWkt3d0puZXk1eExPR0FkSHlTY2k1a08wOFgzaFBnNGt6T1RaR2ZqX09RRkR5RUtVSHBxczdGb1Ezd01LSGY4Q0ZRQnh1QjV2cXRPck9fSVJSTjUtbk9wY1BqbVYtUk9CV0VEX0RPUTRNRmpwb2VjODhOQlFlNXF5azRkY0FFbkNWeG1KOGJtTjN3VHlFS0JCeHZ1bFc1SHh6bUVOUFItTy1qMS1xbVBjMzh3dDl4YW1URWU0YUVXZWFFSWE5eg?oc=5" target="_blank" rel="noopener">台積電連假後無望紅盤！川普一句警告跌破2100元 分析師：站上 2145元才算轉強</a><span class="src">Yahoo股市</span></li></ul>
+    </div>
+  
+    <div class="card wcard">
+      <div class="hd"><b>鴻海</b><span class="sym">2317 · 台股</span>
+        <span style="margin-left:auto" class="px">223.00</span>
+        <span class="down" style="font-weight:600">▼ -2.00 (-0.89%)</span></div>
+      <div id="fig-spark_tw_2317" class="chart spark"></div>
+      <div class="m">
+        <span>5 日 / 1 月<b><span class="up">+0.22%</span> / <span class="up">+3.00%</span></b></span>
+        <span>今年以來<b class="down">-7.85%</b></span>
+        <span>52 週位置<b>27%</b></span>
+        <span>vs MA20 / MA60<b><span class="up">+1.80%</span> / <span class="down">-3.63%</span></b></span>
+        <span>RSI(14)<b>57.8</b></span>
+        <span>成交額<b>28.1 億</b></span>
+        
+      </div>
+      <div class="note">下跌 0.89% 收 223 元，仍是四檔台股自選股中唯一站在月線（219.05 元）之上的。成交量只有平常四成，賣壓不重，追價也少。下方看今天低點 221 元和月線，上方看 228 元，再來是季線 231.41 元。</div>
+      <ul class="nw"><li><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UN0gtajZLWms1NERMRTV5NlAzUjRRSjVlYi0yTjc3cnpyTVhVWGh4VU5KaEFWelN0dEJkTzh5WTNMbjBjQzFjS0RuM0xyT2xaSWtyc1FmeTkxTF9nZnfSAWNBVV95cUxPY2QtcXJyLUlPWWpLcFNQZGU4eUYxc2d0Q1c5TGI2ZWxuOW9hN3BjTml4M2l5d3Zxc2JMN3B3MkZ0S21fenBCRXRzWnlqNmExYTVIRGFUTUlYOThpNnlTR1hMd2s?oc=5" target="_blank" rel="noopener">鴻海股價223.5元台股震盪逾千點！法人目標290元，晶片管制元旦生效守得住嗎？</a><span class="src">vocus.cc</span></li><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEeUVsSjk5VDc4TzR6eEJSbmxuQnhWZFZ6aERaNko5MGRYUWNYbnE2MTlSZnk3aHlKSkgxbjlkWVQ3VGQ3SU1Zc1NIbXdOSlJublNfYXVRTko?oc=5" target="_blank" rel="noopener">TWA00 加權指數- 鴻海股價下跌，實際承接者研究探討- 股市爆料同學會</a><span class="src">CMoney</span></li><li><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKY09ueFhKVDk5T0g2U1pkTXl2OTdoV2RLWmU0Tjd3RVQ4Nm1KNVZsbi1lTDdRdDBvYS1KUGVaSnp1azhWYTB5VVJra3g5bDRhNDJoWTVET1BxUTBzSHfSAWNBVV95cUxONWdMaUhiSVNvVjFwaVNtSUlRWEhwZXhqOWJ6ckotV2puenNLZU5aM2lFenNJeHpfOG5OckdHWTMtTmFkUHhNQng2QVEtWGhMTW9Cd1hPc2RLY1FYcmV5cFFlTlk?oc=5" target="_blank" rel="noopener">鴻海投信連7買5.56萬張！CES概念股16檔入列，封關4天能衝231元翻正嗎？</a><span class="src">vocus</span></li></ul>
+    </div>
+  
+    <div class="card wcard">
+      <div class="hd"><b>聯發科</b><span class="sym">2454 · 台股</span>
+        <span style="margin-left:auto" class="px">3,475.00</span>
+        <span class="down" style="font-weight:600">▼ -40.00 (-1.14%)</span></div>
+      <div id="fig-spark_tw_2454" class="chart spark"></div>
+      <div class="m">
+        <span>5 日 / 1 月<b><span class="down">-4.27%</span> / <span class="down">-6.21%</span></b></span>
+        <span>今年以來<b class="down">-15.76%</b></span>
+        <span>52 週位置<b>15%</b></span>
+        <span>vs MA20 / MA60<b><span class="down">-5.99%</span> / <span class="down">-12.14%</span></b></span>
+        <span>RSI(14)<b>42.6</b></span>
+        <span>成交額<b>197.5 億</b></span>
+        
+      </div>
+      <div class="note">下跌 1.14% 收 3,475 元，收盤跌破上次列的 3,505 元，短線轉弱。盤中最低 3,400 元有買盤，但開高到 3,595 元又被賣下來。下方看 3,400 元，再看 12/15 收盤 3,355 元；站回 3,595 元才有止穩跡象。</div>
+      
+    </div>
+  
+    <div class="card wcard">
+      <div class="hd"><b>元大台灣50</b><span class="sym">0050 · 台股</span>
+        <span style="margin-left:auto" class="px">88.85</span>
+        <span class="down" style="font-weight:600">▼ -0.40 (-0.45%)</span></div>
+      <div id="fig-spark_tw_0050" class="chart spark"></div>
+      <div class="m">
+        <span>5 日 / 1 月<b><span class="down">-1.22%</span> / <span class="down">-1.61%</span></b></span>
+        <span>今年以來<b class="down">-17.92%</b></span>
+        <span>52 週位置<b>14%</b></span>
+        <span>vs MA20 / MA60<b><span class="down">-2.62%</span> / <span class="down">-10.73%</span></b></span>
+        <span>RSI(14)<b>35.5</b></span>
+        <span>成交額<b>79.5 億</b></span>
+        
+      </div>
+      <div class="note">下跌 0.45% 收 88.85 元，盤中最低 87.35 元，守住 12/23 低點 87.05 元。離月線 91.24 元還有 2.62%，走勢仍看台積電。上方先看 89.7 元。資料檔缺 12/21 這一天，均線僅供參考。</div>
+      <ul class="nw"><li><a href="https://news.google.com/rss/articles/CBMi3gRBVV95cUxPby13U284WGdmcUNsVmI2LTFFRmp4M0ZDeGh0Zlh3M0U4cDgtMHlVeEliUm5meEt1Q3Uxckk0MlJ3ejMxSUdNMC0zUnJ5SWRzN0JfeEtlVHZwY0JsNlRlLTRKV2tsYTlOaXA5ODlwbjh3bUhhTkZwaUhlN0l3RzNibGdRQ0xWOFJEWDRsdEJmR191OHkzdUUxQkNRaUgwcXdrU1EzM2pId1hWSUdHZ1VEYUNHSWJSTFJmQllfRXpQSGVHVlFoODlhUnBCTEl2cmxGVGtac3MzRFcwX08tVmdXVFh2em1ESHcyaWJtYldLdmJZQkpPNU41WlphSzA4QmgtS1ZjaFN4cjZjODAtNll2QURvZHpSalkwNk9UZDROOTUxREIyVUZxVzg1czlDOEtLYWpKTkZCT2dObUxUczFJYXhiRTJIQnRaZjUxTU9ZUWcyaFRMT1ZmdklSYl9PZ0JoS0E2QzkzT09XaE93NW5jQTAzcXotVUt5VDdMMUJvTTBWU1BWLXRMNnkzOGc0WG0wUW5IODBfU0FwY2FRSDNFQkhCY1BSaGdYSTkyV2VNWWdTcXVMUzU1TXNwZkprSUZYeVlKTldTVmtsX3RZN3FLbTRVbTdXUThLTGRPT1VHV2l2LS02ZzRjR3JCS2N2RzVBc1o1NXFpMGlvR3Nsbm9zT0dzQWJCYjlvR0lOQ3RvY3Y2UV9sSGZLbHpTVlI2MHVidS1vMW4zU1F2dmwxT01Fb1VFQ0NxcHkwUE1DVHJnc2I1TXlacklUdkFVRjVGb3pQSEZiN3VNY2laLVhpSEE?oc=5" target="_blank" rel="noopener">【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、0056 元大高股息、00631L 元大台灣50正2、009816 凱基台灣TOP50、2330 台積電 (1020)｜豐雲學堂2026 年 12 月</a><span class="src">永豐金證券</span></li><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VWHI5ak9mRWFRVnpXTnNkcXk5NWVadm9uRnZFakRTVnJQZVFtZ1c1dklYVHlIdnhEelY1bUxrazNpT3VLV2dKUnpoTFFRWE9WVVd2aGJRRWY?oc=5" target="_blank" rel="noopener">00631L 元大台灣50正2 - 衝 ! - 股市爆料同學會</a><span class="src">CMoney</span></li><li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkQmFSX1EtNjV4RFNfUVY5MkV2ZWdPTkw4MWdhZXlWemhEbFlraEpUc211em5NOFU4UEhpTWtxeXlvSmNXLWJFRDFfYw?oc=5" target="_blank" rel="noopener">外資近5日賣超個股</a><span class="src">鉅亨網</span></li></ul>
+    </div>
+  
+    <div class="card wcard">
+      <div class="hd"><b>輝達</b><span class="sym">NVDA · 美股</span>
+        <span style="margin-left:auto" class="px">141.83</span>
+        <span class="up" style="font-weight:600">▲ +1.02 (+0.72%)</span></div>
+      <div id="fig-spark_us_NVDA" class="chart spark"></div>
+      <div class="m">
+        <span>5 日 / 1 月<b><span class="up">+2.95%</span> / <span class="down">-8.72%</span></b></span>
+        <span>今年以來<b class="down">-35.76%</b></span>
+        <span>52 週位置<b>19%</b></span>
+        <span>vs MA20 / MA60<b><span class="up">+3.09%</span> / <span class="down">-20.30%</span></b></span>
+        <span>RSI(14)<b>52.3</b></span>
+        <span>量比<b>0.44x</b></span>
+        
+      </div>
+      <div class="note">12/24 收 141.83 美元，今晚是法案確定放行後的第一個交易日。媒體另外報導，新加坡起訴輝達前客戶 Megaspeed，出口管制的爭議還沒結束。下方看 139.88 美元和月線 137.58 美元，上方看 145.93 美元。</div>
+      <ul class="nw"><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPQjBQempweVNIYVJnRld5NHJDVEx4VlBVWjQyQm5FM0h0ejNQNXlkLWlDb2g3V1RfaXBoSGVBOUpYYi1RbDVzUTZIYkxuU0dmZzhQTUNwVF9CU1o1QXlJaVJha3dwVzRkM192MGN3TFBsVnhLRjJ5MEUtODV3SldOaXVqa0sxM2NGWmZFMlhDMng5bkxXUTh6djNFM3BXOGdxMWFKeEVlVTRyTGhVXzFOc1Aydw?oc=5" target="_blank" rel="noopener">Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030</a><span class="src">The Motley Fool</span></li><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jd2xuYUVUXzRIdmRaZkZuSzNCMXBGaWxlN0FiSTIyVmxiZ25BaXZFYWoxN1h3U01uaFNiSmh1d0d5MHJaTWd3SmJoaG5TNFdYLVl6LU5OVWJqUG94allucTdiRnVWQWlFRVllTzRacw?oc=5" target="_blank" rel="noopener">Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak</a><span class="src">BeInCrypto</span></li><li><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ3hUbDJRWmdmc08yMVIzYlpJRzhuSUV6LXN6WmNZUkhpZEcyUU9jWmlxdzAzbWh2NXI3SktzWUJ3dFhxWk9aMDNWVDQ1VmJYSEVyQkZvbU14X0hVMnBDaXBOSm0yMWN5YnE0VVhPenNHbVdMSHpmN19TekpZR0x5aDZGS1ZPZmNBOUw0YWloSWhuZw?oc=5" target="_blank" rel="noopener">Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return</a><span class="src">Yahoo Finance</span></li></ul>
+    </div>
+  
+    <div class="card wcard">
+      <div class="hd"><b>台積電 ADR</b><span class="sym">TSM · 美股</span>
+        <span style="margin-left:auto" class="px">348.11</span>
+        <span class="down" style="font-weight:600">▼ -1.74 (-0.50%)</span></div>
+      <div id="fig-spark_us_TSM" class="chart spark"></div>
+      <div class="m">
+        <span>5 日 / 1 月<b><span class="down">-2.51%</span> / <span class="down">-0.31%</span></b></span>
+        <span>今年以來<b class="down">-16.18%</b></span>
+        <span>52 週位置<b>18%</b></span>
+        <span>vs MA20 / MA60<b><span class="down">-0.06%</span> / <span class="down">-10.75%</span></b></span>
+        <span>RSI(14)<b>45.8</b></span>
+        <span>量比<b>0.31x</b></span>
+        
+      </div>
+      <div class="note">12/24 收 348.11 美元，剛好在月線 348.32 美元之下。台積電現股今天守住平盤，有助穩定氣氛，但今晚要面對法案的補反應。下方看 346.88 美元，再看 338.97 美元；站上 352.81 美元才算轉強。</div>
+      <ul class="nw"><li><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ESjBlRGpDQXhyQTFJSTNwY08zMnRrcVpJNTJlUkJpU0twRFF0M0FDT2sxempYcW96azJ0VUEtNkxXUjVOX2pGZ0ZHcnkwak13?oc=5" target="_blank" rel="noopener">Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, News, Quote & History</a><span class="src">Yahoo! Finance Canada</span></li><li><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRUno5cWdRaTZJNFVEUWZFNEFWSnIyZXoxMXo0aEwwMHZsbUl0MERWcTVVZXl3QkR0Q2U1TFkwY0NfQ2NLRVRWNGluT3NmZUk?oc=5" target="_blank" rel="noopener">TSM Stock Quote Price and Forecast</a><span class="src">CNN</span></li><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNT1ZsTXQwNmsxRVA5b0ozVFlZNjdjTDZtZjI3Wk9USHJTQ3BCVWNveGhWNXRodkJxSGtOUHBWT0Y3UHZ0c0p1eUlrOEpGTG42ME1mU3VkdnhCX1plSjVvZm91V1VHNUExZjFUSmQ3WFBfM1J2a1Z5Y1RrMTZFSElaSGt5OVZjdXRfcEJINmRfVThwV04wUXE5UVZ2U3RTamxjbDIwbkp3dDRiQ0xhRHhnTWg2QTkxdjJUajFfZVRPcVRSXzRLU0xHZlZR?oc=5" target="_blank" rel="noopener">Taiwan Semiconductor Earnings: Lifting Fair Value Estimate After a Beat-and-Raise Quarter</a><span class="src">Morningstar</span></li></ul>
+    </div>
+  
+    <div class="card wcard">
+      <div class="hd"><b>蘋果</b><span class="sym">AAPL · 美股</span>
+        <span style="margin-left:auto" class="px">345.67</span>
+        <span class="up" style="font-weight:600">▲ +3.24 (+0.95%)</span></div>
+      <div id="fig-spark_us_AAPL" class="chart spark"></div>
+      <div class="m">
+        <span>5 日 / 1 月<b><span class="up">+5.15%</span> / <span class="down">-2.37%</span></b></span>
+        <span>今年以來<b class="up">+9.10%</b></span>
+        <span>52 週位置<b>70%</b></span>
+        <span>vs MA20 / MA60<b><span class="up">+0.66%</span> / <span class="up">+0.42%</span></b></span>
+        <span>RSI(14)<b>49.8</b></span>
+        <span>量比<b>0.30x</b></span>
+        
+      </div>
+      <div class="note">12/24 收 345.67 美元，站上月線和季線，但當天量能只有平常三成。今晚交易時段恢復正常，正好檢驗突破是否有效。守住季線 344.23 美元附近偏正面，跌回 343 美元以下就是突破失敗。</div>
+      <ul class="nw"><li><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0FhcXZJMS1NOEJjVHpvZ2JlSldEd1YzdmhQNFBfUEZENUt1NzdhYkZERk56aVc4OWZvVWltSy1tUWZ4N3RjZ1AtSjdCUGhnY1NZd3RTMjNLTzZ1U2lwUmxKNko5QUlmeWpaT0ZGZU8wdUplS3JmNkdUV0dfY0Npczh2RzBmX083WkgtS3FxU0JxdFJ2bUxyd0d5ejRMZnQ5T1o4UUNxWU4?oc=5" target="_blank" rel="noopener">Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner</a><span class="src">24/7 Wall St.</span></li><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODBqZ2ZKZ0E3ajZRd1h6T2lvSkxZWHBGQkdMZGNTXzVkRlFidDlwdXg0dkpkb3FZYzU3bGRILXpPbUFLNW9wVThUYzhhX0hZZTBZMnZaTkh6UTRYUVE4WXdpb2VlcjBMcVZNVA?oc=5" target="_blank" rel="noopener">Apple Futures</a><span class="src">CME Group</span></li><li><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTY3QmRiYVVELXVDR3lrQkxzLVRoQlBYbGVCM3c5X1lFdjluMTJVd01mclE2TnRPS1FUYVd6WFRWUF9TTGtQcTlxUmdhMkY5MHRfV2djOXB1Y21JRklrRTVKaXhfRk9EczlvYXNQVGpmYWNLZmtrR0lUU2RhLWxTZzJIRWRpMWl4dm9wUnRtUUZ3MHdXdkZNRGVB?oc=5" target="_blank" rel="noopener">Should You Sell Apple Stock Like Warren Buffett Did?</a><span class="src">The Motley Fool</span></li></ul>
+    </div>
+  
+    <div class="card wcard">
+      <div class="hd"><b>微軟</b><span class="sym">MSFT · 美股</span>
+        <span style="margin-left:auto" class="px">466.63</span>
+        <span class="up" style="font-weight:600">▲ +6.42 (+1.40%)</span></div>
+      <div id="fig-spark_us_MSFT" class="chart spark"></div>
+      <div class="m">
+        <span>5 日 / 1 月<b><span class="up">+6.25%</span> / <span class="down">-5.95%</span></b></span>
+        <span>今年以來<b class="down">-8.02%</b></span>
+        <span>52 週位置<b>33%</b></span>
+        <span>vs MA20 / MA60<b><span class="up">+2.19%</span> / <span class="down">-6.90%</span></b></span>
+        <span>RSI(14)<b>56.6</b></span>
+        <span>量比<b>0.27x</b></span>
+        
+      </div>
+      <div class="note">12/24 收 466.63 美元，剛越過 12/21 高點 465.74 美元，近五日上漲 6.25%。它不是晶片股，受法案的直接影響較小，今晚看能不能發揮撐盤作用。守住 465 美元附近，走勢才能延續；下方看月線 456.63 美元。</div>
+      <ul class="nw"><li><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPMldEQ3lBSU80d042QlJ3MHQ4aFFMWVdrWjduZVEwZTRWQkpYLS03YzNacXRWZ2dQOW1RcEYwbjU0b0tSV1laTkRTSmdtaDRyNWpiNDZHblk0dVI5b1dvVDNSc2tMMW9PRi1fNklYN1huUktNdmJvZi1kU2hzbl9YMGtiVUwteVpERVdkRzVSWktGaHJUM3ZLbG5RRE82QQ?oc=5" target="_blank" rel="noopener">What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?</a><span class="src">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1zX1NBTzZSZGlncjBlNUF0U2c2VUh6RlhpR19NeVA2bW9yMGNDZlZxUG42bTBRc3Z6SlFQczBRUU5QTGtWaUVzRGFuNnNjbU84bmtteTJ3ZmxTbUl0d04xT29XUUVsUk0zQmhEOEwwMm1MQQ?oc=5" target="_blank" rel="noopener">Microsoft Futures</a><span class="src">CME Group</span></li><li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFtU0N4ajE0dXJNQzdtX3RMenBGaS1ELVVuaWcxbXRDaFlBYnlPNTZnUTkxUFE0cFZoaVRUbzFJVFdtRlRNc1dIZ0k2WDR0c0pwTTd3dUJMZHM0R29nNlJPMVJHQ0FuY1hRa2NSbGg0V0kxRWZjSG5KZ0FGb0hBVnBRZTlLM3MxRER2bFNaSmJlMkdidkdZajQ1RDN1TlhsN3FXVUo2VzM1M2c?oc=5" target="_blank" rel="noopener">7 Green Days In A Row: Microsoft Stock Is Up 11%</a><span class="src">Trefis</span></li></ul>
+    </div>
+  
+  </div>
+</section>
+
+
+
+
+<section>
+  <h2 class="sec">值得觀察 <small>AI 依今日資料挑選，非投資建議</small></h2>
+  <div class="grid g2">
+  
+    <div class="card pick">
+      <div class="t"><b>瑞昱</b><span class="sym">2379 · 台股</span><span class="chip" style="margin-left:auto">強勢股</span></div>
+      <p>上漲 7.23% 收 890 元，成交 105.55 億元，在 IC 設計普遍重挫時逆勢走強。媒體報導有機器人題材帶動，資金把它和其他 IC 設計股分開看待。</p>
+      <p style="color:var(--ink-3)">留意：今天高點 908 元能不能越過。它 12/24 才下跌 3.04%，波動很大；如果跌回今天開盤價 819 元附近，代表這波買盤只是短線。</p>
+    </div>
+  
+    <div class="card pick">
+      <div class="t"><b>盟立</b><span class="sym">2464 · 台股</span><span class="chip" style="margin-left:auto">事件驅動</span></div>
+      <p>上漲 2.39% 收 193 元，成交 148.24 億元，在個股中排第三，僅次於台積電和聯發科。媒體報導受大摩機器人報告帶動，公司在手訂單超過 200 億元。</p>
+      <p style="color:var(--ink-3)">留意：盤中最高 207 元，收盤回落 14 元，爆量又留上影線，追高的人多半套牢。明天先看能不能守住今天低點 188 元，量縮守穩比再衝高更有意義。</p>
+    </div>
+  
+    <div class="card pick">
+      <div class="t"><b>世芯-KY</b><span class="sym">3661 · 台股</span><span class="chip" style="margin-left:auto">轉弱警示</span></div>
+      <p>下跌 7.64% 收 3,810 元，上次列的 4,110 元和 4,000 元都跌破，成交 133.83 億元，賣壓沒有停。媒體報導已連跌四天，法案是最新的壓力來源。</p>
+      <p style="color:var(--ink-3)">留意：今天低點 3,740 元。今晚 Marvell 若止跌，可能帶來反彈，但要站回 4,000 元，才算賣壓減輕。</p>
+    </div>
+  
+    <div class="card pick">
+      <div class="t"><b>應用材料</b><span class="sym">AMAT · 美股</span><span class="chip" style="margin-left:auto">轉弱警示</span></div>
+      <p>12/24 收 297.52 美元，近五日下跌 8.90%，離 52 週低點 290.13 美元約 2.5%。法案把晶片製造設備納入管制，今晚是它第一次反應川普放行的消息。</p>
+      <p style="color:var(--ink-3)">留意：290.13 美元能不能守住。如果開低後收高，代表利空可能已大致反映；跌破的話，台股半導體設備股明天也會有壓力。</p>
+    </div>
+  
+    <div class="card pick">
+      <div class="t"><b>戴爾</b><span class="sym">DELL · 美股</span><span class="chip" style="margin-left:auto">轉強觀察</span></div>
+      <p>12/24 上漲 2.48% 收 369.71 美元，近一個月上漲 25.21%，在晶片股轉弱時仍有買盤，可以用來觀察 AI 伺服器需求的信心。</p>
+      <p style="color:var(--ink-3)">留意：12/24 量能只有平常的 0.39 倍，今晚要看量回來後能不能守住 360.77 美元。上方主要壓力是季線 401.62 美元。</p>
+    </div>
+  
+  </div>
+</section>
+
+
+
+
+<section>
+  <h2 class="sec">市場評論</h2>
+  <div class="grid g2">
+  <div class="card prose"><h3>台股收盤：低點有人接，38,200 點也有人賣</h3><p><strong>先更正</strong>：上次午報寫川普「會簽」，他 12/27 改口不簽也不否決。結果相同，法案仍會生效，但也顯示他的說法隨時會變。</p>
+<ul>
+<li><strong>下檔</strong>：盤中跌破上次列的 37,460 和 37,263 兩道支撐，最低 37,208.29 點，之後拉回約 660 點。支撐是收盤守住，不是沒有跌破。</li>
+<li><strong>上檔</strong>：今天高點 38,220.84 點，和 12/24 高點 38,215.63 點幾乎相同，連兩個交易日在這裡被賣下來。</li>
+<li><strong>廣度</strong>：上漲 260 家、下跌 735 家，實際感受比指數跌 0.45% 差很多。</li>
+</ul>
+<p><strong>我們的看法</strong>：由中性調降為<strong>中性偏空</strong>。站回 38,220 點才算解除壓力；收盤跌破 37,208 點，代表今天的低接失敗。</p></div><div class="card prose"><h3>資金流向：賣壓不重，但買盤也縮手</h3><ul>
+<li><strong>外資</strong>：連三個交易日買超，但金額只剩 14.66 億元，買賣幾乎打平。上次提醒過，0056 換股推算今天結束，外資買超可能縮小，<strong>所以不宜直接解讀成翻空</strong>。</li>
+<li><strong>投信</strong>：買超 17.93 億元，結束先前連三個交易日的賣超。</li>
+<li><strong>量能</strong>：本報資料的成交金額為 4,897.13 億元，比 12/24 少約 10%。媒體報導為 5,283.6 億元，是今年次低，兩者統計範圍可能不同，但都指向量縮。</li>
+</ul>
+<p><strong>意涵</strong>：量少時，拉抬和下殺都容易放大，今天千點震盪就是例子。</p>
+<p><strong>資料缺口</strong>：今天沒有外資個股買賣超排行，無法確認外資買賣了哪些股票，金控股換手是否結束也要等明天的資料。</p></div><div class="card prose"><h3>強弱勢：法案衝擊集中在 IC 設計，資金躲進機器人</h3><p><strong>弱勢</strong>
+- <strong>IC 設計</strong>：世芯-KY、祥碩、新唐跌幅都超過 7%。媒體引述分析師，市場擔心出貨遞延和中國報復，而且 IC 設計位在上游，很難評估終端客戶受多少影響。
+- <strong>金融</strong>：類股下跌 1.49%，是失守 38,000 點的原因之一。
+- <strong>生技</strong>：媒體報導多檔漲停，但上市生技指數下跌 1.74%，美時下跌 8.45%，<strong>是個股行情，不是族群轉強</strong>。</p>
+<p><strong>強勢</strong>
+- <strong>機器人</strong>：媒體報導大摩發布長線看好報告，佳能、直得漲幅都超過 6%，盟立爆出大量。
+- <strong>瑞昱</strong>：上漲 7.23%，和其他 IC 設計股走勢相反。</p>
+<p><strong>意涵</strong>：半導體類股只跌 0.34%，是台積電撐出來的，內部其實分歧很大。</p></div><div class="card prose"><h3>今晚美股：連假後第一次對法案表態</h3><p>美股上次收盤是 12/24，還沒有反應川普週日的說法。</p>
+<ul>
+<li><strong>期貨</strong>：S&amp;P 500 期貨下跌 0.33%、Nasdaq 期貨下跌 0.71%，壓力偏向科技股，但還不是恐慌。</li>
+<li><strong>晶片設備股</strong>：法案會要求盟友跟進管制，應用材料、ASML 受影響最直接，是今晚最好的觀察指標。</li>
+<li><strong>Nasdaq 季線</strong>：現貨離季線 25,254.18 點只差 0.27%，期貨偏弱，今晚站回的難度提高。</li>
+<li><strong>保護不足</strong>：VIX 只有 14.82，10 年期殖利率仍在 5.03%，壞消息出現時波動容易放大。</li>
+</ul>
+<p><strong>對台股的意涵</strong>：台積電 ADR 溢價 8.51%，但 ADR 價格還停在 12/24。今晚若補跌，溢價會先縮小，明天台積電就少一層支撐。</p></div>
+  </div>
+</section>
+
+
+
+<section>
+  <div class="grid g2">
+    <div class="card"><h3>今日 / 近期事件</h3><ul class="events" style="margin:0;padding-left:18px"><li><time>今晚 21:30</time>美國 11 月商品貿易初值 <span class="flat">— 媒體整理預期逆差 1,458 億美元，前值 1,497 億美元</span></li><li><time>今晚 22:30</time>美股連假後恢復交易 <span class="flat">— 看應用材料、ASML、輝達對法案放行的反應</span></li><li><time>今晚 23:30</time>達拉斯 Fed 12 月製造業指數 <span class="flat">— 前值 6.8，通常不是主要的市場推力</span></li><li><time>12/29 22:00</time>美國 10 月房價指數 <span class="flat">— Case-Shiller 和 FHFA 同時公布</span></li><li><time>12/30 22:45</time>芝加哥 12 月 PMI <span class="flat">— 年底前較重要的景氣數據</span></li><li><time>12/31 03:00</time>Fed 12 月會議紀錄 <span class="flat">— 上次升息到 4.00%–4.25%，看官員對 1 月是否再升息的看法</span></li><li><time>12/31 21:30</time>美國初領失業金 <span class="flat">— 前值 18.1 萬人，媒體整理預期約 18.5 萬至 19 萬人</span></li><li><time>1/1</time>元旦，台股、美股休市 <span class="flat">— 台股今年只剩三個交易日</span></li><li><time>1/1–1/2</time>晶片管制法案自動成為法律 <span class="flat">— 美國媒體多寫 1/1，台灣媒體多寫 1/2；重點是中國會不會同步反制</span></li><li><time>1/10</time>中國稀土出口管制暫停期到期 <span class="flat">— 貿易休戰延長到 7/10，但這個期限是否一起延長仍未確定</span></li><li><time>1/14</time>台積電法說會 <span class="flat">— 依媒體報導，留意法案影響和今年的展望</span></li></ul></div>
+    <div class="card"><h3>風險提醒</h3><ul class="risks" style="margin:0;padding-left:18px"><li>中國商務部已表示會反制，路透報導可能擴大稀土管制，但尚未公布措施。如果在 1/1 前後宣布，又碰上台股元旦休市，1/4 開盤可能一次反應。</li><li>媒體報導川普貼文把台灣說成中國的一部分，白宮也向國會警告法案可能升高台海衝突。目前美元兌台幣 33.04，沒有資金急撤的跡象；如果貶破 52 週高點 33.19，就要提高警覺。</li><li>今晚應用材料若跌破 290.13 美元、台積電 ADR 又跌破 346.88 美元，台積電明天可能再測 2,090 元，大盤也會重新測試 37,208 點。</li><li>10 年期殖利率 5.03%，VIX 只有 14.82。如果 12/31 的 Fed 會議紀錄偏向 1 月再升息，年底量少，科技股的跌幅可能被放大。</li></ul></div>
+  </div>
+</section>
+
+
+
+
+<section>
+  <h2 class="sec">相關新聞</h2>
+  <div class="card"><ul class="news" style="margin:0;padding-left:18px">
+  <li><a href="https://news.google.com/rss/articles/CBMiugRBVV95cUxOLUU0NlpZWGcxamFLRE5kTFk3Z3Z0YXIzbnNiSkdrc3NRQXdWRE5oakZLa0dodnhMODkwR1Q5dS1mcEJvSlp3WmdkMjNuQnJxNEF6OXJxbk9zMWtOWTJIWFgzU3p3OVJEc0JXVDloZG9aYUVaYkJYTE41OUxIdWVGeVJHd1VRMkFKMDA3blRUZ1NhS2UzNzU5NXBrLXZwQ2ZPSnkxSU5BbXRfTkxLVTFHY0JrbGlzcWdJOHFMbGNSMGFFX1dKTk05UHI5VUZuRkVtUWhzMzIyWWxVcTRlV3JfWU9oRXkwLUlSWnZ5NjhzM002VFRUUVlBT0Vwb05NSjhsUXQ2ZzdPN3BFTkw0aGNRenRYRFRKWHNXV3NfdElwUG91WUdKS25pZmNGZEszNEw3ZTNKZlQxaGNPWHdyY3RMeTNtTmk1NV9DcEVKRURER1ZES2pXNHJwdzJpMEJuN1RsNTYyYTR4dTVaMV84Y1dhcl80LTZJNWJmSkExY0lLWFZ3N0loc3Mydm84UHVvb3o1MlBULUplNEJGQWNvcVJrM3VvM1dNZnhFYm51Y1VBckpxN1h1ZXRlQWQtTHBBd2JGUVQ4WHpPc3JuUWp0XzlmSjF6dHlXNG9RaVR4M2wycTEzLWpNZWs0NHdGZzlnenNtUW4zeERrLWg2Y3huaF9kNDJ4bHZRUGRyQ3dmblMwQkp4NElyLTdJelBiUzRjWmNlcTJRX3ZLZkQ5VGhCM3RMQlJYQWxjbHQ0aGc?oc=5" target="_blank" rel="noopener">【Hot台股】大盤急跌830點後驚天V轉！網喊「國安拉到翻紅就下班了嗎？」 分析師：收紅機率高</a><span class="src">Yahoo股市 · 2026-12-28 03:04</span></li><li><a href="https://news.google.com/rss/articles/CBMi8wRBVV95cUxQSmJJX19FT0JkVzRFb3lZT2toNFhiSlFiYi0zdV9EU0huVkFOeHBtUHREek9oTGM3QnhHRWd5cWV5QjN0c2ZqcGVJNTIwUkdZcEJQc2ZfN09uRmdyUFdLOEtoVU5qeHZRVGU4OVVhZ1JFbC1LX1JBaVZtb0x5Y1FlRG52VzlnUTZFT0NfVzBnWXBjdU5FbUlrVDF1TnNEWnVDNUxhaGtfQ0Y1aG12aXpkVEhEeG8wQWlHM2tibGJJRUpTWEtTcXczMER0eVNaeDk4b2wtTHZWTmp4WWVSR2RIS0VoN2JVRF9USEpVSWJwc3F3U0tEZjhLRUgxOVhVQkVVZENWNUxZc0VLazEtbEpPNE1wSDU3c2g4QVZoZ1dxQXNSVlFNcm1IWmNNcTZ4UjBINVBpUUZlYXNQZ3VmeEYwTFBOSHFyREV3WmU4X1JNb0xYby1LWE9qY2NvWHlNNElMWVI1d2JHX0NlQW5xZlF6YlZlbU1PbkZUd3NuUjJtaEp6QzllODNuWlhIYXRIb3pWNXNqTXFuUHdaY1BuczVDMERfdzRqRnowaGFJVlYydXJYbjlFclpYQkJXSl9oSDFma2l3M3JxR1p4Q2VHdnF2Umd1OEQxeU55SlBqOVlMVFRlNTZNdkFQYXRnR0xWOFB3YV9IYlRQdVhxMlhoejhWX2lnbDRGWUNKV2tTNUN1Q3FzcjBQVzhqSkhENHhoZmpoQ3VydlI3WU1XN2tVOUZQME9nTGtYbHhyYjJxdlZBSi1hc2pKbFBiU2FDZ191NG9vbHZnUFpjZWU4M0hobS1lRVNyQWRQelJYclNyUGFRSWNVV0U?oc=5" target="_blank" rel="noopener">【1222台股盤前】大盤暴漲千點強攻站回月線！外資回補逾四百億，外本比策略鎖定【6285 啟碁】、【4915 致伸】、【2618 長榮航】｜豐雲學堂2026 年 12 月</a><span class="src">永豐金證券 · 2026-12-23 09:07</span></li><li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yUVBSODNWSS1VV2w2S2ZuSENzcmVveFkzbW55YXpiMENxMUVFSElFZEFYWm5BdmpNQzVjZkJYRzZtMGhYb1lmY2tnUVJUaHFuSkxn0gFYQVVfeXFMTnd0eWgydmVhVExYTFpvbGNnTnpaemdncGlTcDlSbVptOWw4SFZrdEtFV1pXa0h3TjhzTUxacnlPR2NOR1JtdXdGN1dEZTMyZGZ3WDBPSnM1SQ?oc=5" target="_blank" rel="noopener">台股主動式ETF今年僅一檔打敗大盤 法人示警2027年選股難度升高</a><span class="src">聯合新聞網 · 2026-12-27 19:31</span></li><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xNnFJV1VQbG9xcHRKaVdYM2dDdDF0YkhvSS1tNmsxZWgxTmFzMFRRY2tUNzZZNkFmUkNhSmxFVEJkcFh1VkJPUGdhV193Y3YxdTVyd21KVFU?oc=5" target="_blank" rel="noopener">〈財經週報-台股熱點〉大盤熄火生技噴出 上市櫃週線雙連5紅</a><span class="src">自由時報 · 2026-12-27 21:30</span></li><li><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PWlVFVDhuZHJvUlNvM1BOLUZQZFZsN2IzRjJEUUIwUXZ1SXBsM3ZIT2p6dFJES3d4NlpCVGtkUUZ4V0lrX2o3b0hIME50UQ?oc=5" target="_blank" rel="noopener">不是00981A！2026台股主動式ETF績效排行榜出爐，這檔大漲35%贏大盤 | 下班經濟學 | 財經</a><span class="src">風傳媒 · 2026-12-28 05:15</span></li><li><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPellVQUZvN2F1SXdfdWZ6NGN0TnlaN1c2OTk3WXhpTlZwa0MwUUZBLWY4VTNKZzRqcmdjZ1lNdzU3dU9rV0hjSnIzeDhMMEFSaFVvRjdXSWh0amtXQ3EwcnA5UDl4Rk1wYVh6UHg5WDdXQ1BsbkFGQlFiZFhtdktpNERNN2NGUHZXSldmMGY4S2w?oc=5" target="_blank" rel="noopener">【即時新聞】台股盤中一度重挫831點，台泥展現抗跌防禦屬性逆勢上漲0.82%！</a><span class="src">CMoney投資網誌 · 2026-12-28 05:41</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mSXRWUTNQZE13MEV3ZENabXJQRElpX0hKbDh6QUo3c1p5Zi05T052YWNna0xNVmdac2R0a3R2OFlUOXJOb2V3VGRoMHpfQzVydkHSAVBBVV95cUxOTkxrQVVyeUpsUG40SHV5Q2xvdjRPMXlSc204LW9hVEM3al9OV1NvNll0VkplSVR5QjNGbHppZmJsY0NNTWw0czRUMHBscDNwbA?oc=5" target="_blank" rel="noopener">台股封關倒數「淘汰做夢股」　揭反彈3關卡</a><span class="src">ETtoday財經雲 · 2026-12-27 23:49</span></li><li><a href="https://news.google.com/rss/articles/CBMi5wNBVV95cUxOZE1HVnVHUkx2QTlPWlhGV09aSTEtTUlFZXEtM1ExVDhnbEJDYVVGa19tV25tVGZwcThhRU9wRzF1Rk1GMWFSS3BMbld1RnNlS2tjcDBiVjR2cWdKdzNkbGktREJtSnlRQXl3cUVHSUViemQyRFdaQTJ0dWJ6Nkx1QlluejFCb1lTbmg2NlhNM0hrZG1leWo1VkpZS1A4c3MtUnVYbXdMZWxMc0w1QnlERjNPZXRDRlR2X20yRTZnc2N3eUI2ODRFSHRPbnpIZ252bGp6UmJRdVJZSFEtY1NhUUZLSzk5WjNuTERDWHIzQjZ2azRZZndGXzdjbHhpNnVuNFZBTjVlcnBJSEJwa2k0bm9lX3hWNzJvVGVCTWFBdmtqeEVfLTZYTklocXhBYmd1bkdrSTY3Z1NoWWVlN1pFN0NGOWlvckNJT1p0bnZzZUxETHk4bE00V1JPdW03aFNoc2ZyUnZiOHpTNnNUWTE2OUNpT0l0N19tNkJRMTFId1ZiWlhNbUpvT2I4Um1OVS1uUWlLZ2lqRGh6TnA3MG15bWZJRFVtRFNhOFVwVDRMUF9OX1FhM215dW15QldIVDNaeUQya0RnYlpnaGZLcE8xbUhQTG9jM1ZxQXJiV2lNdGhKYUg2OFRB?oc=5" target="_blank" rel="noopener">IC設計漲跌互見！「這妖股」拔第10根同雅特力漲停 新唐、祥碩卻亮綠燈帶世芯吞連4跌</a><span class="src">Yahoo股市 · 2026-12-28 03:15</span></li><li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkQmFSX1EtNjV4RFNfUVY5MkV2ZWdPTkw4MWdhZXlWemhEbFlraEpUc211em5NOFU4UEhpTWtxeXlvSmNXLWJFRDFfYw?oc=5" target="_blank" rel="noopener">外資近5日賣超個股</a><span class="src">鉅亨網 · 2026-12-28 00:50</span></li><li><a href="https://news.google.com/rss/articles/CBMi5ARBVV95cUxQeWpTWlUtTlQ3VUMxQzZObERRem1GV2xHVXdRVnRCU3RHOEJrMkhzc1plVkk2enlxQmxqbGFLZU9mOWtpSEVObnJtcFJHTWpnSTZqNVFkanNYVWtILXlHTS1lVDA1THI0TzFudzVqWXY0aVNiZ0RvODVxdHRjYmNJblptWW1USTBDOHNGYXlJNi0xTFUtUV9xTkcwVmctT2NpZlkxMVMxMk5Ua3hiUENVeGw3dE11Yy12NDJjU2pEa05CMzh1NFd1anNBM05LdnZwUW5JVWFmOTNDQUVkb1pTNi1tT1QtSFFzeVRsSmFDeUtMeTVjbmhkTURISEdPSndPa2xUWDBkWVRkaVgwN3UzOXAySUxtSzZKN1BaQ2pHRERfVWNJOVdOTjF5ZVV6cS1qb044TzA1bE81MmU3azBGRTR3aG96S1FGMVAtUlpwODNTWWFiUkM2NW5SbFN5M0dWRlpPcW9OOXZuaElJRDAzbjhoenEtaXpUSEdTUENoeUNvOXhWTmV4UjdqNjlCd1NHa0Fyc19lY1Mwd293UVhSckx5SUlhV3NmZFVQVDNLb3JrRXpydFAtaGo2aW8zaDhGTlg5eU9xak1fOGRXOFJPYTdncVJqOEVqWTVKdTRUQkk3eGZmVTFZa216aFJpS3VnUGRQdXF3ZDdBTzBncEVBYlQ3eXFZRXlkaF9fODFZV0xqOHYyUG9OLTI4cUpEZ085dHpISEJrUmV0NkxIaEhXX20xNGc5M19yZTFYY1p0bzVOM1U4OGp2MmxfbzEtQnRCZ2U4cFlPMENQOXY3dzdBWkJnRlA?oc=5" target="_blank" rel="noopener">【1228台股盤前】外資回補強彈逾768點，台股重返38,000大關！周五台股休市，外本比鎖定【材料-KY】、【瑞祺電通】、【中磊】</a><span class="src">永豐金證券 · 2026-12-28 00:14</span></li><li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDh6QmFUa1FyWW1TWFQ0VEhsTWVwa2tDRXZSRnJONklOd2JaZUxlVUp2M3hfNVdVUTctNDM3T1RXbThldnY2aElaNV9KUXRRcERyOUM5UGloYnZqeHRIWXRaVmFjN0wwR01fYjRDSlJ5N2VKMlA5Yy1UdVN0bUM2R2pOcWJhU19Y?oc=5" target="_blank" rel="noopener">外資：週一(28日)外資買超上市股票14億6615萬元</a><span class="src">富聯網 · 2026-12-28 06:57</span></li><li><a href="https://news.google.com/rss/articles/CBMilwNBVV95cUxPRU1IYTctelVXTWY2UFFHR3p5SWZKM0prS191OGphSDJHUzhZYVRTcjNnTENocURsR3FCREtrVzVMY3JBNGVCc1lRdy16bng0UlZtNDAxalpWYVU2VVg3QmR0VHRwN2NiRWJfTGlVb0x3RmN6WmhTYmtEMlNfWUFCekhUYlpnN0tzblBSdDdDUkFhUGlYd2tJSEQwOXNZTkQzRUsxeGRVUUNmSlRhUGVtRlI1V0ZRN1hBcjJocGNEX0I0emVva0lwOE1iSG8wLWliMnpINkhTSmNQUmdWZjdsQ1BzRFhlMjNiNFEzVHBXekZLcVlNeVRBUlp4bUZ4V1RkSkcxVV9SbFlUMlRIdVFmaEpLbi1Qc2pIdzZxR3JFOGFhOFZJQ0M5SWxCMlgzZktRVUZ0dklLZkw1dS05RlRiek9la0F3dTRWXzFPQzdPQUZIcUx1YS01VEtsemI3S0QzMmJwbXlFZFlKcERDNkVwb2xKWXBGSk1sVk9XRE1URk1BU2N1R1ZmLTd5ejZnakNzMXBTVW1OZw?oc=5" target="_blank" rel="noopener">【Follow法人】外資連3買卻縮手了！今僅買超14.66億元 投信反手加碼</a><span class="src">Yahoo股市 · 2026-12-28 07:08</span></li><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE54a0UwbGlnYVMySlRlb3BYcXhYcmJrZ1lpWmV6Qldnd2w2VEpHVmRMNTItM2EyNkZWdkc5bmFZSUI0NnNOdWJsV0draVdhZkZnNWlkSXN2ZF9pcDZBQ1lWZkxzRURGQTFBNzZ0Q1dfRQ?oc=5" target="_blank" rel="noopener">《12/24日法人買超》外資買超前三名：國光生(263張)、康那香(253張)、保瑞(215張)</a><span class="src">生技投資第一站-Genet觀點 · 2026-12-25 02:51</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaZW42RTM1eEpqWW9XQXlBdFNWdUNSM0tGRWNWdmtzcEprU2tvVlNjWmRGdW42UGhyYjBiT0N0REpvTEhqd0JKU1BISWlhakNScmlUMHlZeDhVUQ?oc=5" target="_blank" rel="noopener">聖誕老人送禮？外資連兩日買超台股 兩大因素揭密 | 基金天地 | 理財</a><span class="src">經濟日報 · 2026-12-27 15:01</span></li><li><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MaHd2TmNZNEJkbWtFbWF3UzR2REtxa2lfNC01TDBOb3gzWHRDeVVGUE8yUzAwZ25zY2s3TjIwNHFIUHktMVoydHRzVlVMSGJ3N25vTEpqQmVmVV8ycEE?oc=5" target="_blank" rel="noopener">台股反彈外資買超252億元加碼華南金12萬餘張居冠| 證券</a><span class="src">中央社 CNA · 2026-12-24 10:43</span></li><li><a href="https://news.google.com/rss/articles/CBMi0wRBVV95cUxNazFKSGRJVEF5d2FlZ00wVHZNNVlmeFhiaWg5S0lxSmo3aXlURFVTRlJKUGpGREdHZGc3dWJYQU55dTNnTmhtN3FiNWVSZmt5NnZSRFREWjBWX0pySEFtX3lLNUFTUXNrV1RlVHQ5WGpIRkwyQjZaTjJaSXdKdzhjNmN5ZEZjRm1DeTRpT2lxUDViZU56YzB5SVZZRjVOeDlvNXRJb3U3bURleWFlUU55U3l2LXJ5d3Y2UDN2VUh2ZWdmdTJ0dGFoZ1o1czh4VTBBZmUxMnB4RkVxc3lmeVR3bEtHNVRLbmtBc2VWT2I5MW93eHZoZHhjSE1VRDRfUHpUVVhNNWRfYzNsZUtKZV9vV25zZUhTRHhQek44bUV6aEFqNi02cUdtb3Q3MHpRX09ILUMyS3o1RVhhVWRqWmFKd2xleXYxUXMwWWtPSEhNcmF4RXFzTkphWUFoTDRZTlBUeHFZUjVEUXhpQkdmU2lKWi1wbDRha0pObE1zOHF4NWp6R1pURUJvRFVsdUw3MF96dTEzeTlKSTdIazQwWWJnOGZLYjJpSGRlZktCa2RvTGVBdUswcnhtTnozNEwyNGQwYTk4WnIxWDJLcjRzaExZVWRENTdzaGJIVVpMNlBVNHNDNm4zUmphU0F5bnlGMVZzR25kNXZDakJUNGZGVXUtM0lRcGk1WTZ4blh1Vzl4bWxiWlJ4TlVzYUU5d3hITEZSTGlWM2FuSXBhdkR0LXA2dFdubWZST1UwT290OGJ0Q18yMk15NnQ1QV8zN29EZFV3VHhB?oc=5" target="_blank" rel="noopener">三大法人買賣超 – 外資買超(2891)中信金、(2330)台積電，投信買超(6669)緯穎、(2382)廣達，法人合計買超246.59億元</a><span class="src">永豐金證券 · 2026-12-24 09:35</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BVERhZkJ2LTdSMDhxRHhfdWdXb1V5SlotemtVOHBPVmZQcUNSQVFINXZURXZzTmZLdC1zQ195OWg3RXBvWUFUNjdxeEpnX05MS1E?oc=5" target="_blank" rel="noopener">管中閔再拋2028台積電遭掏空論周永鴻接受周玉蔻專訪痛批信口開河兩人反諷：乾脆把禁止台積電赴美投資列為總統候選人政見</a><span class="src">放言Fount Media · 2026-12-28 05:10</span></li><li><a href="https://news.google.com/rss/articles/CBMirgJBVV95cUxOcG0wZVl1c1JQZHZub2FqeW9GdnNHOWRWUWFaUVRscC1xZlZSdF9mN0YyejZYOUZGbDNyNW1hb1l4VHIzb19CanpSNHJ5bDlYNkxpLUZWV0kxQzRTRFFBRTA5VVI0dW1fNUlPenR6NG40c1ZyMl9QMmxWak9SR3RiNTBNQWE2VFNhTUVoWEh5dlFiNEstVjMzSndJd1BTQkxtMVFYSnFHeTBqdmkxU1hWeUZzOE90LXhfcGxnbzl4NGVieUR5ZTVLeFFzUGV5bl9TSjBrMUlJM1BRNHFnN3NWb1pfS09KUGpMVHVueW5DS3pPUEM0TWJablE2OURZZTRrR2ZYcGRGb3pQV1ZqMkZna01mNm9ieGUxVlhSdndHZmZDdkduc2lLWjJicmxUdw?oc=5" target="_blank" rel="noopener">管中閔喊「台積電獨霸優勢」剩2年？她「下戰帖」對賭</a><span class="src">Yahoo股市 · 2026-12-27 06:05</span></li><li><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HZ0J6OWI1bm9NdkEyUE1OR1lyT0pfRlJuVGVWakpxeDdYRFZRNEtZRmg0QnZSb2w5WVlVcXY1RHA4SXRuOFdMOC1RRkpJQQ?oc=5" target="_blank" rel="noopener">下班國際線》台積電赴美就是掏空台灣？管中閔直言「當然是」！點名2028年大轉折：台灣獨霸優勢恐不再| 林庭瑤 | 新聞</a><span class="src">風傳媒 · 2026-12-28 04:18</span></li><li><a href="https://news.google.com/rss/articles/CBMinAJBVV95cUxOOFNRSlpnSlBRZE9Mb0dKa1hvZVhXZjVUbDVPRlhNd1lWNnVibmFsS2pBYWxkMnllSDQxUmxicVhHaFVJNUwwbWZ6Q1dtRTZhdG5FdFpkM3hPclRZRDR4QWRlYldRYWE3UnYxcE5FYTRLSTlPbG42d2RVR3BQZVN6TGxwRFFXb1ItSnZCQjNRcnV1WXhaeGF4a2p1ZERiTmZhdlZ3WFlnVWJ2N0pLTjRyOEhFYlppejU5Wk9RTEFaZU1pM240Rnlha05xQV9XeXNrVnBUbE9pb0pDWEFZMGFPdGlWUFpuMmpEMlhSWXJqeDg0Nkd3alZXRzBBZDBRLXIxbFg1RnVvN2hPaEQwbV9HbjdtU0p6dHA5blMxdQ?oc=5" target="_blank" rel="noopener">台股收盤跌169.68點 失守38000點 台積電平盤2120元</a><span class="src">Yahoo新聞 · 2026-12-28 05:43</span></li><li><a href="https://news.google.com/rss/articles/CBMimwJBVV95cUxNSk5BOTlQNmd2Q2pJcG82a0lIdmlWVHB5QmQyLUdLak83a01INWY0OVpjalAyb1hLVElON2JZZEE4VkNEMFJab3dyckhTb0tnOTRBdlZ3M0FEd3lPX0g2QkRQUTByZFkzSmdqSzhwbTlkYmVWVk9Qcm9FRy1Ia1o4Ymx1alRDR1JTNGl4RExkbmllVWY1QXRkUW9vTE5FWW1rYmhyeXY3Z1hRV1BLTzNId2hJenlvbnk2NEtVcjdmb3dNQ2xpMDJkXy1TSEtxNDlucWpOY1JOdUtTc3dTNGlaVUhIWlh5Nml2dEtaVTRIRG0yUWtSVjBscGtWM2VTM1hvb2FoRDRsUGdzTkZlNV81cHZlNzg1T2paRG9F?oc=5" target="_blank" rel="noopener">台股早盤震盪最多跌逾800點 台積電跌30元</a><span class="src">Yahoo新聞 · 2026-12-28 01:57</span></li><li><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlM5THVHYmFFeWQ2VjRTNzRUYjhaQlVSbWc4cHFIUHRrXzdLLUdVcFhQWjdrUGdRb2Zic2RNZEFCaHRyWTlPdDA4OGIzZ0JxbnFzem5KdE95RzIzc0lOMGZULVZVUlQzakdMNFNqbDRFNWxHWWNrR0xuMFh0aGczc2c0NW1LNW1YbFJ5dkdxYW4?oc=5" target="_blank" rel="noopener">【即時新聞】台積電盤中上漲10元力撐大盤，美晶片法案將於1月2日生效影響受矚</a><span class="src">CMoney投資網誌 · 2026-12-28 06:46</span></li><li><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aTF9GRmZILVhKZE01MS1zbFM5NXFGTlVlT3U4bUNkU3pLdnNBdnhxTU5hQ25LVEVSTjRvYnd1QWtIaWkwMEhQeElWVnpQZw?oc=5" target="_blank" rel="noopener">跟台積電競爭17年！技術差距曾縮小至1年，中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調</a><span class="src">遠見雜誌 · 2026-12-26 08:00</span></li><li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNajd1RU8zMlFKSDk4cDdRQVM3WkZIX0ZNeEtPb0N0encwZk45TTNDNHdHQktlSk9HSXVUXzNnOEhQVnhzTDQ3dWEzQjVscWtoQkd1U0NKUXB4YmRTWDhpNllLUlZISG1pTndlVHJUTFYtblhlNV9ZUkU5OTU5M1JWcw?oc=5" target="_blank" rel="noopener">台積電魏哲家一句「沒白吃的午餐」透露什麼？女股神兩度加碼、6大外資喊價最高翻倍，入列全球5大潛力股</a><span class="src">今周刊 · 2026-12-27 06:00</span></li><li><a href="https://news.google.com/rss/articles/CBMixARBVV95cUxNbTJWaFREZjh2VDRyTW9BY3d4YUtuYm03TnJ4T2lQd3FKYVU4Uk1vb0pucldRZWl2YkNGU3dFQUxmNC1CMk9pRUxsajN0S3ZwLTZwQzBfemwwT2lBa3ppdVo0WFlXSlNoZXI0ZVFMYTk2WUxNZzVkUHp6R0Q2OTEyVG1nV1oxMU9rc2ZqMGZLWW90ZkgyeGZ4d3pXMDZYQ0hCbW9wdWUzckNNbFY0UGU5V213T0F5ODRnbzdpVUhQOXNaY2FfOUEyc1VBSzBLRDNxRlM3eWZoN3pWQnBfZmN0RDV0WDY3aFd0eXNVTG1GWFNYcUpYWjBNNFMxcUNzZGJYaGJIT0hDaHBTUVdwbWJRMHY2Q25RWjdWb0haSUJ1SnhVNUF4ellybXgybm8ySko4anRveHFEZGh1VDRkSng4Y0NaX21NQW5heGVISGYyNXhDcC02RDh1Y21Ja0czUnVJTWZObUVjUDMwazB1QzBUS3YyaWp5aVNJdmIzdVkwX3oteDVwZUZfRGpJQWdTOXlRNThTTUVRcFgtQUoxcU1SYjdEMFUwaGhZVXBBRF9kV1oyRjFFcWZ2ellHd3NmYlVjVEEyUk1nQXd4eTU0YW8tUjhhTmJ2c1FYd1NUdUZsLTRjUm8zbDFhYzczeVRVVi1nSUhpTkJXM3hqVXk2aG1PYTFhLUdPbW5kekdxejhWVlhrZVJkdjdTeVpHa1g1U0c4Y0dYNGs4R21ITVoxVjZEcjl6ZGZoRnRmZWdjUks5cWZ2cld6?oc=5" target="_blank" rel="noopener">2027美股投資行事曆！美股休市時間、美股開盤時間（含美股期貨）、美股夏令冬令對照台灣時間表｜豐雲學堂2026 年 12 月</a><span class="src">永豐金證券 · 2026-12-28 03:56</span></li><li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMEdZbm1wR0pQWjVQSHp0Z1BOWS1zWHhVWnZ4SHU4Ui1oSTVLMHItUUpzSWlTZVdubGxmSE9oczFYMThhdzJHLWdXdHpIc3hLZl9CS0tOZmZPdkxnaC1Z0gFkQVVfeXFMTjhSM0lFOXFtOUg5OXM4NmJSaTVBd0t1cTNveHVyR2ZYZnFLdkd2RGROSFRWRmxsd3VGZlZrVy1hd2QxSy1tcDBxY1pBcGU3d0VYZHBfeHZGMHl6MUh2bFMwRy1uag?oc=5" target="_blank" rel="noopener">美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低</a><span class="src">自由財經 · 2026-12-24 22:01</span></li><li><a href="https://news.google.com/rss/articles/CBMi8wNBVV95cUxOTkt0eUFvUXRmQldSdXppc2hEdWktaGNyT0wtb08yLU0zM1MtN3hRREU4SGtsck5fZEc0eTRIZy1Lb0JhUHM2SnJrUGpxTDgtRGsxMG9VeXA0bnByaU44M28wbHpsbXEtMnhKTE9LYWtNYVB6eDZGVDJsUFVDdGR4eFNGTTc0RWdpTVFGSGlZbllDNmd0eG4wSF9JTHB5d2ZMUWprR2lmdFBpZDFOWmdQUzNGVGFpekl4YzRiZ25IRXh4amZmdlF6WnRqeXlqcElGcHFmYURQOHkzNGtpVGJJTm5lUFdfM19IQkpmTENrelRpZWVZdDRmd2xvQjJaVC1qRXYxR2NBLWNjdW1oejQ2VGFnVzJlbVF4YVlTYldZUU5iUXhWZ1Vwa0dFNkstTWZvcDJmQzBraTZPMGloaWlueDdUM19hTE9ybnBfVTk5ajI1cUl4dHhuMW0wVmlIdjIwWWM4S1g0TDVhdm1KMVpadkpKdmlOaExxc040MndRR2pDaWU5a1UwMzRGRGtiY0dvZVp5NzhnMlFiSms2R1Vyc01DM0NualRabXV2ZUJwU2VGTUVZRHdXVTUzZGZUZ3AtNko1T3otT2VpYjA0d0N2M3FVNjRpRldrcUhwQWs1cXlTajlZVWdMLXV1a2xrLTZKWjNZ?oc=5" target="_blank" rel="noopener">美股早盤／美股今天提早3小時收盤！四大指數均震盪 晟碟漲逾3%、台指期夜盤上漲200點</a><span class="src">Yahoo股市 · 2026-12-24 14:50</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSXVNX0FFSUQxeGh3OTJyaXdYYU94MVVjMWtGVVJFN3NhTXladndXZHp6bmJSWW5fSmVvVHJWejVjUjF1RkVyVWFaWExQYmZHa2hjUFZMMkRwRGd1Z2JLV0FpZENPdw?oc=5" target="_blank" rel="noopener">美股聖誕節休市幾天？平安夜凌晨 2 點就收盤，賣股的錢哪天入帳？</a><span class="src">口袋證券 · 2026-12-24 03:41</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaVZHTlc0YjA0MExWWVJLM2xicjN5MHBGdFhuR0NOS05XWU1jOHBhMFR1YVpFWGVuQVFFYWZKZHhEM05mZl8xTThtWHVwZDdlRVE1S2lhcXBveTU00gFiQVVfeXFMTVlTcW9faGZ0bjFMQnJNTmVUSzBVU1hJdTJPM19HRXFoRkJrMnVRZUFoOEZqalpBN3I4Z2tpQnRXZUhCX1JJWC1lYUtITnNyNnZfdmdNMVlwY2oyVFVveVF2TlE?oc=5" target="_blank" rel="noopener">美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌</a><span class="src">經濟日報 · 2026-12-22 23:10</span></li><li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PY0tkLTllVmRRWUJidFZDalJ2VElEX200T09ySTktVWNVbmo5RkQ4NHVTbWQ0WlBpT3RnTTF1UGVwU3EwSmRTdXJNaw?oc=5" target="_blank" rel="noopener">11月來最Peace一晚？平安夜美股提前收盤</a><span class="src">三立新聞 · 2026-12-24 10:06</span></li>
+  </ul></div>
+</section>
+
+
+<div class="bottom-nav"><a class="btn-home" href="index.html">← 回首頁</a><a class="btn-home" href="latest.html">最新報告 →</a></div>
+<footer>
+  資料來源：TWSE 公開資料、Yahoo Finance（yfinance）、Google News。AI 評論由 Claude 依當日資料生成，僅供個人參考，不構成投資建議。<br>
+  台股慣例：<span class="up">紅色 ▲ 上漲</span>、<span class="down">綠色 ▼ 下跌</span>。報告識別：2026-12-28-pm
+</footer>
+</div>
+
+<script>
+(function(){
+  const figs = {"taiex": {"data": [{"type": "scatter", "mode": "lines", "name": "加權指數", "x": ["2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"], "y": [46556.39, 45479.11, 45734.41, 45354.61, 45380.52, 44737.95, 45631.59, 45624.98, 42671.27, 42449.7, 44232.87, 44825.78, 44850.81, 43654.84, 43634.19, 41603.36, 40039.18, 39933.3, 43119.75, 43386.41, 43360.66, 44611.6, 44396.7, 44225.91, 44928.76, 45120.72, 45518.07, 46021.48, 45811.01, 45857.27, 45308.68, 44719.35, 44933.74, 45224.29, 44762.32, 45169.46, 45832.62, 45975.22, 46331.45, 46128.47, 46948.72, 46164.72, 45857.66, 46551.13, 47326.27, 47105.78, 47183.36, 46940.49, 46184.85, 45862.52, 45511.49, 45848.9, 46288.0, 47180.75, 47718.84, 47800.17, 48157.29, 48024.6, 47631.96, 47940.13, 48353.49, 48475.74, 49712.04, 49822.55, 49806.37, 49313.44, 49301.96, 48341.31, 48625.83, 46969.87, 47111.26, 46822.08, 46292.93, 46887.77, 46041.43, 46096.23, 47035.58, 46368.33, 45211.83, 44920.14, 43307.54, 42948.91, 41574.72, 39701.64, 41661.7, 42711.92, 44257.15, 43091.87, 43675.12, 41040.08, 40092.11, 40194.91, 38426.89, 36033.29, 36811.89, 40122.35, 38195.43, 39151.81, 39308.08, 41119.55, 41540.04, 41252.01, 42043.09, 40963.46, 38886.28, 38976.81, 38633.29, 38880.12, 36814.39, 37028.17, 36102.06, 36866.52, 38267.23, 38437.38, 39520.69, 38667.49, 37271.13, 38040.02, 37870.34], "line": {"width": 2, "color": "__S1__"}, "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}, {"type": "scatter", "mode": "lines", "name": "MA20", "x": ["2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"], "y": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 43945.05, 43785.26, 43741.89, 43675.0, 43618.57, 43595.98, 43615.12, 43609.44, 43629.27, 43786.25, 43956.63, 44010.42, 44005.1, 44009.25, 44087.72, 44144.13, 44322.43, 44612.1, 44914.2, 45074.79, 45211.89, 45391.29, 45468.95, 45542.0, 45658.26, 45778.13, 45877.39, 45960.65, 46006.6, 46025.29, 46025.56, 46035.7, 46092.17, 46159.89, 46257.71, 46405.53, 46537.07, 46653.3, 46755.77, 46820.8, 46911.38, 46981.62, 47097.17, 47289.89, 47453.46, 47577.47, 47687.85, 47793.78, 47863.82, 47985.87, 48041.24, 48121.22, 48169.88, 48170.13, 48155.48, 48071.61, 47986.41, 47930.33, 47847.51, 47726.51, 47575.51, 47323.21, 47046.87, 46640.0, 46133.96, 45726.72, 45396.65, 45144.41, 44881.94, 44634.4, 44337.91, 43986.95, 43655.6, 43262.29, 42719.57, 42258.09, 41959.4, 41517.39, 41156.57, 40861.38, 40671.35, 40582.97, 40498.13, 40521.55, 40584.64, 40445.87, 40259.11, 39977.92, 39767.33, 39424.29, 39223.7, 39024.2, 38857.78, 38849.79, 38970.0, 39105.44, 39032.69, 38986.48, 38930.89, 38859.0], "line": {"width": 1.2, "color": "__S2__"}, "hovertemplate": "MA20 %{y:,.2f}<extra></extra>"}, {"type": "scatter", "mode": "lines", "name": "MA60", "x": ["2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"], "y": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 45356.11, 45386.06, 45436.0, 45502.3, 45576.76, 45650.53, 45726.78, 45787.96, 45833.23, 45932.47, 46007.81, 46055.78, 46089.05, 46113.09, 46166.97, 46207.09, 46281.97, 46398.58, 46505.83, 46540.7, 46566.26, 46565.37, 46537.66, 46490.63, 46415.23, 46360.77, 46320.63, 46299.61, 46250.79, 46215.19, 46134.9, 46047.96, 45972.55, 45864.1, 45710.92, 45578.41, 45494.29, 45367.01, 45253.28, 45136.23, 45052.75, 44962.6, 44880.72, 44817.15, 44724.02, 44583.35, 44447.87, 44305.37, 44171.03, 44014.85, 43867.62, 43710.79, 43561.09, 43427.41, 43281.68, 43145.05, 42992.84, 42811.4, 42644.99, 42482.3], "line": {"width": 1.2, "color": "__S3__"}, "hovertemplate": "MA60 %{y:,.2f}<extra></extra>"}], "layout": {"hovermode": "x unified", "xaxis": {"type": "category", "tickvals": ["2026-07-06", "2026-08-31", "2026-10-30", "2026-12-24"], "ticktext": ["7/6", "8/31", "10/30", "12/24"], "tickangle": 0, "showgrid": false}, "yaxis": {"tickformat": ",.0f"}, "legend": {"orientation": "h", "y": 1.12, "x": 0}}}, "spx": {"data": [{"type": "scatter", "mode": "lines", "name": "S&P 500", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [7686.14, 7631.47, 7666.6, 7747.71, 7718.6, 7673.52, 7636.36, 7591.7, 7656.98, 7619.98, 7585.73, 7551.81, 7637.76, 7650.5, 7764.7, 7764.64, 7706.03, 7704.13, 7743.41, 7683.69, 7670.84, 7651.54, 7666.45, 7722.72, 7773.95, 7818.93, 7801.77, 7765.36, 7811.54, 7807.24, 7805.45, 7718.94, 7744.06, 7659.44, 7690.73, 7712.57, 7757.17, 7663.43, 7623.68, 7676.77, 7722.6, 7743.98, 7720.39, 7580.07, 7541.4, 7568.92, 7688.62, 7353.73, 7376.86, 7549.94, 7520.93, 7619.38, 7592.4, 7561.67, 7416.59, 7340.53, 7323.63, 7175.83, 6910.39, 7237.17, 7201.09, 7182.78, 7297.49, 7344.73, 7404.2, 7401.26, 7405.98, 7297.07, 7222.54, 7257.08, 7258.07, 7046.57, 7066.17, 6984.58, 6893.46, 6974.08, 7196.6, 7301.33, 7349.16, 7318.07, 7378.44, 7430.93], "line": {"width": 2, "color": "__S1__"}, "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}, {"type": "scatter", "mode": "lines", "name": "MA20", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 7671.07, 7670.31, 7671.31, 7671.3, 7670.05, 7672.82, 7680.09, 7688.36, 7697.05, 7704.77, 7714.14, 7725.12, 7733.48, 7738.79, 7739.24, 7735.54, 7732.94, 7735.5, 7733.46, 7727.48, 7727.13, 7729.72, 7734.34, 7737.04, 7729.9, 7718.28, 7705.78, 7700.12, 7679.54, 7657.8, 7644.94, 7630.71, 7625.73, 7618.15, 7613.26, 7599.56, 7580.95, 7559.28, 7534.9, 7499.23, 7477.25, 7451.18, 7423.12, 7401.97, 7390.2, 7383.34, 7374.96, 7360.83, 7358.0, 7350.28, 7335.64, 7322.49, 7293.85, 7267.54, 7238.69, 7212.53, 7194.21, 7187.86, 7194.13, 7216.07, 7220.12, 7228.98, 7241.39], "line": {"width": 1.2, "color": "__S2__"}, "hovertemplate": "MA20 %{y:,.2f}<extra></extra>"}, {"type": "scatter", "mode": "lines", "name": "MA60", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 7625.15, 7617.07, 7609.59, 7603.44, 7596.72, 7591.48, 7586.94, 7583.1, 7578.19, 7570.95, 7564.9, 7559.44, 7551.02, 7541.5, 7530.4, 7515.88, 7502.7, 7494.21, 7487.5, 7480.93, 7474.83, 7469.96, 7466.28], "line": {"width": 1.2, "color": "__S3__"}, "hovertemplate": "MA60 %{y:,.2f}<extra></extra>"}], "layout": {"hovermode": "x unified", "xaxis": {"type": "category", "tickvals": ["2026-08-31", "2026-10-08", "2026-11-16", "2026-12-24"], "ticktext": ["8/31", "10/8", "11/16", "12/24"], "tickangle": 0, "showgrid": false}, "yaxis": {"tickformat": ",.0f"}, "legend": {"orientation": "h", "y": 1.12, "x": 0}}}, "ndx": {"data": [{"type": "scatter", "mode": "lines", "name": "Nasdaq", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [26370.89, 26099.77, 26217.83, 26584.06, 26506.99, 26421.41, 26253.34, 26081.72, 26333.04, 26186.41, 25981.57, 25978.43, 26418.3, 26522.54, 27122.09, 27244.28, 26936.04, 26939.37, 27068.72, 26820.38, 26797.54, 26861.06, 26871.6, 27190.86, 27477.31, 27599.79, 27538.69, 27193.34, 27366.17, 27245.9, 27204.38, 26692.87, 26713.03, 26140.03, 26430.89, 26424.82, 26702.86, 26008.86, 25955.34, 26169.38, 26477.81, 26549.85, 26184.72, 25437.0, 25164.31, 25372.01, 25736.51, 24315.0, 24579.43, 25253.14, 25065.87, 25466.19, 25366.09, 25136.27, 24509.76, 24328.38, 24429.88, 23879.2, 22617.73, 24089.56, 23733.54, 23585.8, 24129.5, 24479.21, 24800.05, 24689.01, 24773.02, 24186.78, 23826.04, 24026.11, 24063.38, 23334.34, 23587.96, 23308.75, 23106.43, 23448.5, 24420.18, 24888.18, 25017.28, 24745.98, 25028.96, 25187.15], "line": {"width": 2, "color": "__S1__"}, "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}, {"type": "scatter", "mode": "lines", "name": "MA20", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 26504.36, 26525.69, 26563.76, 26596.44, 26626.78, 26675.3, 26734.22, 26798.49, 26854.07, 26905.72, 26958.7, 27019.84, 27055.56, 27070.3, 27051.17, 27016.61, 26975.64, 26963.98, 26917.45, 26861.79, 26829.24, 26813.25, 26797.69, 26763.35, 26675.65, 26560.0, 26448.61, 26358.5, 26214.59, 26075.25, 25975.61, 25868.69, 25807.35, 25740.01, 25689.82, 25593.76, 25488.94, 25375.29, 25268.81, 25101.93, 24997.94, 24860.72, 24712.52, 24609.76, 24561.87, 24543.66, 24509.51, 24461.33, 24454.92, 24417.25, 24355.9, 24305.78, 24199.18, 24110.28, 24018.9, 23948.73, 23904.74, 23904.25, 23954.7, 24074.68, 24107.5, 24172.27, 24252.34], "line": {"width": 1.2, "color": "__S2__"}, "hovertemplate": "MA20 %{y:,.2f}<extra></extra>"}, {"type": "scatter", "mode": "lines", "name": "MA60", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 26110.51, 26066.55, 26024.65, 25989.85, 25954.77, 25926.32, 25897.45, 25872.77, 25841.19, 25799.41, 25763.4, 25731.43, 25687.37, 25640.19, 25586.63, 25519.7, 25456.44, 25414.51, 25380.32, 25346.13, 25311.56, 25282.08, 25254.18], "line": {"width": 1.2, "color": "__S3__"}, "hovertemplate": "MA60 %{y:,.2f}<extra></extra>"}], "layout": {"hovermode": "x unified", "xaxis": {"type": "category", "tickvals": ["2026-08-31", "2026-10-08", "2026-11-16", "2026-12-24"], "ticktext": ["8/31", "10/8", "11/16", "12/24"], "tickangle": 0, "showgrid": false}, "yaxis": {"tickformat": ",.0f"}, "legend": {"orientation": "h", "y": 1.12, "x": 0}}}, "sox": {"data": [{"type": "scatter", "mode": "lines", "name": "費城半導體", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [11535.05, 11288.61, 11339.25, 11352.13, 11735.26, 11887.87, 11931.32, 11614.17, 11824.0, 11131.28, 11175.55, 11246.11, 11599.49, 11921.69, 12433.17, 12689.82, 12534.28, 12492.54, 12668.93, 12465.24, 12629.16, 12628.62, 12829.0, 13136.67, 13172.74, 13217.82, 13066.15, 12623.71, 12572.42, 12236.79, 12208.79, 11684.38, 11581.21, 11137.29, 11316.34, 11283.81, 11505.56, 10731.98, 10779.46, 11083.47, 11482.5, 11684.0, 11518.2, 10688.8, 10328.33, 10600.4, 10268.65, 9011.14, 9390.25, 10033.93, 9998.33, 10564.11, 10506.67, 10146.32, 9610.65, 9642.88, 9652.8, 9419.72, 8408.59, 9588.05, 8832.5, 8774.86, 9186.71, 9438.71, 9883.19, 9626.8, 10002.29, 9362.48, 8991.85, 8933.82, 9228.14, 8794.95, 9167.84, 8886.08, 8840.19, 9369.93, 10180.03, 10194.41, 10125.62, 9662.64, 9831.27, 9743.25], "line": {"width": 2, "color": "__S1__"}, "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}, {"type": "scatter", "mode": "lines", "name": "MA20", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 11843.29, 11897.99, 11964.99, 12039.48, 12128.71, 12200.58, 12267.08, 12323.82, 12374.3, 12411.72, 12466.99, 12518.66, 12540.57, 12539.66, 12500.44, 12444.59, 12374.29, 12322.86, 12234.83, 12140.36, 12071.27, 12013.94, 11966.7, 11901.16, 11778.77, 11636.55, 11505.68, 11365.8, 11185.18, 11026.07, 10915.92, 10805.4, 10749.39, 10695.66, 10646.11, 10560.83, 10478.78, 10386.14, 10320.53, 10201.99, 10127.22, 9994.72, 9849.26, 9732.68, 9670.18, 9647.92, 9599.24, 9585.92, 9603.49, 9583.57, 9528.57, 9490.06, 9401.6, 9334.66, 9271.65, 9233.12, 9219.48, 9245.84, 9284.57, 9370.42, 9374.15, 9424.09, 9472.51], "line": {"width": 1.2, "color": "__S2__"}, "hovertemplate": "MA20 %{y:,.2f}<extra></extra>"}, {"type": "scatter", "mode": "lines", "name": "MA60", "x": ["2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 11347.26, 11302.22, 11260.32, 11224.44, 11192.55, 11161.69, 11124.0, 11091.85, 11054.32, 11007.12, 10970.5, 10938.04, 10897.19, 10856.66, 10806.06, 10746.18, 10690.85, 10651.61, 10613.31, 10570.92, 10524.21, 10477.58, 10429.49], "line": {"width": 1.2, "color": "__S3__"}, "hovertemplate": "MA60 %{y:,.2f}<extra></extra>"}], "layout": {"hovermode": "x unified", "xaxis": {"type": "category", "tickvals": ["2026-08-31", "2026-10-08", "2026-11-16", "2026-12-24"], "ticktext": ["8/31", "10/8", "11/16", "12/24"], "tickangle": 0, "showgrid": false}, "yaxis": {"tickformat": ",.0f"}, "legend": {"orientation": "h", "y": 1.12, "x": 0}}}, "tw_sectors": {"data": [{"type": "bar", "orientation": "h", "x": [-1.74, -1.49, -1.38, -1.37, -0.83, -0.75, -0.63, -0.48, -0.34, -0.12, 0.14, 0.27, 0.97], "y": ["生技醫療", "金融保險", "塑膠", "電機機械", "建材營造", "鋼鐵", "觀光餐旅", "航運", "半導體", "電腦及週邊設備", "通信網路", "電子零組件", "光電"], "marker": {"color": ["__DOWN__", "__DOWN__", "__DOWN__", "__DOWN__", "__DOWN__", "__DOWN__", "__DOWN__", "__DOWN__", "__DOWN__", "__DOWN__", "__UP__", "__UP__", "__UP__"], "line": {"width": 0}}, "text": ["-1.74%", "-1.49%", "-1.38%", "-1.37%", "-0.83%", "-0.75%", "-0.63%", "-0.48%", "-0.34%", "-0.12%", "+0.14%", "+0.27%", "+0.97%"], "textposition": "outside", "cliponaxis": false, "hovertemplate": "%{y}: %{text}<extra></extra>"}], "layout": {"bargap": 0.35, "xaxis": {"zeroline": true, "range": [-2.6885, 1.9184999999999999], "ticksuffix": "%"}, "yaxis": {"automargin": true, "side": "left"}, "showlegend": false, "margin": {"l": 8, "r": 8, "t": 4, "b": 24}}}, "us_sectors": {"data": [{"type": "bar", "orientation": "h", "x": [0.45, 0.52, 0.65, 0.72, 0.78, 0.85, 0.88, 0.96, 1.04, 1.19, 1.21], "y": ["科技 XLK", "非必需消費 XLY", "工業 XLI", "必需消費 XLP", "公用事業 XLU", "原物料 XLB", "能源 XLE", "醫療 XLV", "金融 XLF", "不動產 XLRE", "通訊 XLC"], "marker": {"color": ["__UP__", "__UP__", "__UP__", "__UP__", "__UP__", "__UP__", "__UP__", "__UP__", "__UP__", "__UP__", "__UP__"], "line": {"width": 0}}, "text": ["+0.45%", "+0.52%", "+0.65%", "+0.72%", "+0.78%", "+0.85%", "+0.88%", "+0.96%", "+1.04%", "+1.19%", "+1.21%"], "textposition": "outside", "cliponaxis": false, "hovertemplate": "%{y}: %{text}<extra></extra>"}], "layout": {"bargap": 0.35, "xaxis": {"zeroline": true, "range": [-0.4235, 1.6335], "ticksuffix": "%"}, "yaxis": {"automargin": true, "side": "left"}, "showlegend": false, "margin": {"l": 8, "r": 8, "t": 4, "b": 24}}}, "inst": {"data": [{"type": "bar", "orientation": "v", "x": ["外資", "投信", "自營商"], "y": [14.7, 17.9, -6.3], "marker": {"color": ["__UP__", "__UP__", "__DOWN__"], "line": {"width": 0}}, "text": ["+14.7 億", "+17.9 億", "-6.3 億"], "textposition": "outside", "cliponaxis": false, "hovertemplate": "%{x}: %{text}<extra></extra>"}], "layout": {"bargap": 0.4, "yaxis": {"zeroline": true, "range": [-14.77, 26.369999999999997]}, "xaxis": {"automargin": true}, "showlegend": false}}, "spark_tw_2330": {"data": [{"type": "scatter", "mode": "lines", "x": ["2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"], "y": [2510.0, 2500.0, 2575.0, 2585.0, 2585.0, 2550.0, 2540.0, 2490.0, 2490.0, 2440.0, 2420.0, 2420.0, 2405.0, 2420.0, 2385.0, 2385.0, 2400.0, 2425.0, 2415.0, 2370.0, 2330.0, 2295.0, 2260.0, 2240.0, 2135.0, 2235.0, 2285.0, 2395.0, 2340.0, 2350.0, 2215.0, 2170.0, 2175.0, 2100.0, 2000.0, 2030.0, 2230.0, 2150.0, 2145.0, 2180.0, 2280.0, 2280.0, 2310.0, 2315.0, 2260.0, 2140.0, 2130.0, 2120.0, 2110.0, 2010.0, 2050.0, 2000.0, 2020.0, 2090.0, 2125.0, 2195.0, 2145.0, 2065.0, 2120.0, 2120.0], "line": {"width": 1.5, "color": "__DOWN__"}, "fill": "tozeroy", "fillcolor": "__DOWNF__", "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}], "layout": {"xaxis": {"visible": false}, "yaxis": {"visible": false, "range": [1970.0, 2623.7749999999996]}, "margin": {"l": 0, "r": 0, "t": 0, "b": 0}, "showlegend": false, "hovermode": "x"}}, "spark_tw_2317": {"data": [{"type": "scatter", "mode": "lines", "x": ["2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"], "y": [254.0, 251.0, 254.0, 256.0, 252.0, 249.0, 244.5, 240.0, 243.0, 239.5, 244.0, 239.5, 241.5, 250.0, 245.0, 245.0, 247.5, 251.5, 248.0, 245.5, 251.0, 245.5, 240.0, 235.0, 224.5, 239.0, 241.5, 242.0, 240.0, 241.0, 218.5, 219.0, 221.0, 220.5, 210.0, 206.0, 226.5, 206.5, 216.5, 219.0, 227.5, 226.5, 224.0, 228.0, 223.0, 214.0, 217.0, 215.5, 213.0, 206.0, 209.0, 206.0, 212.0, 216.0, 222.5, 228.0, 225.5, 219.5, 225.0, 223.0], "line": {"width": 1.5, "color": "__DOWN__"}, "fill": "tozeroy", "fillcolor": "__DOWNF__", "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}], "layout": {"xaxis": {"visible": false}, "yaxis": {"visible": false, "range": [202.91, 259.84]}, "margin": {"l": 0, "r": 0, "t": 0, "b": 0}, "showlegend": false, "hovermode": "x"}}, "spark_tw_2454": {"data": [{"type": "scatter", "mode": "lines", "x": ["2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"], "y": [4980.0, 4950.0, 5165.0, 4920.0, 4835.0, 4690.0, 4625.0, 4525.0, 4475.0, 4165.0, 4250.0, 4205.0, 4150.0, 4140.0, 4010.0, 4010.0, 3960.0, 4235.0, 4045.0, 3915.0, 3970.0, 3675.0, 3715.0, 3460.0, 3390.0, 3725.0, 3830.0, 3990.0, 3850.0, 4120.0, 3795.0, 3840.0, 3940.0, 3720.0, 3350.0, 3685.0, 4050.0, 3645.0, 3705.0, 3680.0, 3995.0, 4160.0, 3925.0, 3995.0, 3850.0, 3725.0, 3775.0, 3605.0, 3795.0, 3485.0, 3450.0, 3355.0, 3510.0, 3610.0, 3630.0, 3830.0, 3730.0, 3510.0, 3515.0, 3475.0], "line": {"width": 1.5, "color": "__DOWN__"}, "fill": "tozeroy", "fillcolor": "__DOWNF__", "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}], "layout": {"xaxis": {"visible": false}, "yaxis": {"visible": false, "range": [3299.75, 5242.474999999999]}, "margin": {"l": 0, "r": 0, "t": 0, "b": 0}, "showlegend": false, "hovermode": "x"}}, "spark_tw_0050": {"data": [{"type": "scatter", "mode": "lines", "x": ["2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"], "y": [112.05, 112.9, 112.8, 115.95, 116.5, 116.05, 114.95, 114.8, 112.4, 113.0, 108.9, 109.0, 108.15, 107.25, 108.15, 106.9, 106.9, 106.6, 108.65, 107.25, 104.95, 104.1, 100.6, 99.85, 97.15, 92.5, 97.45, 99.7, 103.2, 100.95, 102.5, 96.45, 94.0, 94.1, 90.2, 84.45, 87.0, 95.7, 90.3, 92.85, 92.4, 96.9, 97.9, 97.3, 99.2, 96.4, 91.65, 91.3, 90.45, 91.1, 86.15, 87.05, 85.0, 86.5, 89.95, 90.0, 90.45, 87.05, 89.25, 88.85], "line": {"width": 1.5, "color": "__DOWN__"}, "fill": "tozeroy", "fillcolor": "__DOWNF__", "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}], "layout": {"xaxis": {"visible": false}, "yaxis": {"visible": false, "range": [83.18325, 118.24749999999999]}, "margin": {"l": 0, "r": 0, "t": 0, "b": 0}, "showlegend": false, "hovermode": "x"}}, "spark_us_NVDA": {"data": [{"type": "scatter", "mode": "lines", "x": ["2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [230.86, 233.95, 238.9, 239.24, 237.47, 230.48, 229.28, 226.32, 228.52, 221.3, 217.23, 214.13, 217.09, 216.47, 221.97, 212.21, 210.96, 216.0, 217.94, 215.38, 213.66, 204.64, 202.06, 206.69, 200.13, 181.6, 186.64, 178.67, 168.89, 173.73, 166.19, 162.85, 156.14, 155.46, 150.96, 145.98, 125.53, 165.05, 155.38, 149.3, 150.49, 152.55, 156.67, 151.72, 150.57, 138.81, 130.87, 129.86, 132.82, 125.57, 127.53, 123.62, 119.22, 123.28, 137.77, 141.22, 141.44, 134.93, 140.81, 141.83], "line": {"width": 1.5, "color": "__DOWN__"}, "fill": "tozeroy", "fillcolor": "__DOWNF__", "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}], "layout": {"xaxis": {"visible": false}, "yaxis": {"visible": false, "range": [117.43169999999999, 242.8286]}, "margin": {"l": 0, "r": 0, "t": 0, "b": 0}, "showlegend": false, "hovermode": "x"}}, "spark_us_TSM": {"data": [{"type": "scatter", "mode": "lines", "x": ["2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [459.2, 472.78, 485.8, 482.3, 472.2, 457.99, 453.31, 444.35, 445.12, 430.0, 422.25, 412.61, 420.22, 425.08, 431.89, 412.35, 418.51, 424.37, 436.87, 439.51, 431.81, 406.13, 398.63, 404.8, 395.75, 353.1, 375.44, 388.62, 396.48, 413.35, 405.49, 398.73, 373.45, 359.69, 362.62, 352.09, 318.71, 363.6, 349.2, 342.34, 353.34, 365.37, 378.32, 370.61, 376.05, 358.41, 340.8, 337.64, 341.43, 324.26, 330.97, 323.2, 317.41, 333.4, 357.07, 355.06, 358.04, 347.09, 349.85, 348.11], "line": {"width": 1.5, "color": "__DOWN__"}, "fill": "tozeroy", "fillcolor": "__DOWNF__", "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}], "layout": {"xaxis": {"visible": false}, "yaxis": {"visible": false, "range": [312.64885000000004, 493.087]}, "margin": {"l": 0, "r": 0, "t": 0, "b": 0}, "showlegend": false, "hovermode": "x"}}, "spark_us_AAPL": {"data": [{"type": "scatter", "mode": "lines", "x": ["2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [330.32, 333.69, 332.89, 333.63, 336.67, 340.42, 336.64, 340.97, 341.27, 342.96, 342.0, 343.46, 342.94, 339.5, 343.99, 348.22, 347.73, 343.91, 347.1, 343.83, 348.91, 344.63, 338.32, 331.9, 349.51, 344.17, 342.37, 350.69, 348.51, 355.63, 354.88, 356.27, 352.78, 351.91, 352.45, 349.21, 342.56, 349.08, 354.07, 355.58, 358.54, 354.0, 351.19, 350.95, 346.85, 345.87, 349.46, 354.05, 352.27, 341.43, 338.65, 332.67, 327.68, 326.57, 328.73, 337.76, 342.01, 341.54, 342.43, 345.67], "line": {"width": 1.5, "color": "__UP__"}, "fill": "tozeroy", "fillcolor": "__UPF__", "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}], "layout": {"xaxis": {"visible": false}, "yaxis": {"visible": false, "range": [321.67145, 363.9181]}, "margin": {"l": 0, "r": 0, "t": 0, "b": 0}, "showlegend": false, "hovermode": "x"}}, "spark_us_MSFT": {"data": [{"type": "scatter", "mode": "lines", "x": ["2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"], "y": [512.8, 517.53, 525.18, 529.3, 529.76, 522.61, 535.07, 541.15, 543.45, 533.69, 539.44, 529.05, 533.52, 531.87, 532.95, 521.08, 524.51, 532.6, 531.33, 531.01, 530.14, 521.91, 507.12, 520.99, 555.8, 535.93, 530.61, 545.18, 533.16, 521.13, 523.0, 523.88, 517.99, 506.24, 508.29, 498.3, 484.52, 492.5, 496.13, 489.93, 492.85, 487.2, 475.46, 476.54, 467.11, 450.0, 458.57, 476.88, 457.89, 441.6, 439.91, 428.19, 422.28, 422.29, 439.2, 452.15, 458.76, 458.91, 460.21, 466.63], "line": {"width": 1.5, "color": "__DOWN__"}, "fill": "tozeroy", "fillcolor": "__DOWNF__", "hovertemplate": "%{x}<br>%{y:,.2f}<extra></extra>"}], "layout": {"xaxis": {"visible": false}, "yaxis": {"visible": false, "range": [415.94579999999996, 564.137]}, "margin": {"l": 0, "r": 0, "t": 0, "b": 0}, "showlegend": false, "hovermode": "x"}}};
+  function theme(){
+    const cs = getComputedStyle(document.documentElement);
+    const v = k => cs.getPropertyValue(k).trim();
+    return {S1:v('--s1'),S2:v('--s2'),S3:v('--s3'),UP:v('--up'),DOWN:v('--down'),
+            UPF:v('--up')+'22',DOWNF:v('--down')+'22',ink:v('--ink-2'),ink3:v('--ink-3'),line:v('--line')};
+  }
+  function paint(){
+    const t = theme();
+    const sub = s => JSON.parse(JSON.stringify(s).replace(/__(S1|S2|S3|UP|DOWN|UPF|DOWNF)__/g,(m,k)=>t[k]));
+    for (const [id, fig] of Object.entries(figs)){
+      const el = document.getElementById('fig-'+id); if(!el) continue;
+      const f = sub(fig);
+      const axis = {gridcolor:t.line, zerolinecolor:t.ink3, linecolor:t.line, tickfont:{color:t.ink3}, automargin:true};
+      const layout = Object.assign({
+        paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)',
+        font:{family:getComputedStyle(document.body).fontFamily, size:12, color:t.ink},
+        margin:{l:8,r:16,t:8,b:28,pad:4}, autosize:true, hoverlabel:{font:{size:12}}
+      }, f.layout);
+      layout.xaxis = Object.assign({}, axis, f.layout.xaxis||{});
+      layout.yaxis = Object.assign({side:'right'}, axis, f.layout.yaxis||{});
+      layout.legend = Object.assign({font:{color:t.ink3,size:11}, bgcolor:'rgba(0,0,0,0)'}, f.layout.legend||{});
+      Plotly.react(el, f.data, layout, {displayModeBar:false, responsive:true, locale:'zh-TW'});
+    }
+  }
+  if (window.Plotly) { paint(); } else { document.querySelectorAll('.chart').forEach(e=>{e.innerHTML='<p class="flat" style="font-size:13px">圖表需要連線載入 plotly.js（或用 --inline 內嵌）</p>';}); }
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ()=>window.Plotly && paint());
+})();
+</script>
+</body>
+</html>
